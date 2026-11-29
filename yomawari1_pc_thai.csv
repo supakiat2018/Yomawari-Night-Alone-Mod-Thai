@@ -1,0 +1,1403 @@
+﻿RecordIndex,StringID,Category,CharCount_JP,CharCount_EN,JP,EN,TH_Standard,TH_PUA,Status
+0,10001,System_UI_Controls,2,3,うん,Yes,ใช่,ใ,Translated
+1,10002,System_UI_Controls,2,2,やだ,No,ไม่,ไ,Translated
+2,10003,System_UI_Controls,12,20,中間セーブが完了しました,Quicksave completed.,เซฟด่วนเรียบร้อย,เซฟวนเยบอย,Translated
+3,10004,System_UI_Controls,21,31,おじぞうさんに１０えんだまをおそなえする？,Give a coin to the Jizo Statue?,จะถวายเหรียญให้รูปปั้นจิโซไหม?,จะถวายเหยญใปนโซไหม?,Translated
+4,10005,System_UI_Controls,14,24,１０えんだまがなかった・・・,You don't have a coin...,ไม่มีเหรียญเลย...,ไเหยญเลย...,Translated
+5,10006,System_UI_Controls,7,11,おそとへいく？,Go outside?,ออกไปข้างนอกไหม?,ออกไปางนอกไหม?,Translated
+6,10007,System_UI_Controls,8,13,よろしいですか？,Are you sure?,แน่ใจนะ?,แใจนะ?,Translated
+7,10008,System_UI_Controls,5,3,？？？？？,???,???,???,Symbol_Only
+8,10009,System_UI_Controls,2,21,夜廻,Yomawari: Night Alone,โยมาวาริ: คืนเดียวดาย,โยมาวา: นเยวดาย,Translated
+9,10010,System_UI_Controls,6,9,セーブデータ,Save Data,ข้อมูลเซฟ,อลเซฟ,Translated
+10,10011,System_UI_Controls,7,9,セーブ中・・・,Saving...,กำลังเซฟ...,งเซฟ...,Translated
+11,10012,System_UI_Controls,10,24,セーブが完了しました,Save has been completed.,เซฟเรียบร้อยแล้ว,เซฟเยบอยแว,Translated
+12,10013,System_UI_Controls,10,15,セーブに失敗しました,Failed to save.,เซฟข้อมูลไม่สำเร็จ,เซฟอลไเจ,Translated
+13,10014,System_UI_Controls,24,27,データの保存には%dＫＢ以上の空き容量が必要です,?dKB required to save data.,ต้องใช้พื้นที่ว่างอย่างน้อย %dKB ในการเซฟข้อมูล,องในางอางอย %dKB ในการเซฟอล,Translated
+14,10015,System_UI_Controls,35,35,セーブデータが破損しているため、セーブデータをロードできませんでした。,Unable to load due to corrupt data.,ไม่สามารถโหลดได้เนื่องจากข้อมูลเซฟเสียหาย,ไสามารถโหลดไเองจากอลเซฟเยหาย,Translated
+15,10016,System_UI_Controls,9,16,セーブデータの削除,Delete save data,ลบข้อมูลเซฟ,ลบอลเซฟ,Translated
+16,10017,System_UI_Controls,9,16,データを削除します,Deleting data...,กำลังลบข้อมูล...,งลบอล...,Translated
+17,10018,System_UI_Controls,3,7,○確認,× Check,× ตรวจสอบ,× ตรวจสอบ,Translated
+18,10019,System_UI_Controls,8,23,セーブしますか？,Would you like to save?,ต้องการเซฟไหม?,องการเซฟไหม?,Translated
+19,10020,System_UI_Controls,5,4,セーブする,Save,เซฟ,เซฟ,Translated
+20,10021,System_UI_Controls,3,6,やめる,Cancel,ยกเลิก,ยกเก,Translated
+21,10022,System_UI_Controls,16,17,セーブデータの削除を行いますか？,Delete save data?,ต้องการลบข้อมูลเซฟหรือไม่?,องการลบอลเซฟหอไ?,Translated
+22,10023,System_UI_Controls,15,23,もう一度セーブを行ってください,Please try saving again,โปรดลองเซฟใหม่อีกครั้ง,โปรดลองเซฟใหกคง,Translated
+23,10024,System_UI_Controls,13,17,１０えんだまをおそなえした,I offered a coin.,ถวายเหรียญเรียบร้อยแล้ว,ถวายเหยญเยบอยแว,Translated
+24,10025,System_UI_Controls,5,6,をひろった,found!,ได้แล้ว!,ไแว!,Translated
+25,10026,System_UI_Controls,15,16,クリアデータをセーブしますか？,Save clear data?,ต้องการเซฟข้อมูลเคลียร์เกมหรือไม่?,องการเซฟอลเคยเกมหอไ?,Translated
+26,10027,System_UI_Controls,11,21,タイトル画面に戻ります,Returning to title...,กำลังกลับไปหน้าไตเติล...,งกบไปหาไตเล...,Translated
+27,10028,System_UI_Controls,21,37,データはセーブされませんがよろしいですか？,Data will not be saved. Are you sure?,ข้อมูลจะไม่ถูกเซฟ ยืนยันหรือไม่?,อลจะไกเซฟ นนหอไ?,Translated
+28,19001,System_UI_Controls,1,1,Ａ,A,A,A,Translated_NonThai
+29,19002,System_UI_Controls,1,1,Ｂ,B,B,B,Translated_NonThai
+30,19003,System_UI_Controls,1,1,Ｘ,X,X,X,Translated_NonThai
+31,19004,System_UI_Controls,1,1,Ｙ,Y,Y,Y,Translated_NonThai
+32,19005,System_UI_Controls,2,2,ＬＢ,LB,LB,LB,Translated_NonThai
+33,19006,System_UI_Controls,2,2,ＲＢ,RB,RB,RB,Translated_NonThai
+34,19007,System_UI_Controls,2,2,ＬＴ,LT,LT,LT,Translated_NonThai
+35,19008,System_UI_Controls,2,2,ＲＴ,RT,RT,RT,Translated_NonThai
+36,19009,System_UI_Controls,5,5,ＳＴＡＲＴ,START,START,START,Translated_NonThai
+37,19010,System_UI_Controls,4,4,ＢＡＣＫ,BACK,BACK,BACK,Translated_NonThai
+38,19101,System_UI_Controls,4,8,ボタン１,Button 1,ปุ่ม 1,ม 1,Translated
+39,19102,System_UI_Controls,4,8,ボタン２,Button 2,ปุ่ม 2,ม 2,Translated
+40,19103,System_UI_Controls,4,8,ボタン３,Button 3,ปุ่ม 3,ม 3,Translated
+41,19104,System_UI_Controls,4,8,ボタン４,Button 4,ปุ่ม 4,ม 4,Translated
+42,19105,System_UI_Controls,4,8,ボタン５,Button 5,ปุ่ม 5,ม 5,Translated
+43,19106,System_UI_Controls,4,8,ボタン６,Button 6,ปุ่ม 6,ม 6,Translated
+44,19107,System_UI_Controls,4,8,ボタン７,Button 7,ปุ่ม 7,ม 7,Translated
+45,19108,System_UI_Controls,4,8,ボタン８,Button 8,ปุ่ม 8,ม 8,Translated
+46,19109,System_UI_Controls,4,8,ボタン９,Button 9,ปุ่ม 9,ม 9,Translated
+47,19110,System_UI_Controls,5,9,ボタン１０,Button 10,ปุ่ม 10,ม 10,Translated
+48,19111,System_UI_Controls,5,9,ボタン１１,Button 11,ปุ่ม 11,ม 11,Translated
+49,19112,System_UI_Controls,5,9,ボタン１２,Button 12,ปุ่ม 12,ม 12,Translated
+50,19113,System_UI_Controls,5,9,ボタン１３,Button 13,ปุ่ม 13,ม 13,Translated
+51,19114,System_UI_Controls,5,9,ボタン１４,Button 14,ปุ่ม 14,ม 14,Translated
+52,19115,System_UI_Controls,5,9,ボタン１５,Button 15,ปุ่ม 15,ม 15,Translated
+53,19116,System_UI_Controls,5,9,ボタン１６,Button 16,ปุ่ม 16,ม 16,Translated
+54,19117,System_UI_Controls,5,9,ボタン１７,Button 17,ปุ่ม 17,ม 17,Translated
+55,19118,System_UI_Controls,5,9,ボタン１８,Button 18,ปุ่ม 18,ม 18,Translated
+56,19119,System_UI_Controls,5,9,ボタン１９,Button 19,ปุ่ม 19,ม 19,Translated
+57,19120,System_UI_Controls,5,9,ボタン２０,Button 20,ปุ่ม 20,ม 20,Translated
+58,19121,System_UI_Controls,5,9,ボタン２１,Button 21,ปุ่ม 21,ม 21,Translated
+59,19122,System_UI_Controls,5,9,ボタン２２,Button 22,ปุ่ม 22,ม 22,Translated
+60,19123,System_UI_Controls,5,9,ボタン２３,Button 23,ปุ่ม 23,ม 23,Translated
+61,19124,System_UI_Controls,5,9,ボタン２４,Button 24,ปุ่ม 24,ม 24,Translated
+62,19125,System_UI_Controls,5,9,ボタン２５,Button 25,ปุ่ม 25,ม 25,Translated
+63,19126,System_UI_Controls,5,9,ボタン２６,Button 26,ปุ่ม 26,ม 26,Translated
+64,19127,System_UI_Controls,5,9,ボタン２７,Button 27,ปุ่ม 27,ม 27,Translated
+65,19128,System_UI_Controls,5,9,ボタン２８,Button 28,ปุ่ม 28,ม 28,Translated
+66,19129,System_UI_Controls,5,9,ボタン２９,Button 29,ปุ่ม 29,ม 29,Translated
+67,19130,System_UI_Controls,5,9,ボタン３０,Button 30,ปุ่ม 30,ม 30,Translated
+68,19131,System_UI_Controls,5,9,ボタン３１,Button 31,ปุ่ม 31,ม 31,Translated
+69,19132,System_UI_Controls,5,9,ボタン３２,Button 32,ปุ่ม 32,ม 32,Translated
+70,23001,Item_Name,3,6,こいし,Pebble,ก้อนกรวด,อนกรวด,Translated
+71,23002,Item_Name,6,4,１０えんだま,Coin,เหรียญ 10 เยน,เหยญ 10 เยน,Translated
+72,23003,Item_Name,2,4,しお,Salt,เกลือ,เกอ,Translated
+73,23004,Item_Name,4,6,スコップ,Shovel,พลั่ว,พว,Translated
+74,23005,Item_Name,3,5,マッチ,Match,ไม้ขีดไฟ,ไดไฟ,Translated
+75,23006,Item_Name,5,4,にんぎょう,Doll,ตุ๊กตา,กตา,Translated
+76,23008,Item_Name,7,11,どうぶつのエサ,Animal Feed,อาหารสัตว์,อาหารต,Translated
+77,23101,Item_Name,6,10,べっこうあめ,Hard Candy,ลูกอมน้ำตาลเคี่ยว,กอมตาลเยว,Translated
+78,23102,Item_Name,7,11,らくがきのメモ,Doodle Note,กระดาษวาดเล่น,กระดาษวาดเน,Translated
+79,23103,Item_Name,7,12,くすんだめだま,Dull Eyeball,ลูกตาสีขุ่น,กตาน,Translated
+80,23104,Item_Name,8,4,にくっぽいなにか,Meat,เนื้อ,เอ,Translated
+81,23105,Item_Name,8,11,ずたずたのてがみ,Torn Letter,จดหมายขาดวิ่น,จดหมายขาดน,Translated
+82,23106,Item_Name,7,14,ふこうのてがみ,Unhappy Letter,จดหมายแห่งความโชคร้าย,จดหมายแงความโชคาย,Translated
+83,23107,Item_Name,7,13,ひみつのてがみ,Secret Letter,จดหมายลับ,จดหมายบ,Translated
+84,23108,Item_Name,7,15,かためのだるま,One-Eyed Daruma,ตุ๊กตาดารุมะตาเดียว,กตาดามะตาเยว,Translated
+85,23109,Item_Name,10,24,くびなしうまのあぶみ,Headless Horse's Stirrup,โกลนม้าไร้หัว,โกลนาไว,Translated
+86,23110,Item_Name,5,11,まるいほね,Curved Bone,กระดูกโค้ง,กระกโง,Translated
+87,23111,Item_Name,9,10,かいちゅうでんとう,Flashlight,ไฟฉาย,ไฟฉาย,Translated
+88,23112,Item_Name,9,10,かわいたティッシュ,Dry Tissue,ทิชชูแห้ง,ชแง,Translated
+89,23113,Item_Name,9,15,ほねのかたちのガム,Bone-Shaped Gum,หมากฝรั่งรูปกระดูก,หมากฝงปกระก,Translated
+90,23114,Item_Name,6,17,こくばんけし,Blackboard Eraser,แปรงลบกระดานดำ,แปรงลบกระดาน,Translated
+91,23115,Item_Name,4,13,おりづる,Origami Crane,นกกระดาษพับ,นกกระดาษบ,Translated
+93,23201,Item_Name,7,16,ぬけみちのメモ,Secret Path Note,โน้ตทางลัด,โตทางด,Translated
+95,23203,Item_Name,9,16,ニワトリごやのカギ,Chicken Coop Key,กุญแจเล้าไก่,ญแจเาไ,Translated
+96,23204,Item_Name,6,8,プールのカギ,Pool Key,กุญแจสระว่ายน้ำ,ญแจสระาย,Translated
+97,23205,Item_Name,7,8,おもちゃのほね,Toy Bone,กระดูกของเล่น,กระกของเน,Translated
+99,23207,Item_Name,5,8,ぬれたほね,Wet Bone,กระดูกเปียกน้ำ,กระกเยก,Translated
+100,23208,Item_Name,9,10,おねえちゃんのくつ,Sis's Shoe,รองเท้าของพี่สาว,รองเาของสาว,Translated
+101,23209,Item_Name,8,13,ずたずたのみずぎ,Torn Swimsuit,ชุดว่ายน้ำขาดวิ่น,ดายขาดน,Translated
+102,23210,Item_Name,6,8,ナップサック,Knapsack,กระเป๋าเป้,กระเาเ,Translated
+103,23211,Item_Name,8,9,はこでできたロボ,Box Robot,หุ่นยนต์กล่องกระดาษ,นยนกองกระดาษ,Translated
+104,23212,Item_Name,7,12,わるぐちのメモ,Abusive Note,โน้ตด่าทอ,โตาทอ,Translated
+105,23213,Item_Name,10,14,まっかなテストようし,Red Exam Sheet,กระดาษข้อสอบสีแดงฉาน,กระดาษอสอบแดงฉาน,Translated
+106,23214,Item_Name,5,8,リコーダー,Recorder,ขลุ่ยรีคอร์เดอร์,ขยคอเดอ,Translated
+107,23215,Item_Name,4,8,うわばき,Slippers,รองเท้านักเรียนใส่ในอาคาร,รองเากเยนใในอาคาร,Translated
+108,23216,Item_Name,10,15,あかいクレヨンのメモ,Red Crayon Note,โน้ตสีเทียนแดง,โตเยนแดง,Translated
+110,23301,Item_Name,5,9,にしのしお,West Salt,เกลือทิศตะวันตก,เกอศตะนตก,Translated
+111,23302,Item_Name,6,9,ひがしのしお,East Salt,เกลือทิศตะวันออก,เกอศตะนออก,Translated
+112,23303,Item_Name,5,10,きたのしお,North Salt,เกลือทิศเหนือ,เกอศเหอ,Translated
+113,23304,Item_Name,6,10,みなみのしお,South Salt,เกลือทิศใต้,เกอศใ,Translated
+114,23305,Item_Name,5,9,きたのカギ,North Key,กุญแจทิศเหนือ,ญแจศเหอ,Translated
+115,23306,Item_Name,6,9,みなみのカギ,South Key,กุญแจทิศใต้,ญแจศใ,Translated
+116,23307,Item_Name,8,9,まっかなおまもり,Red Charm,เครื่องรางสีแดง,เคองรางแดง,Translated
+117,23308,Item_Name,7,11,まっかなおふだ,Red Trinket,ยันต์กระดาษสีแดง,นกระดาษแดง,Translated
+118,23309,Item_Name,6,11,かみひこうき,Paper Plane,เครื่องบินกระดาษ,เคองนกระดาษ,Translated
+119,23310,Item_Name,8,14,つかいすてカメラ,Plastic Camera,กล้องฟิล์มใช้แล้วทิ้ง,กองมใแวง,Translated
+120,23311,Item_Name,6,13,そろったクツ,Pair of Shoes,รองเท้าเข้าคู่กัน,รองเาเาน,Translated
+121,23312,Item_Name,6,8,おおきなキバ,Big Fang,เขี้ยวยักษ์,เยวก,Translated
+122,23313,Item_Name,5,9,カップめん,Cup Ramen,บะหมี่ถ้วย,บะหวย,Translated
+123,23314,Item_Name,8,13,まっくろなけだま,Black Furball,ก้อนขนสีดำ,อนขน,Translated
+124,23315,Item_Name,10,18,きいろクレヨンのメモ,Yellow Crayon Note,โน้ตสีเทียนเหลือง,โตเยนเหอง,Translated
+126,23401,Item_Name,9,15,やわらかいきのいた,Soft Wood Board,แผ่นไม้เนื้ออ่อน,แนไเออน,Translated
+127,23402,Item_Name,6,11,きばんだメモ,Yellow Note,โน้ตกระดาษเหลือง,โตกระดาษเหอง,Translated
+129,23404,Item_Name,7,10,くろずんだメモ,Black Note,โน้ตกระดาษดำ,โตกระดาษ,Translated
+130,23405,Item_Name,8,9,どろまみれのカギ,Muddy Key,กุญแจเปื้อนโคลน,ญแจเอนโคลน,Translated
+131,23406,Item_Name,9,15,ちぎれたネックレス,Broken Necklace,สร้อยคอขาด,สอยคอขาด,Translated
+132,23407,Item_Name,6,10,はがれたつめ,Fingernail,เล็บมือที่หลุด,เบอหด,Translated
+133,23408,Item_Name,8,10,ボロボロのシャツ,Torn Shirt,เสื้อเชิ้ตขาดรุ่งริ่ง,เอเตขาดงง,Translated
+134,23409,Item_Name,8,13,ぬれたすなどけい,Wet Hourglass,นาฬิกาทรายเปียกน้ำ,นากาทรายเยก,Translated
+135,23410,Item_Name,5,11,かびたパン,Moldy Bread,ขนมปังขึ้นรา,ขนมงนรา,Translated
+136,23411,Item_Name,7,9,ちぎれたロープ,Torn Rope,เชือกขาด,เอกขาด,Translated
+137,23412,Item_Name,6,10,しけったメモ,Moldy Note,โน้ตอับชื้นขึ้นรา,โตบนนรา,Translated
+139,23501,Item_Name,9,15,さびたちいさいカギ,Rusty Small Key,กุญแจเล็กขึ้นสนิม,ญแจเกนสม,Translated
+142,23504,Item_Name,7,14,せいもんのカギ,Front Gate Key,กุญแจประตูหน้า,ญแจประหา,Translated
+143,23505,Item_Name,8,15,カギつきのにっき,Diary with Lock,สมุดไดอารี่มีแม่กุญแจ,สดไดอาแญแจ,Translated
+144,23506,Item_Name,7,13,ビーズのゆびわ,Ring of Beads,แหวนลูกปัด,แหวนกด,Translated
+145,23507,Item_Name,7,14,ぬののきれはし,Piece of Cloth,เศษผ้า,เศษา,Translated
+146,23508,Item_Name,6,10,てつのパイプ,Metal Pipe,ท่อเหล็ก,อเหก,Translated
+147,23509,Item_Name,10,17,こうじょうのしんぶん,Factory Newspaper,หนังสือพิมพ์โรงงาน,หงอมโรงงาน,Translated
+149,23511,Item_Name,10,16,さけたクレヨンのメモ,Torn Crayon Note,โน้ตสีเทียนฉีกขาด,โตเยนกขาด,Translated
+151,23601,Item_Name,9,9,つちがつまったカギ,Dirty Key,กุญแจอุดตันด้วยดิน,ญแจดนวยน,Translated
+152,23602,Item_Name,7,11,ちぎれたくびわ,Torn Collar,ปลอกคอขาด,ปลอกคอขาด,Translated
+153,23603,Item_Name,6,8,むしのしたい,Dead Bug,ซากแมลง,ซากแมลง,Translated
+154,23604,Item_Name,8,12,テレフォンカード,Calling Card,บัตรโทรศัพท์,ตรโทรพ,Translated
+155,23605,Item_Name,9,13,まるくないビーだま,Warped Marble,ลูกแก้วบิดเบี้ยว,กแวดเยว,Translated
+156,23606,Item_Name,7,13,おれたエンピツ,Broken Pencil,ดินสอหัก,นสอก,Translated
+157,23607,Item_Name,6,13,ふるしんぶん,Old Newspaper,หนังสือพิมพ์เก่า,หงอมเา,Translated
+160,23610,Item_Name,10,16,あおいクレヨンのメモ,Blue Crayon Note,โน้ตสีเทียนน้ำเงิน,โตเยนเน,Translated
+170,23706,Item_Name,7,9,ふるいおまもり,Old Charm,เครื่องรางเก่า,เคองรางเา,Translated
+176,23801,Item_Name,10,17,くろいクレヨンのメモ,Black Crayon Note,โน้ตสีเทียนดำ,โตเยน,Translated
+177,23802,Item_Name,7,16,ちびたクレヨン,Worn-Out Crayons,สีเทียนกุด,เยนด,Translated
+178,23803,Item_Name,7,8,おもちゃのほね,Toy Bone,กระดูกของเล่น,กระกของเน,Translated
+179,23804,Item_Name,8,11,かわいためんたま,Dry Eyeball,ลูกตาแห้ง,กตาแง,Translated
+180,23805,Item_Name,4,8,がんたい,Eyepatch,ผ้าปิดตา,าดตา,Translated
+184,23901,Item_Name,10,9,メリーさんにんぎょう,Mary Doll,ตุ๊กตาเมรี่ซัง,กตาเมง,Translated
+185,23902,Item_Name,7,11,わらにんぎょう,Voodoo Doll,ตุ๊กตาฟางสาปแช่ง,กตาฟางสาปแง,Translated
+186,23903,Item_Name,8,13,にほんにんぎょう,Japanese Doll,ตุ๊กตาญี่ปุ่น,กตาน,Translated
+187,23904,Item_Name,4,10,じんこつ,Human Bone,กระดูกมนุษย์,กระกมษ,Translated
+188,23905,Item_Name,6,8,おおきなすず,Big Bell,กระดิ่งขนาดใหญ่,กระงขนาดให,Translated
+189,23906,Item_Name,7,5,なにかのミイラ,Mummy,มัมมี่ปริศนา,มปศนา,Translated
+190,23907,Item_Name,3,12,えほん,Picture Book,สมุดภาพ,สดภาพ,Translated
+191,23908,Item_Name,3,5,ラジオ,Radio,วิทยุ,ท,Translated
+192,23909,Item_Name,8,12,こどものサンダル,Kid's Sandal,รองเท้าแตะเด็ก,รองเาแตะเก,Translated
+193,23910,Item_Name,4,14,すいがら,Cigarette Butt,ก้นบุหรี่,นห,Translated
+194,23911,Item_Name,8,11,ニワトリのたまご,Chicken Egg,ไข่ไก่,ไไ,Translated
+195,23912,Item_Name,6,13,かわったビン,Unique Bottle,ขวดรูปทรงแปลก,ขวดปทรงแปลก,Translated
+196,23913,Item_Name,6,7,カスタネット,Clacker,กรับไม้,กบไ,Translated
+197,23914,Item_Name,6,12,なぞのパズル,Weird Puzzle,ปริศนาประหลาด,ปศนาประหลาด,Translated
+198,23915,Item_Name,4,9,ギザ１０,Jagged 10,เหรียญ 10 เยนขอบหยัก,เหยญ 10 เยนขอบหก,Translated
+199,23916,Item_Name,4,10,つちのこ,Tsuchinoko,สึจิโนโกะ,โนโกะ,Translated
+200,23917,Item_Name,5,6,トロフィー,Trophy,ถ้วยรางวัล,วยรางล,Translated
+201,23918,Item_Name,8,6,なにかのぶひん１,Part 1,ชิ้นส่วนประหลาด 1,นวนประหลาด 1,Translated
+202,23919,Item_Name,8,6,なにかのぶひん２,Part 2,ชิ้นส่วนประหลาด 2,นวนประหลาด 2,Translated
+203,23920,Item_Name,8,6,なにかのぶひん３,Part 3,ชิ้นส่วนประหลาด 3,นวนประหลาด 3,Translated
+204,23921,Item_Name,8,6,なにかのぶひん４,Part 4,ชิ้นส่วนประหลาด 4,นวนประหลาด 4,Translated
+205,23922,Item_Name,8,6,なにかのぶひん５,Part 5,ชิ้นส่วนประหลาด 5,นวนประหลาด 5,Translated
+206,23923,Item_Name,8,14,パズルのかけら１,Puzzle Piece 1,ชิ้นส่วนจิ๊กซอว์ 1,นวนกซอ 1,Translated
+207,23924,Item_Name,8,14,パズルのかけら２,Puzzle Piece 2,ชิ้นส่วนจิ๊กซอว์ 2,นวนกซอ 2,Translated
+208,23925,Item_Name,8,14,パズルのかけら３,Puzzle Piece 3,ชิ้นส่วนจิ๊กซอว์ 3,นวนกซอ 3,Translated
+209,23926,Item_Name,8,14,パズルのかけら４,Puzzle Piece 4,ชิ้นส่วนจิ๊กซอว์ 4,นวนกซอ 4,Translated
+210,23927,Item_Name,8,14,パズルのかけら５,Puzzle Piece 5,ชิ้นส่วนจิ๊กซอว์ 5,นวนกซอ 5,Translated
+211,23928,Item_Name,8,14,パズルのかけら６,Puzzle Piece 6,ชิ้นส่วนจิ๊กซอว์ 6,นวนกซอ 6,Translated
+212,23929,Item_Name,8,14,パズルのかけら７,Puzzle Piece 7,ชิ้นส่วนจิ๊กซอว์ 7,นวนกซอ 7,Translated
+213,23930,Item_Name,8,14,パズルのかけら８,Puzzle Piece 8,ชิ้นส่วนจิ๊กซอว์ 8,นวนกซอ 8,Translated
+214,23931,Item_Name,8,14,パズルのかけら９,Puzzle Piece 9,ชิ้นส่วนจิ๊กซอว์ 9,นวนกซอ 9,Translated
+215,23932,Item_Name,9,15,パズルのかけら１０,Puzzle Piece 10,ชิ้นส่วนจิ๊กซอว์ 10,นวนกซอ 10,Translated
+216,23933,Item_Name,9,15,パズルのかけら１１,Puzzle Piece 11,ชิ้นส่วนจิ๊กซอว์ 11,นวนกซอ 11,Translated
+217,23934,Item_Name,9,15,パズルのかけら１２,Puzzle Piece 12,ชิ้นส่วนจิ๊กซอว์ 12,นวนกซอ 12,Translated
+218,23935,Item_Name,9,15,パズルのかけら１３,Puzzle Piece 13,ชิ้นส่วนจิ๊กซอว์ 13,นวนกซอ 13,Translated
+219,23936,Item_Name,9,15,パズルのかけら１４,Puzzle Piece 14,ชิ้นส่วนจิ๊กซอว์ 14,นวนกซอ 14,Translated
+220,23937,Item_Name,9,15,パズルのかけら１５,Puzzle Piece 15,ชิ้นส่วนจิ๊กซอว์ 15,นวนกซอ 15,Translated
+221,23938,Item_Name,9,15,パズルのかけら１６,Puzzle Piece 16,ชิ้นส่วนจิ๊กซอว์ 16,นวนกซอ 16,Translated
+222,23939,Item_Name,9,15,パズルのかけら１７,Puzzle Piece 17,ชิ้นส่วนจิ๊กซอว์ 17,นวนกซอ 17,Translated
+223,23940,Item_Name,9,15,パズルのかけら１８,Puzzle Piece 18,ชิ้นส่วนจิ๊กซอว์ 18,นวนกซอ 18,Translated
+224,23941,Item_Name,9,15,パズルのかけら１９,Puzzle Piece 19,ชิ้นส่วนจิ๊กซอว์ 19,นวนกซอ 19,Translated
+225,23942,Item_Name,9,15,パズルのかけら２０,Puzzle Piece 20,ชิ้นส่วนจิ๊กซอว์ 20,นวนกซอ 20,Translated
+226,40010,Item_Description,9,14,ふつうのいしころ。,A normal rock.,ก้อนหินธรรมดาทั่วไป,อนนธรรมดาวไป,Translated
+227,40011,Item_Description,5,14,なげると、,"If I throw it,",ถ้าหนูขว้างมันออกไป,าหขางนออกไป,Translated
+228,40012,Item_Description,8,13,おばけがはんのう,spirits might,พวกวิญญาณอาจจะหันมา,พวกญญาณอาจจะนมา,Translated
+229,40013,Item_Description,6,15,するみたい。,react to it. It,สนใจเสียงตกก็ได้,สนใจเยงตกไ,Translated
+230,40014,Item_Description,8,16,ちょっとべんり。,could be useful.,น่าจะมีประโยชน์อยู่นะ,าจะประโยชอนะ,Translated
+231,40020,Item_Description,8,16,ひろったおカネ。,Money. By saving,เงินที่เก็บได้ พอสะสมไว้,เนเบไ พอสะสมไ,Translated
+232,40021,Item_Description,6,15,あつめると、,"up, I can shop,",เยอะๆ ก็เอาไปซื้อของ,เยอะๆ เอาไปอของ,Translated
+233,40022,Item_Description,8,17,かいものをしたり,"make an offering,",หยอดตู้ หรือถวายรูปปั้น,หยอด หอถวายปน,Translated
+234,40023,Item_Description,9,17,おさいせんにしたり,and do lots more.,ได้ตั้งหลายอย่างเลยล่ะ,ไงหลายอางเลยะ,Translated
+236,40030,Item_Description,5,9,まっしろな,White and,เกลือเม็ดละเอียดสีขาว,เกอเดละเยดขาว,Translated
+237,40031,Item_Description,9,12,さらさらしたしお。,smooth salt.,บริสุทธิ์ ดูเหมือนว่า,บท เหอนา,Translated
+238,40032,Item_Description,7,13,おばけはこれが,Spirits don't,พวกวิญญาณจะไม่ชอบ,พวกญญาณจะไชอบ,Translated
+239,40033,Item_Description,7,8,にがてみたい。,like it.,เกลือพวกนี้นะ,เกอพวกนะ,Translated
+241,40040,Item_Description,5,14,こうえんの,A small shovel,พลั่วขนาดเล็กที่หนูเก็บได้,พวขนาดเกหเบไ,Translated
+242,40041,Item_Description,7,15,すなばにあった,that I found at,จากกระบะทรายในสวน,จากกระบะทรายในสวน,Translated
+243,40042,Item_Description,10,14,ちっちゃいスコップ。,the park. It's,ถึงจะเป็นแค่พลั่วของเล่น,งจะเนแพวของเน,Translated
+244,40043,Item_Description,7,17,おもちゃだけど,"a toy, but it has",แต่ตรงขอบก็บิ่นเสียหาย,แตรงขอบนเยหาย,Translated
+245,40044,Item_Description,9,13,はこぼれしてない。,nicked edges.,ไปพอสมควรเลย,ไปพอสมควรเลย,Translated
+246,40050,Item_Description,6,16,ひをつけると,Lighting this up,ถ้าจุดไฟขึ้นมาก็ช่วย,าดไฟนมาวย,Translated
+247,40051,Item_Description,7,17,あたりをてらす,might make things,ส่องสว่างรอบๆ ได้,องสางรอบๆ ไ,Translated
+248,40052,Item_Description,7,17,あかりになる。,"brighter, but I'm",แต่ผู้ใหญ่ห้ามไม่ให้เด็ก,แใหามไใเก,Translated
+249,40053,Item_Description,6,15,あぶないから,not supposed to,เล่นไม้ขีดไฟซี้ซั้ว,เนไดไฟว,Translated
+250,40054,Item_Description,10,18,きをつけてつかおう。,play with matches.,ต้องใช้อย่างระวังนะ,องใอางระงนะ,Translated
+251,40060,Item_Description,9,13,はなこさんがくれた,A voodoo doll,ตุ๊กตาฟางสาปแช่ง,กตาฟางสาปแง,Translated
+252,40061,Item_Description,9,15,わらのにんぎょう。,Hanako gave me.,ที่คุณฮานาโกะให้หนูมา,ณฮานาโกะใหมา,Translated
+253,40062,Item_Description,8,18,おばけにみせると,"If spirits see it,",ถ้าเอาให้พวกวิญญาณเห็น,าเอาใพวกญญาณเน,Translated
+254,40063,Item_Description,11,18,これをおそいはじめる。,they'll attack it.,มันจะพุ่งเข้าไปรุมโจมตีทันที,นจะงเาไปมโจมน,Translated
+256,40080,Item_Description,9,16,おさかなのかたちの,A treat for pets,ขนมสำหรับสัตว์เลี้ยง,ขนมหบตเยง,Translated
+257,40081,Item_Description,11,17,ペットようビスケット。,that looks like a,ที่ทำเป็นรูปปลา พวกสัตว์,เนปปลา พวกต,Translated
+258,40082,Item_Description,9,18,どうぶつにあげると,fish. If I give it,ตัวน้อยๆ ที่เจอตามเมือง,วอยๆ เจอตามเอง,Translated
+259,40083,Item_Description,10,16,ちかくにきてくれる。,"to animals, they",ถ้าเอาให้น่าจะเชื่องกับ,าเอาใาจะเองบ,Translated
+260,40084,Item_Description,0,14,,might like me.,หนูมากขึ้นก็ได้นะ,หมากนไนะ,Translated
+261,41010,Item_Description,10,14,とうめいなきんいろで,"A gold, clear,",ลูกอมสีทองโปร่งใส,กอมทองโปงใส,Translated
+262,41011,Item_Description,8,15,ほうせきみたいに,candy that's as,สวยงามราวกับอัญมณี,สวยงามราวบญม,Translated
+263,41012,Item_Description,7,18,きれいなあめ。,pretty as a jewel.,เม็ดหนึ่งเลยล่ะ,เดหงเลยะ,Translated
+264,41013,Item_Description,6,14,あまいあまい,"It has a very,",มีกลิ่นหอมหวานเย้ายวน,กนหอมหวานเายวน,Translated
+265,41014,Item_Description,7,17,かおりがする。,very sweet smell.,ชวนน้ำลายไหลมาก,ชวนลายไหลมาก,Translated
+266,41020,Item_Description,10,16,あそびはだるまさんに,It says the game,เขียนไว้ว่าเกมนี้จะไม่จบ,เยนไาเกมจะไจบ,Translated
+267,41021,Item_Description,11,17,めをいれるまでつづく。,won't stop till I,จนกว่าจะได้วาดดวงตาให้,จนกาจะไวาดดวงตาใ,Translated
+268,41022,Item_Description,6,15,めはかならず,give the Daruma,ตุ๊กตาดารุมะ ต้องวาดตาขวา,กตาดามะ องวาดตาขวา,Translated
+269,41023,Item_Description,7,17,みぎにいれる。,doll a right eye.,ให้มันเท่านั้นด้วยนะ,ในเานวยนะ,Translated
+271,41030,Item_Description,10,18,きでできてるみたい。,It's made of wood.,ดูเหมือนจะทำมาจากไม้,เหอนจะมาจากไ,Translated
+272,41031,Item_Description,8,17,しろめのぶぶんが,The white part of,ส่วนตาขาวของลูกตา,วนตาขาวของกตา,Translated
+273,41032,Item_Description,10,16,よごれてきばんでる。,the eye is dirty,ดูสกปรกและเหลืองหมอง,สกปรกและเหองหมอง,Translated
+274,41033,Item_Description,6,17,ぼこぼこした,and yellow and it,พอจับดูแล้วผิวสัมผัส,พอบแววมส,Translated
+275,41034,Item_Description,7,12,さわりごごち。,feels bumpy.,ขรุขระไปหมดเลย,ขขระไปหมดเลย,Translated
+276,41040,Item_Description,6,12,ぶよぶよした,It's kind of,ก้อนอะไรสักอย่างนิ่มๆ,อนอะไรกอางมๆ,Translated
+277,41041,Item_Description,10,13,おにくみたいなもの。,"squishy, like",หยุ่นๆ คล้ายก้อนเนื้อ,หนๆ คายอนเอ,Translated
+278,41042,Item_Description,7,15,たまにちょっと,meat. Sometimes,แถมบางทีมันยังแอบ,แถมบางนงแอบ,Translated
+279,41043,Item_Description,5,9,うごくよ。,it moves.,ขยับดุ๊กดิ๊กได้ด้วยนะ,ขบกกไวยนะ,Translated
+281,41050,Item_Description,10,17,ぼろぼろでずたずたで,"It's all torn up,",ขาดวิ่นเป็นชิ้นๆ จนหนู,ขาดนเนนๆ จนห,Translated
+282,41051,Item_Description,9,16,なかみがよめない！,I can't read it!,อ่านข้างในไม่ออก,านางในไออก,Translated
+283,41052,Item_Description,6,15,もうほとんど,"It's all dirty,",แถมสภาพยังเปื้อนดิน,แถมสภาพงเอนน,Translated
+284,41053,Item_Description,8,4,つちになってる。,too.,สกปรกไปหมดด้วย,สกปรกไปหมดวย,Translated
+286,41060,Item_Description,6,18,このてがみは,I have to copy the,หนูต้องคัดลอกข้อความนี้,หองดลอกอความ,Translated
+287,41061,Item_Description,7,15,ポストにおなじ,letter and make,ส่งต่อให้คนอื่นอ่านให้ได้,งอใคนนานใไ,Translated
+288,41062,Item_Description,9,18,てがみをださないと,someone read it or,ไม่อย่างนั้นหนูจะต้อง,ไอางนหจะอง,Translated
+289,41063,Item_Description,7,15,のろわれます。,I'll be cursed!,ถูกคำสาปเล่นงานแน่ๆ!,กสาปเนงานแๆ!,Translated
+291,41070,Item_Description,8,17,わたしにとどいた,A letter that got,จดหมายที่ถูกส่งมาถึงหนู,จดหมายกงมางห,Translated
+292,41071,Item_Description,9,15,まっしろなてがみ。,sent to me. But,แต่พอเปิดข้างในดู,แพอเดางใน,Translated
+293,41072,Item_Description,6,15,なかをみても,there's nothing,กลับมีแต่กระดาษเปล่า,กบแกระดาษเปา,Translated
+294,41073,Item_Description,9,15,なにもかいてない。,written inside.,ไม่ได้เขียนอะไรไว้เลย,ไไเยนอะไรไเลย,Translated
+296,41080,Item_Description,9,14,こうえんでであった,A toy that the,ตุ๊กตาตั้งโชว์ที่ได้มาจาก,กตางโชไมาจาก,Translated
+297,41081,Item_Description,7,15,だるまさんから,Daruma from the,ดารุมะที่เจอในสวนสาธารณะ,ดามะเจอในสวนสาธารณะ,Translated
+298,41082,Item_Description,9,15,もらったおきもの。,park gave me. I,หนูเป็นคนใส่ดวงตา,หเนคนใดวงตา,Translated
+299,41083,Item_Description,10,18,わたしがめをいれた。,put the eye in it.,ให้มันเองกับมือเลยนะ,ในเองบอเลยนะ,Translated
+311,41110,Item_Description,7,17,おねえちゃんの,Sis dropped this.,ของที่พี่สาวทำหล่นไว้,ของสาวหนไ,Translated
+312,41111,Item_Description,6,13,おとしもの。,It fits right,ขนาดพอเหมาะพอดีกับ,ขนาดพอเหมาะพอบ,Translated
+313,41112,Item_Description,6,11,わたしのてに,in my palm.,ฝ่ามือของหนูเลยล่ะ,าอของหเลยะ,Translated
+316,41120,Item_Description,7,18,ひにさらされて,It was left out in,มันตากแดดทิ้งไว้จน,นตากแดดงไจน,Translated
+317,41121,Item_Description,7,17,ひからびてる。,the sun and dried,แห้งกรอบไปหมดเลย,แงกรอบไปหมดเลย,Translated
+318,41122,Item_Description,9,13,そういえばさいきん,up. It hasn't,จะว่าไปช่วงนี้ก็ไม่ได้,จะาไปวงไไ,Translated
+319,41123,Item_Description,9,16,あめがふらないひが,rained in a long,มีฝนตกลงมาเลย,ฝนตกลงมาเลย,Translated
+320,41124,Item_Description,8,5,つづいているよ。,time.,นานแล้วเหมือนกันนะ,นานแวเหอนนนะ,Translated
+321,41130,Item_Description,9,13,ほねのかたちをした,A bone-shaped,ขนมสำหรับสุนัขที่ทำ,ขนมหบข,Translated
+322,41131,Item_Description,9,10,いぬようのおやつ。,dog treat.,เป็นรูปกระดูก ของโปรด,เนปกระก ของโปรด,Translated
+323,41132,Item_Description,10,17,ポロのだいこうぶつ。,Poro loves it. It,เจ้าโปโระเลยล่ะ มันถูก,เาโปโระเลยะ นก,Translated
+324,41133,Item_Description,8,17,いぬごやのうらに,was hidden behind,ซ่อนฝังเอาไว้ตรงข้างหลัง,อนงเอาไตรงางหง,Translated
+325,41134,Item_Description,7,13,うまっていた。,the doghouse.,บ้านสุนัขของโปโระ,านขของโปโระ,Translated
+326,41140,Item_Description,9,12,がっこうによくある,A blackboard,แปรงลบกระดานดำแบบที่,แปรงลบกระดานแบบ,Translated
+327,41141,Item_Description,7,11,こくばんけしだ,eraser from,ใช้กันในโรงเรียน,ในในโรงเยน,Translated
+328,41142,Item_Description,8,18,でもなぜここに？,school. How did it,ทำไมถึงมาตกอยู่แถวนี้,ไมงมาตกอแถว,Translated
+329,41143,Item_Description,9,13,だれかがもってきた,get out here?,ใครเอามาทิ้งไว้กันนะ?,ใครเอามางไนนะ?,Translated
+331,41150,Item_Description,8,17,おりがみでできた,A tiny crane made,นกกระดาษตัวเล็กจิ๋วที่,นกกระดาษวเกว,Translated
+332,41151,Item_Description,7,13,ちいさなつる。,out of paper.,พับจากกระดาษ แต่ดูเหมือน,บจากกระดาษ แเหอน,Translated
+333,41152,Item_Description,8,13,でも、おりかたが,But it wasn't,คนพับจะพับผิดขั้นตอน,คนบจะบดนตอน,Translated
+334,41153,Item_Description,6,18,まちがってて,folded quite right,ไปหน่อย หน้าตาเลยออก,ไปหอย หาตาเลยออก,Translated
+335,41154,Item_Description,7,18,ちょっとヘン。,so it looks funny.,มาดูตลกๆ แปลกๆ ชอบกล,มาตลกๆ แปลกๆ ชอบกล,Translated
+361,42010,Item_Description,10,16,きたないもじのメモ。,A note in sloppy,โน้ตที่เขียนด้วยลายมือ,โตเยนวยลายอ,Translated
+362,42011,Item_Description,9,16,がっこうわきにある,writing. It says,หวัดขยุกขยิก บอกเอาไว้ว่า,หดขกขก บอกเอาไา,Translated
+363,42012,Item_Description,10,14,おじぞうさんのそばに,there's a path,มีเส้นทางลับซ่อนอยู่,เนทางบอนอ,Translated
+364,42013,Item_Description,8,18,ぬけみちがあると,by the Jizo Statue,ข้างๆ รูปปั้นจิโซที่ตั้ง,างๆ ปนโซง,Translated
+365,42014,Item_Description,6,16,かかれてる。,near the school.,อยู่ใกล้กับโรงเรียน,อใกบโรงเยน,Translated
+371,42030,Item_Description,7,12,ニワトリのえが,A key with a,กุญแจที่มีรูปแม่ไก่ติดอยู่,ญแจปแไดอ,Translated
+372,42031,Item_Description,9,18,かかれているカギ。,chicken on it. Did,นักเรียนเวรประจำวัน,กเยนเวรประน,Translated
+373,42032,Item_Description,10,13,しいくとうばんのこが,the person in,ทำกุญแจดอกนี้หล่นหาย,ญแจดอกหนหาย,Translated
+374,42033,Item_Description,10,15,おとしちゃったかな？,charge drop it?,เอาไว้หรือเปล่านะ?,เอาไหอเปานะ?,Translated
+376,42040,Item_Description,8,17,プールとかかれた,There's a sticker,มีสติกเกอร์แปะติดอยู่,สกเกอแปะดอ,Translated
+377,42041,Item_Description,10,16,シールがはってある。,that says @pool@,เขียนไว้ว่า @สระว่ายน้ำ@,เยนไา @สระาย@,Translated
+378,42042,Item_Description,7,17,ニワトリたちが,on it. It's still,สัมผัสดูยังอุ่นๆ อยู่เลย,มสงนๆ อเลย,Translated
+379,42043,Item_Description,7,17,あっためたのか,warm from the hen,เพราะแม่ไก่กกไข่ทับมัน,เพราะแไกกไบน,Translated
+380,42044,Item_Description,10,14,かすかにあったかい。,sitting on it.,เอาไว้อยู่หรือเปล่านะ,เอาไอหอเปานะ,Translated
+391,42070,Item_Description,7,12,はいすいこうに,A small bone,กระดูกชิ้นเล็กๆ ที่เข้าไป,กระกนเกๆ เาไป,Translated
+392,42071,Item_Description,5,17,つまってた,that was stuck in,ติดอุดตันอยู่ในท่อระบายน้ำ,ดดนอในอระบาย,Translated
+393,42072,Item_Description,7,10,ちいさなほね。,the drain.,มีคราบราและตะไคร่นุ่มๆ,คราบราและตะไคมๆ,Translated
+394,42073,Item_Description,8,12,やわらかいコケが,Soft mold is,ขึ้นปกคลุมอยู่เต็ม,นปกคมอเม,Translated
+395,42074,Item_Description,6,14,はえている。,growing on it.,ไปหมดเลย,ไปหมดเลย,Translated
+396,42080,Item_Description,8,17,がっこうにあった,Sis's shoe that I,รองเท้าของพี่สาวที่หนู,รองเาของสาวห,Translated
+397,42081,Item_Description,10,16,おねえちゃんのくつ。,found at school.,ไปเจอเข้าในโรงเรียน,ไปเจอเาในโรงเยน,Translated
+398,42082,Item_Description,7,16,じんめんけんの,It's got slobber,บนรองเท้าเปื้อนคราบน้ำลาย,บนรองเาเอนคราบลาย,Translated
+399,42083,Item_Description,7,15,よだれにぬれて,from the human-,ของเจ้าหมาหน้าคนจน,ของเาหมาหาคนจน,Translated
+400,42084,Item_Description,6,16,ひかってる。,faced dog on it.,ชุ่มวาวไปหมดเลย,มวาวไปหมดเลย,Translated
+401,42090,Item_Description,8,17,プールにおちてた,A girl's swimsuit,ชุดว่ายน้ำเด็กผู้หญิง,ดายเกหง,Translated
+402,42091,Item_Description,8,12,おんなのこようの,that I found,ที่หนูเก็บขึ้นมาจากสระน้ำ,หเบนมาจากสระ,Translated
+403,42092,Item_Description,8,12,スクールみずぎ。,in the pool.,สภาพขาดกระจุยไม่เหลือชิ้นดี,สภาพขาดกระยไเหอน,Translated
+404,42093,Item_Description,6,13,ぼろぼろだ。,It's torn up.,เลย,เลย,Translated
+406,42100,Item_Description,10,15,リュックとはちょっと,It's a bag with,กระเป๋าสะพายหลังที่มี,กระเาสะพายหง,Translated
+407,42101,Item_Description,10,11,ちがうナップサック。,straps. The,เชือกรูดปิดปากกระเป๋า,เอกดดปากกระเา,Translated
+408,42102,Item_Description,6,14,かたにかける,shoulder strap,สายสะพายไหล่ของมัน,สายสะพายไหของน,Translated
+409,42103,Item_Description,9,10,ひもがほどけてる。,is untied.,หลุดลุ่ยออกจากกันแล้ว,หดยออกจากนแว,Translated
+411,42110,Item_Description,7,16,おかしのはこで,A robot made out,หุ่นยนต์ที่ประดิษฐ์ขึ้น,นยนประษน,Translated
+412,42111,Item_Description,10,15,つくられたロボット。,of snack boxes.,จากกล่องขนมหลายใบ,จากกองขนมหลายใบ,Translated
+413,42112,Item_Description,8,18,いまにもおそらへ,It's posed to look,จัดท่ายืนดูเท่เหมือนกำลัง,ดานเเหอนง,Translated
+414,42113,Item_Description,8,15,とんでいきそうな,like it's about,เตรียมตัวจะเหาะขึ้นสู่,เตยมวจะเหาะน,Translated
+415,42114,Item_Description,8,18,ポーズをしてる。,to fly into space.,อวกาศยังไงยังงั้นเลย,อวกาศงไงงนเลย,Translated
+416,42120,Item_Description,11,11,バカ・・・うざい・・・,@Stupid@...,@ยัยโง่@...,@ยโ@...,Translated
+417,42121,Item_Description,5,13,きえちゃえ,@Annoying@...,@น่ารำคาญ@...,@าคาญ@...,Translated
+418,42122,Item_Description,10,14,・・・・・・・・・・,@Disappear@...,@หายไปซะ@...,@หายไปซะ@...,Translated
+419,42123,Item_Description,7,16,だれかさんへの,Somebody wrote a,มีใครบางคนเขียนถ้อยคำ,ใครบางคนเยนอย,Translated
+420,42124,Item_Description,11,18,わるぐちがかかれてる。,mean note on here.,ด่าทอใจร้ายใส่เอาไว้ในนี้,าทอใจายใเอาไใน,Translated
+421,42130,Item_Description,8,18,たくさんのペケが,An exam sheet with,กระดาษข้อสอบที่เต็มไปด้วย,กระดาษอสอบเมไปวย,Translated
+422,42131,Item_Description,10,18,ついたテストようし。,a lot of mistakes.,เครื่องหมายผิดกากบาทสีแดง,เคองหมายดกากบาทแดง,Translated
+423,42132,Item_Description,7,16,ぐしゃぐしゃに,It was balled up,ถูกขยำจนยับยู่ยี่เป็นก้อน,กขจนบเนอน,Translated
+424,42133,Item_Description,6,15,まるめられて,and thrown out.,แล้วโยนทิ้งเอาไว้,แวโยนงเอาไ,Translated
+426,42140,Item_Description,10,17,ちゃいろのたてぶえ。,A brown recorder.,ขลุ่ยรีคอร์เดอร์สีน้ำตาล,ขยคอเดอตาล,Translated
+427,42141,Item_Description,9,15,わたしはじょうずに,I can't play it,หนูเป่าไม่ค่อยเก่งเท่าไหร่,หเาไอยเงเาไห,Translated
+428,42142,Item_Description,8,16,ふけないけれど、,"well, but Sis is",แต่พี่สาวเป่าขลุ่ยเลานี้,แสาวเาขยเลา,Translated
+429,42143,Item_Description,7,11,おねえちゃんは,really good,ได้ไพเราะและเก่งมากเลย,ไไพเราะและเงมากเลย,Translated
+430,42144,Item_Description,10,14,すごくうまくふける。,at playing it.,,,Empty
+431,42150,Item_Description,8,16,がっこうではく、,Cloth shoes that,รองเท้าผ้าสำหรับใส่เดิน,รองเาาหบใเน,Translated
+432,42151,Item_Description,6,17,ぬののくつ。,I wear in school.,ภายในอาคารเรียน แต่เวลา,ภายในอาคารเยน แเวลา,Translated
+433,42152,Item_Description,10,16,このくつ、あめのひに,It's slippery on,ฝนตกพื้นจะลื่นเอามากๆ,ฝนตกนจะนเอามากๆ,Translated
+434,42153,Item_Description,7,16,よくすべるから,"rainy days, so I",หนูเลยหกล้มอยู่บ่อยๆ,หเลยหกมออยๆ,Translated
+435,42154,Item_Description,7,16,ころんじゃう。,fall down a lot.,เวลาใส่รองเท้าคู่นี้,เวลาใรองเา,Translated
+436,42160,Item_Description,9,15,おかあさんがいえに,@Mom won't come,@คุณแม่ยังไม่ยอมกลับบ้าน,@ณแงไยอมกบาน,Translated
+437,42161,Item_Description,8,16,かえってこない。,back home. Where,เสียที ป่านนี้มืดค่ำแล้ว,เย านดแว,Translated
+438,42162,Item_Description,7,18,こんなよなかに,did she go at this,คุณแม่ไปอยู่ที่ไหนกันนะ?@,ณแไปอไหนนนะ?@,Translated
+439,42163,Item_Description,7,18,どこいったの？,hour?@ That's what,บนกระดาษโน้ตเขียนข้อความ,บนกระดาษโตเยนอความ,Translated
+440,42164,Item_Description,11,14,・・・ってかいてある。,the note says.,เอาไว้แบบนั้น...,เอาไแบบน...,Translated
+446,43010,Item_Description,8,16,さらさらのしお。,Smooth salt. The,เกลือเม็ดละเอียดที่วิญญาณ,เกอเดละเยดญญาณ,Translated
+447,43011,Item_Description,8,16,ムカデのおばけに,centipede spirit,ตะขาบฝากวานให้หนูช่วยนำ,ตะขาบฝากวานใหวย,Translated
+448,43012,Item_Description,10,18,これをおいてくるよう,asked me to put it,ไปวางไว้ตามจุดต่างๆรอบๆ,ไปวางไตามดางๆรอบๆ,Translated
+449,43013,Item_Description,5,16,おつかいを,in places around,ให้หน่อย,ใหอย,Translated
+450,43014,Item_Description,7,16,たのまれたよ。,town as a favor.,,,Empty
+451,43020,Item_Description,8,16,さらさらのしお。,Smooth salt. The,เกลือเม็ดละเอียดที่วิญญาณ,เกอเดละเยดญญาณ,Translated
+452,43021,Item_Description,8,16,ムカデのおばけに,centipede spirit,ตะขาบฝากวานให้หนูช่วยนำ,ตะขาบฝากวานใหวย,Translated
+453,43022,Item_Description,10,18,これをおいてくるよう,asked me to put it,ไปวางไว้ตามจุดต่างๆรอบๆ,ไปวางไตามดางๆรอบๆ,Translated
+454,43023,Item_Description,5,16,おつかいを,in places around,ให้หน่อย,ใหอย,Translated
+455,43024,Item_Description,7,16,たのまれたよ。,town as a favor.,,,Empty
+456,43030,Item_Description,8,16,さらさらのしお。,Smooth salt. The,เกลือเม็ดละเอียดที่วิญญาณ,เกอเดละเยดญญาณ,Translated
+457,43031,Item_Description,8,16,ムカデのおばけに,centipede spirit,ตะขาบฝากวานให้หนูช่วยนำ,ตะขาบฝากวานใหวย,Translated
+458,43032,Item_Description,10,18,これをおいてくるよう,asked me to put it,ไปวางไว้ตามจุดต่างๆรอบๆ,ไปวางไตามดางๆรอบๆ,Translated
+459,43033,Item_Description,5,16,おつかいを,in places around,ให้หน่อย,ใหอย,Translated
+460,43034,Item_Description,7,16,たのまれたよ。,town as a favor.,,,Empty
+461,43040,Item_Description,8,16,さらさらのしお。,Smooth salt. The,เกลือเม็ดละเอียดที่วิญญาณ,เกอเดละเยดญญาณ,Translated
+462,43041,Item_Description,8,16,ムカデのおばけに,centipede spirit,ตะขาบฝากวานให้หนูช่วยนำ,ตะขาบฝากวานใหวย,Translated
+463,43042,Item_Description,10,18,これをおいてくるよう,asked me to put it,ไปวางไว้ตามจุดต่างๆรอบๆ,ไปวางไตามดางๆรอบๆ,Translated
+464,43043,Item_Description,5,16,おつかいを,in places around,ให้หน่อย,ใหอย,Translated
+465,43044,Item_Description,7,16,たのまれたよ。,town as a favor.,,,Empty
+466,43050,Item_Description,8,16,しょうてんがいの,Key to the North,กุญแจรั้วฝั่งทิศเหนือ,ญแจวงศเหอ,Translated
+467,43051,Item_Description,11,15,きたのフェンスのカギ。,fence downtown.,ของย่านการค้าในเมือง,ของานการาในเอง,Translated
+468,43052,Item_Description,9,15,あぶらっぽくって ,It's greasy and,สภาพมันเยิ้มไปด้วยน้ำมัน,สภาพนเมไปวยน,Translated
+469,43053,Item_Description,8,12,べたついている。,very sticky.,และเหนียวเหนอะหนะมาก,และเหยวเหนอะหนะมาก,Translated
+471,43060,Item_Description,8,16,しょうてんがいの,Key to the South,กุญแจรั้วฝั่งทิศใต้,ญแจวงศใ,Translated
+472,43061,Item_Description,6,15,みなみにある,fence downtown.,ของย่านการค้าในเมือง,ของานการาในเอง,Translated
+473,43062,Item_Description,8,18,フェンスのカギ。,It's kinda bent. I,ตัวกุญแจคดงอไปนิดหน่อย,วญแจคดงอไปดหอย,Translated
+474,43063,Item_Description,10,18,ちょっとまがってる。,hope I can use it.,หวังว่าจะยังไขออกนะ,หงาจะงไขออกนะ,Translated
+476,43070,Item_Description,10,17,あざやかなあかいろの,An old charm with,เครื่องรางเก่าแก่สีสันสดใส,เคองรางเาแนสดใส,Translated
+477,43071,Item_Description,8,14,ふるいおまもり。,pretty colors.,ด้านหน้ามีตราสัญลักษณ์,านหาตราญกษ,Translated
+478,43072,Item_Description,8,14,とりいのマークと,It has an arch,เสาประตูโทริอิคู่กับ,เสาประโทบ,Translated
+479,43073,Item_Description,7,15,むかでのような,and a centipede,ลวดลายคล้ายตัวตะขาบ,ลวดลายคายวตะขาบ,Translated
+480,43074,Item_Description,10,11,マークがかいてある。,mark on it.,ประทับอยู่บนเนื้อผ้า,ประบอบนเอา,Translated
+481,43080,Item_Description,7,12,むかでのような,A charm that,เครื่องรางที่มีลวดลาย,เคองรางลวดลาย,Translated
+482,43081,Item_Description,7,15,えがかいてある,has a centipede,คล้ายตัวตะขาบวาดอยู่,คายวตะขาบวาดอ,Translated
+483,43082,Item_Description,5,15,おまもり。,mark on it. The,สีแดงสดของมันยังคงชัดเจน,แดงสดของนงคงดเจน,Translated
+484,43083,Item_Description,7,16,まっかないろが,bright red color,โดดเด่นแม้อยู่ท่ามกลาง,โดดเนแอามกลาง,Translated
+485,43084,Item_Description,8,13,よるでもめだつ。,hasn't faded.,ความมืดยามค่ำคืน,ความดยามน,Translated
+486,43090,Item_Description,9,17,スーパーのチラシで,Made out of an ad,พับขึ้นมาจากใบปลิวโฆษณา,บนมาจากใบปวโฆษณา,Translated
+487,43091,Item_Description,8,14,つくられている。,from a market.,ของซูเปอร์มาร์เก็ต,ของเปอมาเต,Translated
+488,43092,Item_Description,8,14,いったいどこから,I wonder where,ไม่รู้ว่ามันร่อนลอยมาจาก,ไานอนลอยมาจาก,Translated
+489,43093,Item_Description,9,18,とんできたんだろ？,it flew here from.,ที่ไหนกันนะ?,ไหนนนะ?,Translated
+491,43100,Item_Description,7,14,なまえのとおり,"It's a simple,",กล้องฟิล์มพลาสติก,กองมพลาสก,Translated
+492,43101,Item_Description,8,17,つかいすてられた,throwaway camera.,ที่ใช้ครั้งเดียวแล้วทิ้ง,ใคงเยวแวง,Translated
+496,43110,Item_Description,8,18,きれいにそろって,A grown-up's shoes,รองเท้าผู้ใหญ่ที่ถูกถอด,รองเาใหกถอด,Translated
+497,43111,Item_Description,6,13,おいてあった,placed neatly,วางเรียงคู่อย่างเป็นระเบียบ,วางเยงอางเนระเยบ,Translated
+498,43112,Item_Description,9,18,おとなようのクツ。,together. I wonder,ใครเป็นคนเอามาวางไว้ตรงนี้,ใครเนคนเอามาวางไตรง,Translated
+499,43113,Item_Description,7,18,だれが、なんで,who put them here.,แล้ววางไว้ทำไมกันนะ?,แววางไไมนนะ?,Translated
+501,43120,Item_Description,7,16,ひとのものとは,A great big fang,เขี้ยวขนาดมหึมาที่ดูยังไง,เยวขนาดมมางไง,Translated
+502,43121,Item_Description,8,15,おもえないような,that's for sure,ก็ไม่ใช่ฟันของมนุษย์แน่ๆ,ไในของมษแๆ,Translated
+503,43122,Item_Description,8,17,おおきさのキバ。,not from a human.,หรือว่าจะเป็นเขี้ยวของ,หอาจะเนเยวของ,Translated
+504,43123,Item_Description,7,12,おばけのキバが,Did a spirit,วิญญาณตนไหนที่หลุดร่วง,ญญาณตนไหนหดวง,Translated
+505,43124,Item_Description,10,15,ぬけちゃったのかな？,lose its tooth?,ออกมาจากปากกันนะ?,ออกมาจากปากนนะ?,Translated
+506,43130,Item_Description,9,16,みちばたにおちてた,An opened cup of,บะหมี่ถ้วยที่ถูกเปิดฝาทิ้ง,บะหวยกเดฝาง,Translated
+507,43131,Item_Description,7,16,かいふうずみの,noodles that was,เอาไว้กลางถนน,เอาไกลางถนน,Translated
+508,43132,Item_Description,6,18,カップメン。,lying on the road.,ยังมีควันไอร้อนลอยกรุ่น,งคนไออนลอยกน,Translated
+509,43133,Item_Description,6,17,ゆげがでてて,It's steaming and,ขึ้นมาอยู่เลย ดูท่าทาง,นมาอเลย าทาง,Translated
+510,43134,Item_Description,6,18,あったかい。,looks really warm.,กำลังอุ่นน่ากินเชียว,งนานเยว,Translated
+511,43140,Item_Description,8,14,ひとのかみのけが,A furball that,ก้อนขนสีดำที่ดูเหมือน,อนขนเหอน,Translated
+512,43141,Item_Description,8,17,あつまったような,looks like a knot,กลุ่มเส้นผมของคนมัดรวม,กมเนผมของคนดรวม,Translated
+513,43142,Item_Description,7,14,くろいけだま。,of human hair.,กันเป็นปมแน่นหนา,นเนปมแนหนา,Translated
+514,43143,Item_Description,10,14,わたしのかおぐらいの,It's as big as,ขนาดของมันใหญ่พอๆ กับ,ขนาดของนใหพอๆ บ,Translated
+515,43144,Item_Description,8,8,おおきさがある。,my head!,หัวของหนูเลยล่ะ!,วของหเลยะ!,Translated
+516,43150,Item_Description,6,14,おかあさんは,@Mom was taken,@คุณแม่ถูกวิญญาณตนนั้น,@ณแกญญาณตนน,Translated
+517,43151,Item_Description,6,17,あのおばけに,by that spirit...,ลักพาตัวไปแล้ว... หนูต้อง,กพาวไปแว... หอง,Translated
+518,43152,Item_Description,10,14,さらわれたんだ・・・,I have to save,รีบไปช่วยคุณแม่ให้ได้@,บไปวยณแใไ@,Translated
+519,43153,Item_Description,10,19,はやくたすけなきゃ。,her.@ That's what's,บนโน้ตเขียนข้อความเอาไว้,บนโตเยนอความเอาไ,Translated
+520,43154,Item_Description,11,14,・・・ってかかれてる。,written on it.,แบบนั้น...,แบบน...,Translated
+536,44010,Item_Description,10,16,きのいたのきれはし。,Part of a wooden,เศษแผ่นไม้กระดานเก่าๆ,เศษแนไกระดานเาๆ,Translated
+537,44011,Item_Description,9,16,ずっとおいてたのか,board. It's soft,คงโดนตากแดดตากฝนทิ้งไว้,คงโดนตากแดดตากฝนงไ,Translated
+538,44012,Item_Description,9,15,だいぶ いたんでて,from being left,ข้างนอกนานจนเนื้อไม้นิ่ม,างนอกนานจนเอไม,Translated
+539,44013,Item_Description,8,17,のるにはちょっと,outside. It looks,ผุพังไปหมด ดูอันตรายมาก,งไปหมด นตรายมาก,Translated
+540,44014,Item_Description,8,12,たよりない・・・,dangerous...,ถ้าจะลองเหยียบขึ้นไป,าจะลองเหยบนไป,Translated
+551,44040,Item_Description,11,14,たんぼでひろったメモ。,A smudged note,กระดาษโน้ตเปื้อนรอยหมึกที่,กระดาษโตเอนรอยหก,Translated
+552,44041,Item_Description,9,16,シミのようなもじで,"that says, @give",เก็บได้ในทุ่งนา มีตัวหนังสือ,เบไในงนา วหงอ,Translated
+553,44042,Item_Description,9,16,カエセ　カエセ　と,"it back, give it",เขียนหวัดๆว่า@เอาคืนมานะ,เยนหดๆา@เอานมานะ,Translated
+554,44043,Item_Description,9,15,かきなぐられてる。,back.@ I wonder,เอาคืนมานะ@ ไม่รู้ว่าเขียน,เอานมานะ@ ไาเยน,Translated
+555,44044,Item_Description,10,15,だれにあてたのかな？,who it was for.,ถึงใครกันแน่นะ?,งใครนแนะ?,Translated
+556,44050,Item_Description,11,16,たんぼでひろったカギ。,A key I found in,กุญแจที่หนูเก็บได้ในทุ่งนา,ญแจหเบไในงนา,Translated
+557,44051,Item_Description,7,18,どろにつかって,the field. I can't,กลิ่นดินโคลนติดฝังแน่น,กนนโคลนดงแน,Translated
+558,44052,Item_Description,7,16,いたからなのか,get the smell of,จนขัดไม่ออกเลยสักนิด,จนดไออกเลยกด,Translated
+559,44053,Item_Description,7,15,つちのにおいが,dirt off of it.,,,Empty
+561,44060,Item_Description,9,17,あぜみちでひろった,A silver necklace,สร้อยคอสีเงินที่หนูเก็บได้,สอยคอเนหเบไ,Translated
+562,44061,Item_Description,11,18,ぎんいろのネックレス。,I found on a path.,บนทางเดินคันนา,บนทางเนนนา,Translated
+563,44062,Item_Description,5,14,さびついて,It's rusty and,แม้จะขึ้นสนิมและขาดวิ่น,แจะนสมและขาดน,Translated
+564,44063,Item_Description,8,15,ちぎれてるけど、,"torn, but still",ไปแล้ว แต่มันก็ยังคง,ไปแว แนงคง,Translated
+565,44064,Item_Description,8,8,キラキラひかる。,shining.,ส่องประกายระยิบระยับอยู่,องประกายระบระบอ,Translated
+566,44070,Item_Description,8,16,あわいあかいろの,A long nail with,เล็บนิ้วเรียวยาวที่ทาด้วย,เบวเยวยาวทาวย,Translated
+567,44071,Item_Description,7,14,マニュキュアが,light red nail,ยาทาเล็บสีแดงอ่อน,ยาทาเบแดงอน,Translated
+568,44072,Item_Description,10,13,ぬられたながいつめ。,polish on it.,มันถูกฝังปักลึกจมลงไป,นกงกกจมลงไป,Translated
+569,44073,Item_Description,6,13,つちにふかく,It was buried,อยู่ใต้พื้นดิน,อในน,Translated
+570,44074,Item_Description,8,12,つきささってた。,in the dirt.,,,Empty
+571,44080,Item_Description,9,17,みちにまるまってた,An old shirt that,เสื้อเชิ้ตเก่าๆ ที่ถูกขยำ,เอเตเาๆ กข,Translated
+572,44081,Item_Description,7,16,ふるいシャツ。,was balled up on,เป็นก้อนทิ้งไว้ข้างถนน,เนอนงไางถนน,Translated
+573,44082,Item_Description,5,16,ひにやけて,the street. It's,สีผ้าซีดจางเพราะตากแดด,าดจางเพราะตากแดด,Translated
+574,44083,Item_Description,9,17,すっかりクタクタに,all sun faded and,จนสภาพเยินไปหมด,จนสภาพเนไปหมด,Translated
+575,44084,Item_Description,6,8,なっている。,beat up.,,,Empty
+576,44090,Item_Description,7,17,ピンクのすなの,An hourglass with,นาฬิกาทรายที่บรรจุทราย,นากาทรายบรรทราย,Translated
+577,44091,Item_Description,6,16,すなどけい。,pink sand in it.,สีชมพูไว้ข้างใน,ชมไางใน,Translated
+578,44092,Item_Description,8,16,しめってしまって,"It's wet, so the",เพราะข้างในชื้นเปียกน้ำ,เพราะางในนเยก,Translated
+579,44093,Item_Description,9,17,ひっくりかえしても,sand doesn't move,ต่อให้พลิกกลับด้านดู,อใพกกบาน,Translated
+580,44094,Item_Description,8,15,すながおちない。,if you flip it.,เม็ดทรายก็ไม่ยอมไหลลงมา,เดทรายไยอมไหลลงมา,Translated
+581,44100,Item_Description,10,17,いしみたいにかたくて,"Rock hard, but it",แข็งโป๊กเป็นก้อนหิน แถมยัง,แงโกเนอนน แถมง,Translated
+582,44101,Item_Description,10,15,フワフワのくろいカビ,has a soft mold,มีเชื้อราสีดำฟูๆ ขึ้นเกาะ,เอราๆ นเกาะ,Translated
+583,44102,Item_Description,6,14,がはえてる。,growing on it.,เต็มไปหมดเลย,เมไปหมดเลย,Translated
+584,44103,Item_Description,8,17,とてもたべるきに,I don't feel like,หนูไม่รู้สึกอยากกินมัน,หไกอยากนน,Translated
+585,44104,Item_Description,5,10,なれない。,eating it.,เลยแม้แต่นิดเดียว,เลยแแดเยว,Translated
+586,44110,Item_Description,10,14,みるからにふるそうな,A very old and,เชือกเส้นเก่าแก่แห้งกรอบ,เอกเนเาแแงกรอบ,Translated
+587,44111,Item_Description,9,13,ひからびたロープ。,beat-up rope.,ดูทรุดโทรมมาก,ทดโทรมมาก,Translated
+588,44112,Item_Description,9,13,とちゅうでちぎれて,"It's torn, so",ตรงปลายขาดวิ่นไปแล้ว,ตรงปลายขาดนไปแว,Translated
+589,44113,Item_Description,9,13,みじかくなってる。,it's shorter.,เชือกเลยสั้นลงกว่าเดิม,เอกเลยนลงกาเม,Translated
+591,44120,Item_Description,8,16,ふるえたもじで、,In shaky letters,เขียนด้วยลายมือสั่นเทาว่า,เยนวยลายอนเทาา,Translated
+592,44121,Item_Description,7,18,ナイ、カエセ、,"it says, @where is",@อยู่ไหน เอาคืนมานะ,@อไหน เอานมานะ,Translated
+593,44122,Item_Description,8,17,ナイ、ナイ・・・,"it, give it back,",อยู่ไหน อยู่ที่ไหน...,อไหน อไหน...,Translated
+594,44123,Item_Description,10,12,カエセ、カエセ・・・,"where is it,",เอาคืนมานะเอาคืนมานะ@,เอานมานะเอานมานะ@,Translated
+595,44124,Item_Description,8,16,と、かかれてる。,give it back...@,,,Empty
+601,45010,Item_Description,10,16,こうじょうでみつけた,A rusty key that,กุญแจขึ้นสนิมที่หนูเก็บได้,ญแจนสมหเบไ,Translated
+602,45011,Item_Description,8,12,さびついたカギ。,I got at the,จากในโรงงานร้าง,จากในโรงงานาง,Translated
+603,45012,Item_Description,6,14,エントツ、と,factory. I can,พอจะมองเห็นตัวหนังสือจางๆ,พอจะมองเนวหงอจางๆ,Translated
+604,45013,Item_Description,8,16,かかれているのが,barely tell that,ที่สลักไว้บนกุญแจว่า,สกไบนญแจา,Translated
+605,45014,Item_Description,10,18,かすかによみとれる。,it says @chimney.@,@ปล่องไฟ@,@ปองไฟ@,Translated
+616,45040,Item_Description,9,15,こうじょうのおくに,A key from deep,กุญแจที่เก็บได้ลึกเข้าไป,ญแจเบไกเาไป,Translated
+617,45041,Item_Description,7,15,おちてたカギ。,in the factory.,ข้างในโรงงาน มีสายห้อย,างในโรงงาน สายอย,Translated
+618,45042,Item_Description,6,14,こうじょうの,It has a strap,พวงกุญแจเขียนชื่อโรงงาน,พวงญแจเยนอโรงงาน,Translated
+619,45043,Item_Description,8,16,なまえがかかれた,with the name of,แห่งนี้ติดเอาไว้ด้วย,แงดเอาไวย,Translated
+620,45044,Item_Description,11,18,ストラップがついてる。,the factory on it.,,,Empty
+621,45050,Item_Description,7,17,ひろったけど、,"I found this, but",หนูเก็บสมุดเล่มนี้มาได้,หเบสดเมมาไ,Translated
+622,45051,Item_Description,6,16,あけるための,I don't know the,แต่ไม่รู้รหัสสำหรับเปิด,แไรสหบเด,Translated
+623,45052,Item_Description,10,16,ばんごうをしらない。,code to open it.,แม่กุญแจที่ล็อกไว้อยู่,แญแจอกไอ,Translated
+624,45053,Item_Description,7,18,たぶん、ずっと,It's probably been,มันคงถูกล็อกปิดตายแบบนี้,นคงกอกดตายแบบ,Translated
+625,45054,Item_Description,10,19,カギはかかったまま。,locked a long time.,มานานมากแล้วสินะ,มานานมากแวนะ,Translated
+626,45060,Item_Description,7,18,ビーズをいとで,A ring made out of,แหวนที่ทำขึ้นจากลูกปัด,แหวนนจากกด,Translated
+627,45061,Item_Description,7,17,つなぎあわせて,beads and string.,ร้อยเรียงเข้าด้วยกันด้วยด้าย,อยเยงเาวยนวยาย,Translated
+628,45062,Item_Description,9,17,つくられたゆびわ。,It fits perfectly,พอสวมลงบนนิ้วของหนูแล้ว,พอสวมลงบนวของหแว,Translated
+629,45063,Item_Description,8,13,わたしのゆびにも,on my finger.,พอดีเป๊ะเลยล่ะ,พอเะเลยะ,Translated
+631,45070,Item_Description,10,16,アニメキャラクターが,A piece of cloth,เศษผ้าที่ดูเหมือนเคยมี,เศษาเหอนเคย,Translated
+632,45071,Item_Description,9,17,かいてあったらしい,that had an anime,รูปตัวละครอนิเมะสกรีนอยู่,ปวละครอเมะสกนอ,Translated
+633,45072,Item_Description,8,16,ぬののきれはし。,character on it.,แต่สภาพถูกฉีกกระชาก,แสภาพกกกระชาก,Translated
+634,45073,Item_Description,5,16,ごうかいに,It's been ripped,จนขาดรุ่งริ่งไปทั้งผืนเลย,จนขาดงงไปงนเลย,Translated
+635,45074,Item_Description,7,9,やぶられてる。,all over.,,,Empty
+636,45080,Item_Description,7,13,これをつかえば,Maybe I could,บางทีหนูอาจจะใช้ท่อนเหล็กนี้,บางหอาจจะใอนเหก,Translated
+637,45081,Item_Description,11,15,おばけをたおせるかも。,use this on the,จัดการพวกวิญญาณได้นะ,ดการพวกญญาณไนะ,Translated
+638,45082,Item_Description,8,16,でも、わたしには,spirits. But I'm,แต่ตัวหนูยังไม่มีแรงมากพอ,แวหงไแรงมากพอ,Translated
+639,45083,Item_Description,9,15,ちからがたりなくて,not really that,ที่จะเหวี่ยงมันไหวหรอก...,จะเหยงนไหวหรอก...,Translated
+640,45084,Item_Description,8,9,ふりまわせない。,strong...,,,Empty
+641,45090,Item_Description,8,15,このこうじょうが,It's an article,บทความหนังสือพิมพ์สมัยที่,บทความหงอมสย,Translated
+642,45091,Item_Description,8,14,うごいてるころの,from when this,โรงงานแห่งนี้ยังเปิดทำการ,โรงงานแงงเดการ,Translated
+643,45092,Item_Description,9,17,きじがかかれてる。,factory was still,อยู่ในฉบับมีรูปถ่ายตอน,อในฉบปายตอน,Translated
+644,45093,Item_Description,8,15,てつをつくってる,open. There's a,กำลังหลอมเหล็กอยู่ด้วย,งหลอมเหกอวย,Translated
+645,45094,Item_Description,10,17,しゃしんがのってる。,picture of metal.,,,Empty
+651,45110,Item_Description,9,14,てのようなおばけは,"It's torn, but",กระดาษขาดไปเยอะ แต่ตรงนี้,กระดาษขาดไปเยอะ แตรง,Translated
+652,45111,Item_Description,9,19,トンネルへいくほど,this part says more,เขียนไว้ว่า... ยิ่งเดินลึก,เยนไา... งเนก,Translated
+653,45112,Item_Description,9,17,ふえるみたい・・・,hand spirits show,เข้าไปในอุโมงค์เท่าไหร่,เาไปในโมงเาไห,Translated
+654,45113,Item_Description,9,17,ってかいてあるけど,up the deeper you,วิญญาณรูปมือก็จะยิ่งโผล่,ญญาณปอจะงโผ,Translated
+655,45114,Item_Description,11,19,このさきはやぶれてる。,go in the tunnel...,ออกมามากขึ้นเท่านั้น...,ออกมามากนเาน...,Translated
+661,46010,Item_Description,9,16,はやしのいりぐちに,A key I found by,กุญแจที่หนูเก็บได้ตรงทางเข้า,ญแจหเบไตรงทางเา,Translated
+662,46011,Item_Description,8,15,おちていたカギ。,the entrance to,ป่าทึบ ไม่รู้ทำไม,าบ ไไม,Translated
+663,46012,Item_Description,8,14,なぜかひんやりと,the woods. For,แต่มันเย็นเฉียบผิดปกติ,แนเนเยบดปก,Translated
+664,46013,Item_Description,9,17,つめたくなってる。,"some reason, it's",เหมือนจับน้ำแข็งเลยล่ะ,เหอนบแงเลยะ,Translated
+665,46014,Item_Description,0,10,,very cold.,,,Empty
+666,46020,Item_Description,9,17,くびわのきれはし。,Part of a collar.,เศษชิ้นส่วนของปลอกคอ,เศษนวนของปลอกคอ,Translated
+667,46021,Item_Description,4,14,ほのかに,It was freshly,เพิ่งจะถูกซักทำความสะอาดมา,เงจะกกความสะอาดมา,Translated
+668,46022,Item_Description,7,14,あらったあとの,"washed, but it",แต่ก็ยังคงหลงเหลือกลิ่น,แงคงหลงเหอกน,Translated
+669,46023,Item_Description,10,16,ポロのにおいがする。,still has Poro's,ของเจ้าโปโระติดจางๆ อยู่,ของเาโปโระดจางๆ อ,Translated
+670,46024,Item_Description,0,12,,smell on it.,,,Empty
+671,46030,Item_Description,11,19,ちいさなむしのしたい。,"A little, dead bug.",ซากแมลงตัวเล็กๆ ที่ตายแล้ว,ซากแมลงวเกๆ ตายแว,Translated
+672,46031,Item_Description,9,13,かたくてつめたい。,It's cold and,ตัวของมันแข็งและเย็นเฉียบ,วของนแงและเนเยบ,Translated
+673,46032,Item_Description,9,15,それでも、きれいな,"hard. But, it's",แต่ถึงอย่างนั้นปีกของมัน,แงอางนกของน,Translated
+674,46033,Item_Description,6,16,みどりいろに,still pretty and,ก็ยังสะท้อนสีเขียวแวววาว,งสะอนเยวแวววาว,Translated
+675,46034,Item_Description,7,16,ひかっている。,shiny and green.,สวยงามอยู่เลย,สวยงามอเลย,Translated
+676,46040,Item_Description,9,14,こうしゅうでんわを,I need this to,ดูเหมือนจะต้องใช้บัตรนี้,เหอนจะองใตร,Translated
+677,46041,Item_Description,6,18,かけるために,"use the pay phone,",เวลาโทรตู้โทรศัพท์สาธารณะ,เวลาโทรโทรพสาธารณะ,Translated
+678,46042,Item_Description,10,14,ひつようらしいけど、,but I've never,แต่หนูไม่เคยลองใช้มาก่อน,แหไเคยลองใมาอน,Translated
+679,46043,Item_Description,8,17,わたしはつかった,done that before.,เลยสักครั้ง,เลยกคง,Translated
+681,46050,Item_Description,7,18,ビーだまだけど,"It's a marble, but",ลูกแก้วใบหนึ่ง แต่เนื้อแก้ว,กแวใบหง แเอแว,Translated
+682,46051,Item_Description,8,12,ガラスがかけてて,the glass is,บิ่นแตกจนบิดเบี้ยว,นแตกจนดเยว,Translated
+683,46052,Item_Description,7,14,まるくなくて、,chipped and it,ไม่เป็นทรงกลมอีกต่อไป,ไเนทรงกลมกอไป,Translated
+684,46053,Item_Description,7,15,ころがらない。,"isn't round, so",พอวางดูมันเลยกลิ้งไม่ได้,พอวางนเลยกงไไ,Translated
+685,46054,Item_Description,0,14,,it won't roll.,,,Empty
+686,46060,Item_Description,10,18,まんなかでへしおれ、,The middle part is,ดินสอหักครึ่งตรงกลางจน,นสอกคงตรงกลางจน,Translated
+687,46061,Item_Description,8,14,しんがむきだしに,broken and the,เห็นไส้ข้างในโผล่ออกมา,เนไางในโผออกมา,Translated
+688,46062,Item_Description,6,16,なっている。,lead is sticking,แต่ทิ้งไปก็เสียดายแย่,แงไปเยดายแ,Translated
+689,46063,Item_Description,8,13,もったいないから,out. But I'll,หนูขอเก็บเอาไว้ใช้ต่อเอง,หขอเบเอาไใอเอง,Translated
+690,46064,Item_Description,8,13,わたしがつかう。,still use it.,ดีกว่า,กา,Translated
+691,46070,Item_Description,7,17,だいぶむかしの,An old newspaper.,ดูเหมือนเป็นหนังสือพิมพ์เก่า,เหอนเนหงอมเา,Translated
+692,46071,Item_Description,8,18,しんぶんみたい。,There's an article,ในฉบับมีบทความเล่าถึง,ในฉบบทความเาง,Translated
+693,46072,Item_Description,10,16,このまちのちかくの、,about a festival,เทศกาลบูชาภูเขาที่ตั้งอยู่,เทศกาลชาเขางอ,Translated
+694,46073,Item_Description,10,15,やまをまつるおまつり,worshipping the,ใกล้กับเมืองแห่งนี้ด้วย,ใกบเองแงวย,Translated
+695,46074,Item_Description,10,16,についてかかれてる。,nearby mountain.,,,Empty
+706,46100,Item_Description,10,19,さがしてもさがしても,"@I've been looking,",@หนูตามหาเท่าไหร่ก็หาไม่เจอ,@หตามหาเาไหหาไเจอ,Translated
+707,46101,Item_Description,7,16,みつからない。,but I can't find,พวกเราจะไม่ได้เจอกันอีก,พวกเราจะไไเจอนก,Translated
+708,46102,Item_Description,10,17,もうにどとあえない？,you. Are you gone,ตลอดกาลแล้วเหรอ? ไม่เอานะ...@,ตลอดกาลแวเหรอ? ไเอานะ...@,Translated
+709,46103,Item_Description,10,19,そんなのやだよ・・・,forever? Please...@,บนกระดาษเขียนไว้,บนกระดาษเยนไ,Translated
+710,46104,Item_Description,11,16,・・・ってかかれてる。,Is what it says.,แบบนั้น...,แบบน...,Translated
+761,47060,Item_Description,7,16,おねえちゃんが,A charm that Sis,เครื่องรางที่พี่สาวเก็บรักษา,เคองรางสาวเบกษา,Translated
+762,47061,Item_Description,8,17,だいじにもってた,always kept close,ไว้ติดตัวอยู่เสมอ,ไดวอเสมอ,Translated
+763,47062,Item_Description,5,14,おまもり。,to her. When I,พอลองกำเอาไว้ในมือดู,พอลองเอาไในอ,Translated
+764,47063,Item_Description,7,17,にぎるとなぜか,"hold it, it feels",ไม่รู้ทำไมถึงรู้สึกอุ่นๆ,ไไมงกนๆ,Translated
+765,47064,Item_Description,10,13,ちょっとあたたかい。,warm somehow.,ขึ้นมาอย่างประหลาด,นมาอางประหลาด,Translated
+786,48010,Item_Description,7,15,ふるびたメモ。,An old note. It,โน้ตเก่าๆเขียนไว้ว่า,โตเาๆเยนไา,Translated
+787,48011,Item_Description,9,18,さらわれたひとは、,says the kidnapped,คนที่ถูกลักพาตัวไปนั้น,คนกกพาวไปน,Translated
+788,48012,Item_Description,9,16,トンネルのむこうへ,will be taken to,จะถูกพาตัวข้ามไปยัง,จะกพาวามไปง,Translated
+789,48013,Item_Description,8,17,つれていかれる。,the other side of,อีกฟากหนึ่งของอุโมงค์...,กฟากหงของโมง...,Translated
+790,48014,Item_Description,11,11,・・・ってかいてある。,the tunnel.,,,Empty
+791,48020,Item_Description,8,13,つかいふるされて,A used set of,กล่องสีเทียนที่ถูกใช้จน,กองเยนกใจน,Translated
+792,48021,Item_Description,7,16,ちいさくなった,crayons that got,แท่งสั้นกุดลงไปเยอะมาก,แงนดลงไปเยอะมาก,Translated
+793,48022,Item_Description,8,13,クレヨンセット。,really small.,มีหลายแท่งที่หักครึ่ง,หลายแงกคง,Translated
+794,48023,Item_Description,7,15,おれたりしてて,Some are broken,และเยินไปหมดแล้ว,และเนไปหมดแว,Translated
+795,48024,Item_Description,6,13,ぼろぼろだ。,and worn out.,,,Empty
+796,48030,Item_Description,9,16,ほねのかたちをした,A dog toy in the,ของเล่นสุนัขรูปกระดูก,ของเนขปกระก,Translated
+797,48031,Item_Description,10,16,イヌようのおもちゃ。,shape of a bone.,เป็นของโปรดของเจ้าโปโระ,เนของโปรดของเาโปโระ,Translated
+798,48032,Item_Description,9,16,ポロのたからもの。,Poro's favorite.,เลยล่ะ,เลยะ,Translated
+801,48040,Item_Description,9,17,まるくてつやつやの,A round and shiny,ลูกตากลมเกลี้ยงเป็นมันวาว,กตากลมเกยงเนนวาว,Translated
+802,48041,Item_Description,7,16,まるいめだま。,candy ball. It's,ถึงผิวจะแห้งกรังไปแล้ว,งวจะแงกงไปแว,Translated
+803,48042,Item_Description,7,17,かわいてるけど,"dry, but it looks",แต่ก็ยังดูเหมือนมีชีวิตอยู่,แงเหอนตอ,Translated
+804,48043,Item_Description,8,15,いきてるみたいに,like it's alive,และกำลังจ้องมองมาที่หนู,และงองมองมาห,Translated
+805,48044,Item_Description,8,18,こっちをにらむ。,and staring at me.,อย่างไม่วางตาเลย,อางไวางตาเลย,Translated
+806,48050,Item_Description,9,16,わたしのなくなった,I use it to hide,หนูใช้ผ้านี้ปิดบังเบ้าตาซ้าย,หใาดงเาตาาย,Translated
+807,48051,Item_Description,9,17,ひだりめをかくす。,the hole where my,ที่สูญเสียดวงตาไปแล้ว,ญเยดวงตาไปแว,Translated
+808,48052,Item_Description,9,16,みえなくなったけど,eye was. I can't,ถึงจะมองไม่เห็นเหมือนเดิม,งจะมองไเนเหอนเม,Translated
+809,48053,Item_Description,7,16,おねえちゃんを,"see anymore, but",แต่หนูก็ช่วยพี่สาวออกมา,แหวยสาวออกมา,Translated
+810,48054,Item_Description,11,12,たすけることができた。,I saved Sis.,ได้สำเร็จแล้วล่ะ,ไเจแวะ,Translated
+826,49010,Item_Description,7,15,おにんぎょうの,The doll's name,ตุ๊กตาตัวนี้ชื่อเมรี่ซัง,กตาวอเมง,Translated
+827,49011,Item_Description,10,12,なまえはメリーさん。,is Mary. She,เธอเป็นตุ๊กตาที่ขี้เหงามาก,เธอเนกตาเหงามาก,Translated
+828,49012,Item_Description,9,15,とてもさびしがりで,gets lonely and,แถมยังขี้อิจฉาสุดๆ เลยด้วย,แถมงจฉาดๆ เลยวย,Translated
+829,49013,Item_Description,7,15,やきもちやき。,jealous easily.,,,Empty
+836,49030,Item_Description,9,18,きれいなくろかみの,A doll with pretty,ตุ๊กตาญี่ปุ่นผมสีดำเงางาม,กตานผมเงางาม,Translated
+837,49031,Item_Description,7,12,おにんぎょう。,black hair. ,บางครั้งก็รู้สึกเหมือน,บางคงกเหอน,Translated
+838,49032,Item_Description,9,18,たまにめがあうのは,Sometimes it looks,สายตาของมันกำลังจ้อง,สายตาของนงอง,Translated
+839,49033,Item_Description,7,17,きのせいかな？,like it's staring,ลึกเข้ามาในตัวหนูเลย...,กเามาในวหเลย...,Translated
+840,49034,Item_Description,0,8,,into me.,,,Empty
+841,49040,Item_Description,9,16,じめんにうまってた,Someone that was,ใครสักคนที่ถูกฝังอยู่ใต้ดิน,ใครกคนกงอใน,Translated
+842,49041,Item_Description,6,13,だれかさん。,buried in the,เห็นเขานอนดูโดดเดี่ยว,เนเขานอนโดดเยว,Translated
+843,49042,Item_Description,8,17,さびしそうなので,ground. He looked,น่าสงสาร หนูเลยแอบพาเขา,าสงสาร หเลยแอบพาเขา,Translated
+844,49043,Item_Description,10,15,こっそりつれてきた。,"sad, so I snuck",ออกมาอยู่ด้วยกันซะเลย,ออกมาอวยนซะเลย,Translated
+845,49044,Item_Description,0,8,,him out.,,,Empty
+846,49050,Item_Description,8,15,あきちでみつけた,I found this at,หนูเก็บได้จากลานว่างเปล่า,หเบไจากลานางเปา,Translated
+847,49051,Item_Description,8,18,うごかすととても,the vacant lot. It,เวลาไปขยับหรือเตะโดนเข้า,เวลาไปขบหอเตะโดนเา,Translated
+848,49052,Item_Description,6,14,うるさいので,makes a really,มันจะส่งเสียงดังกังวานลั่น,นจะงเยงงงวานน,Translated
+849,49053,Item_Description,7,17,けっちゃだめ。,loud noise when I,เพราะงั้นห้ามเตะเด็ดขาดนะ,เพราะนามเตะเดขาดนะ,Translated
+850,49054,Item_Description,0,8,,kick it.,,,Empty
+851,49060,Item_Description,9,14,ちっちゃなミイラ。,A small mummy.,มัมมี่ขนาดเล็กตัวหนึ่ง,มขนาดเกวหง,Translated
+852,49061,Item_Description,9,17,クチバシがあるのに,It has a beak and,ทั้งที่มีจะงอยปากเหมือนนก,งจะงอยปากเหอนนก,Translated
+853,49062,Item_Description,10,17,てあしにヒレがある。,it also has fins.,แต่แขนขากลับมีครีบด้วย,แแขนขากบคบวย,Translated
+854,49063,Item_Description,7,17,もとのすがたも,I want to see the,อยากเห็นร่างจริงตอนยังมี,อยากเนางจงตอนง,Translated
+855,49064,Item_Description,6,14,みてみたい。,original form.,ชีวิตอยู่จังเลยนะ,ตองเลยนะ,Translated
+856,49070,Item_Description,9,14,ベッドのしたにすむ,A book about a,หนังสือภาพเล่าเรื่องเด็กหญิง,หงอภาพเาเองเกหง,Translated
+857,49071,Item_Description,9,17,おばけのおはなし。,girl and a spirit,กับวิญญาณที่อาศัยอยู่ใต้เตียง,บญญาณอายอใเยง,Translated
+858,49072,Item_Description,9,15,えほんのひょうしで,who lives under,บนหน้าปกทั้งคู่กำลังยิ้ม,บนหาปกงงม,Translated
+859,49073,Item_Description,10,16,おばけとおんなのこが,her bed. They're,แย้มให้กันอย่างสนิทสนม,แมในอางสทสนม,Translated
+860,49074,Item_Description,10,17,なかよくわらってる。,smiling together.,,,Empty
+861,49080,Item_Description,8,17,あつめたぶひんで,Sis fixed it with,พี่สาวช่วยซ่อมมันกลับคืน,สาววยอมนกบน,Translated
+862,49081,Item_Description,7,11,おねえちゃんが,the parts I,สภาพด้วยชิ้นส่วนที่หนูเก็บมา,สภาพวยนวนหเบมา,Translated
+863,49082,Item_Description,11,10,もとにもどしてくれた。,collected.,มันเป็นเครื่องเล่นที่สามารถ,นเนเคองเนสามารถ,Translated
+864,49083,Item_Description,5,14,おんがくが,A machine that,เปิดฟังเสียงเพลงได้ด้วย,เดงเยงเพลงไวย,Translated
+865,49084,Item_Description,7,12,きけるきかい。,plays music.,,,Empty
+866,49090,Item_Description,8,14,ちいさなピンクの,"A kid's small,",รองเท้าแตะเด็กสีชมพูใบจิ๋ว,รองเาแตะเกชมใบว,Translated
+867,49091,Item_Description,10,15,こどもようサンダル。,pink sandal. It,เวลาลองเหยียบลงไปแรงๆ,เวลาลองเหยบลงไปแรงๆ,Translated
+868,49092,Item_Description,7,13,ぎゅっとふむと,makes a funny,มันจะดังปี๊บๆ เป็นเสียง,นจะงบๆ เนเยง,Translated
+869,49093,Item_Description,10,17,まぬけなおとがなる。,noise when I step,ตลกๆ ออกมาด้วยล่ะ,ตลกๆ ออกมาวยะ,Translated
+870,49094,Item_Description,0,6,,on it.,,,Empty
+871,49100,Item_Description,9,17,たばこは２０さいに,You're allowed to,บุหรี่ต้องรอให้โตเป็นผู้ใหญ่,หองรอใโตเนให,Translated
+872,49101,Item_Description,6,17,なってから。,smoke when you're,ก่อนถึงจะสูบได้นะ,อนงจะบไนะ,Translated
+873,49102,Item_Description,9,19,すいがらはちゃんと,a grown-up. But you,แล้วก็ต้องรู้จักทิ้งก้นบุหรี่,แวองกงนห,Translated
+874,49103,Item_Description,7,20,すてないとね。,always have to throw,ให้ถูกที่ถูกทางด้วยล่ะ,ใกกทางวยะ,Translated
+875,49104,Item_Description,0,14,,the butt away.,,,Empty
+876,49110,Item_Description,10,15,がっこうのニワトリが,An egg that the,ไข่ไก่ที่แม่ไก่ในโรงเรียน,ไไแไในโรงเยน,Translated
+877,49111,Item_Description,7,13,うんだタマゴ。,hen at school,เพิ่งจะเบ่งออกมา,เงจะเงออกมา,Translated
+878,49112,Item_Description,7,14,はやくヒヨコが,laid. I hope a,หวังว่าอีกไม่นานลูกเจี๊ยบ,หงากไนานกเยบ,Translated
+879,49113,Item_Description,7,13,うまれてくると,chick hatches,ตัวน้อยจะฟักออกมานะ!,วอยจะกออกมานะ!,Translated
+880,49114,Item_Description,6,5,いいな・・・,soon!,,,Empty
+881,49120,Item_Description,11,15,ふしぎなかたちのビン。,A weird bottle.,ขวดรูปทรงประหลาดใบหนึ่ง,ขวดปทรงประหลาดใบหง,Translated
+882,49121,Item_Description,9,17,いろとかかたちとか,"The color, shape,",ทั้งสีสัน รูปทรง และลูกแก้ว,งน ปทรง และกแว,Translated
+883,49122,Item_Description,8,14,なかのビーダマが,and the marble,ที่กลิ้งอยู่ข้างในชวนให้,กงอางในชวนใ,Translated
+884,49123,Item_Description,9,15,すずしげできれい。,inside makes me,รู้สึกสดชื่นเย็นสบายตาดีจัง,กสดนเนสบายตาง,Translated
+885,49124,Item_Description,6,18,おきにいり。,"feel nice, though.",,,Empty
+886,49130,Item_Description,8,12,なにもかんがえず,If I keep on,ถ้าลองเคาะเล่นไปเรื่อยๆ,าลองเคาะเนไปเอยๆ,Translated
+887,49131,Item_Description,8,14,たたいていると、,"hitting it, it",แบบไม่ต้องคิดอะไร,แบบไองดอะไร,Translated
+888,49132,Item_Description,8,14,だんだんたのしく,makes me kinda,อยู่ๆ ก็รู้สึกสนุกขึ้นมา,อๆ กสกนมา,Translated
+889,49133,Item_Description,6,6,なってくる。,happy.,เฉยเลยแฮะ,เฉยเลยแฮะ,Translated
+891,49140,Item_Description,9,17,パズルをくみたてて,The puzzle pieces,หนูประกอบชิ้นส่วนจิ๊กซอว์,หประกอบนวนกซอ,Translated
+892,49141,Item_Description,7,17,はこができた。,made a box. Seems,จนกลายเป็นรูปกล่องได้แล้ว,จนกลายเนปกองไแว,Translated
+893,49142,Item_Description,9,18,なにかおこりそうで,like something was,นึกว่าจะมีอะไรเกิดขึ้นซะอีก,กาจะอะไรเดนซะก,Translated
+894,49143,Item_Description,9,11,なにもおこらない。,supposed to,แต่สุดท้ายก็ไม่มีอะไรเกิดขึ้น,แดายไอะไรเดน,Translated
+895,49144,Item_Description,0,7,,happen.,,,Empty
+896,49150,Item_Description,8,14,ふちにギザギザの,A special coin,เหรียญ 10 เยนหายากที่มี,เหยญ 10 เยนหายาก,Translated
+897,49151,Item_Description,6,11,みぞがついた,with ridged,รอยหยักเรียงรอบขอบเหรียญ,รอยหกเยงรอบขอบเหยญ,Translated
+898,49152,Item_Description,10,17,めずらしい１０えん。,"edges. It's rare,",มันเป็นเหรียญที่หาดูได้ยาก,นเนเหยญหาไยาก,Translated
+899,49153,Item_Description,8,15,もったいないので,so I don't want,มากจนหนูไม่กล้าเอาไปใช้,มากจนหไกาเอาไปใ,Translated
+900,49154,Item_Description,6,10,つかえない。,to use it.,เลยล่ะ,เลยะ,Translated
+901,49160,Item_Description,8,14,からだがふとくて,A funny little,สัตว์ประหลาดตัวอ้วนป้อม,ตประหลาดววนอม,Translated
+902,49161,Item_Description,10,17,おもしろいいきもの。,thing with a wide,หน้าตาตลกน่ารักดี,หาตาตลกาก,Translated
+903,49162,Item_Description,6,16,かわいいので,"body. It's cute,",ดูๆ ไปก็น่าเอ็นดูเหมือนกัน,ๆ ไปาเนเหอนน,Translated
+904,49163,Item_Description,8,15,ペットにしよう。,so I think I'll,เก็บเอาไว้เลี้ยงดีไหมนะ,เบเอาไเยงไหมนะ,Translated
+905,49164,Item_Description,0,17,,keep it as a pet.,,,Empty
+906,49170,Item_Description,8,14,がんばるあなたへ,A shiny reward,รางวัลสุดแวววาวสำหรับหนู,รางลดแวววาวหบห,Translated
+907,49171,Item_Description,6,13,ぴっかぴかの,"for me, who's",ที่พยายามมาจนถึงที่สุด,พยายามมาจนงด,Translated
+908,49172,Item_Description,7,15,ごほうびです。,doing her best.,ขอแสดงความยินดีด้วยนะ,ขอแสดงความนวยนะ,Translated
+909,49173,Item_Description,6,16,おめでとう。,Congratulations.,ขอบคุณค่ะ,ขอบณะ,Translated
+910,49174,Item_Description,6,10,ありがとう。,Thank you.,,,Empty
+911,49180,Item_Description,7,17,みたこともない,A mechanical part,ชิ้นส่วนเครื่องจักรที่ไม่เคย,นวนเคองกรไเคย,Translated
+912,49181,Item_Description,8,15,きかいのぶひん。,I've never seen,เห็นหน้าตาแบบนี้มาก่อนเลย,เนหาตาแบบมาอนเลย,Translated
+913,49182,Item_Description,7,16,あつめてなおす,before. Do I get,ถ้าเก็บสะสมให้ครบทุกชิ้น,าเบสะสมใครบกน,Translated
+914,49183,Item_Description,10,18,ことはできないかな？,a bunch of them to,จะเอามาประกอบเป็นอะไรได้ไหมนะ?,จะเอามาประกอบเนอะไรไไหมนะ?,Translated
+915,49184,Item_Description,0,16,,build something?,,,Empty
+916,49190,Item_Description,7,17,みたこともない,A mechanical part,ชิ้นส่วนเครื่องจักรที่ไม่เคย,นวนเคองกรไเคย,Translated
+917,49191,Item_Description,8,15,きかいのぶひん。,I've never seen,เห็นหน้าตาแบบนี้มาก่อนเลย,เนหาตาแบบมาอนเลย,Translated
+918,49192,Item_Description,7,16,あつめてなおす,before. Do I get,ถ้าเก็บสะสมให้ครบทุกชิ้น,าเบสะสมใครบกน,Translated
+919,49193,Item_Description,10,18,ことはできないかな？,a bunch of them to,จะเอามาประกอบเป็นอะไรได้ไหมนะ?,จะเอามาประกอบเนอะไรไไหมนะ?,Translated
+920,49194,Item_Description,0,16,,build something?,,,Empty
+921,49200,Item_Description,7,17,みたこともない,A mechanical part,ชิ้นส่วนเครื่องจักรที่ไม่เคย,นวนเคองกรไเคย,Translated
+922,49201,Item_Description,8,15,きかいのぶひん。,I've never seen,เห็นหน้าตาแบบนี้มาก่อนเลย,เนหาตาแบบมาอนเลย,Translated
+923,49202,Item_Description,7,16,あつめてなおす,before. Do I get,ถ้าเก็บสะสมให้ครบทุกชิ้น,าเบสะสมใครบกน,Translated
+924,49203,Item_Description,10,18,ことはできないかな？,a bunch of them to,จะเอามาประกอบเป็นอะไรได้ไหมนะ?,จะเอามาประกอบเนอะไรไไหมนะ?,Translated
+925,49204,Item_Description,0,16,,build something?,,,Empty
+926,49210,Item_Description,7,17,みたこともない,A mechanical part,ชิ้นส่วนเครื่องจักรที่ไม่เคย,นวนเคองกรไเคย,Translated
+927,49211,Item_Description,8,15,きかいのぶひん。,I've never seen,เห็นหน้าตาแบบนี้มาก่อนเลย,เนหาตาแบบมาอนเลย,Translated
+928,49212,Item_Description,7,16,あつめてなおす,before. Do I get,ถ้าเก็บสะสมให้ครบทุกชิ้น,าเบสะสมใครบกน,Translated
+929,49213,Item_Description,10,18,ことはできないかな？,a bunch of them to,จะเอามาประกอบเป็นอะไรได้ไหมนะ?,จะเอามาประกอบเนอะไรไไหมนะ?,Translated
+930,49214,Item_Description,0,16,,build something?,,,Empty
+931,49220,Item_Description,7,17,みたこともない,A mechanical part,ชิ้นส่วนเครื่องจักรที่ไม่เคย,นวนเคองกรไเคย,Translated
+932,49221,Item_Description,8,15,きかいのぶひん。,I've never seen,เห็นหน้าตาแบบนี้มาก่อนเลย,เนหาตาแบบมาอนเลย,Translated
+933,49222,Item_Description,7,16,あつめてなおす,before. Do I get,ถ้าเก็บสะสมให้ครบทุกชิ้น,าเบสะสมใครบกน,Translated
+934,49223,Item_Description,10,18,ことはできないかな？,a bunch of them to,จะเอามาประกอบเป็นอะไรได้ไหมนะ?,จะเอามาประกอบเนอะไรไไหมนะ?,Translated
+935,49224,Item_Description,0,16,,build something?,,,Empty
+936,49230,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+937,49231,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+938,49232,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+939,49233,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+941,49240,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+942,49241,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+943,49242,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+944,49243,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+946,49250,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+947,49251,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+948,49252,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+949,49253,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+951,49260,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+952,49261,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+953,49262,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+954,49263,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+956,49270,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+957,49271,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+958,49272,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+959,49273,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+961,49280,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+962,49281,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+963,49282,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+964,49283,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+966,49290,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+967,49291,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+968,49292,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+969,49293,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+971,49300,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+972,49301,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+973,49302,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+974,49303,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+976,49310,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+977,49311,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+978,49312,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+979,49313,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+981,49320,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+982,49321,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+983,49322,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+984,49323,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+986,49330,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+987,49331,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+988,49332,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+989,49333,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+991,49340,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+992,49341,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+993,49342,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+994,49343,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+996,49350,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+997,49351,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+998,49352,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+999,49353,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1001,49360,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1002,49361,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1003,49362,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1004,49363,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1006,49370,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1007,49371,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1008,49372,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1009,49373,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1011,49380,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1012,49381,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1013,49382,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1014,49383,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1016,49390,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1017,49391,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1018,49392,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1019,49393,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1021,49400,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1022,49401,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1023,49402,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1024,49403,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1026,49410,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1027,49411,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1028,49412,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1029,49413,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1031,49420,Item_Description,7,11,りったいてきな,A 3D puzzle,ชิ้นส่วนของจิ๊กซอว์สามมิติ,นวนของกซอสาม,Translated
+1032,49421,Item_Description,8,17,パズルのぶひん。,piece. Let's find,ลองออกตามหาให้ครบทุกชิ้น,ลองออกตามหาใครบกน,Translated
+1033,49422,Item_Description,7,12,あつめてもとの,them all and,แล้วนำมาต่อกลับเป็นรูปร่าง,แวมาอกบเนปาง,Translated
+1034,49423,Item_Description,8,17,かたちにしよう！,build the puzzle!,ที่สมบูรณ์กันเถอะ!,สมรนเถอะ!,Translated
+1048,51010,Bulletin_Board_Lore,19,30,イヌのなきごえによる　そうおんひがいが,There have been multiple noise,ได้รับแจ้งเรื่องร้องเรียน,ไบแงเององเยน,Translated
+1049,51011,Bulletin_Board_Lore,10,34,たはつしております。,complaints filed for barking dogs.,เหตุรำคาญจากเสียงสุนัขเห่า,เหคาญจากเยงขเา,Translated
+1050,51012,Bulletin_Board_Lore,19,37,ペットはかいぬしが　せきにんをもって、,It is the responsibility of the pet's,เข้ามาเป็นจำนวนมาก เจ้าของ,เามาเนนวนมาก เาของ,Translated
+1051,51013,Bulletin_Board_Lore,10,37,しつけをしましょう。,owner to properly train their animal.,กรุณาดูแลและฝึกสัตว์เลี้ยง,กณาแลและกตเยง,Translated
+1052,51020,Bulletin_Board_Lore,19,30,イヌのなきごえによる　そうおんひがいが,There have been multiple noise,ได้รับแจ้งเรื่องร้องเรียน,ไบแงเององเยน,Translated
+1053,51021,Bulletin_Board_Lore,10,34,たはつしております。,complaints filed for barking dogs.,เหตุรำคาญจากเสียงสุนัขเห่า,เหคาญจากเยงขเา,Translated
+1054,51022,Bulletin_Board_Lore,19,37,ペットはかいぬしが　せきにんをもって、,It is the responsibility of the pet's,เข้ามาเป็นจำนวนมาก เจ้าของ,เามาเนนวนมาก เาของ,Translated
+1055,51023,Bulletin_Board_Lore,10,37,しつけをしましょう。,owner to properly train their animal.,กรุณาดูแลและฝึกสัตว์เลี้ยง,กณาแลและกตเยง,Translated
+1056,51030,Bulletin_Board_Lore,15,28,ちいさなメモがはってある・・・,There's a small note here...,มีกระดาษโน้ตใบเล็กแปะอยู่...,กระดาษโตใบเกแปะอ...,Translated
+1057,51031,Bulletin_Board_Lore,12,33,かつてさかえたこのまちも,"@This town was once so alive, but",@เมืองที่เคยรุ่งเรืองแห่งนี้,@เองเคยงเองแง,Translated
+1058,51032,Bulletin_Board_Lore,13,29,いまはもう、さびれるだけ。,now it's just going to rust.@,บัดนี้มีแต่จะผุพังเสื่อมโทรมลง@,ดแจะงเอมโทรมลง@,Translated
+1059,51110,Bulletin_Board_Lore,20,38,いけに　いしを　なげいれないでください。,Please do not throw rocks in the pond.,กรุณาอย่าโยนก้อนหินลงไปในบ่อน้ำ,กณาอาโยนอนนลงไปในอ,Translated
+1060,51120,Bulletin_Board_Lore,20,38,いけに　いしを　なげいれないでください。,Please do not throw rocks in the pond.,กรุณาอย่าโยนก้อนหินลงไปในบ่อน้ำ,กณาอาโยนอนนลงไปในอ,Translated
+1061,51130,Bulletin_Board_Lore,11,38,１話掲示板奥チェック2,Episode 1 Bulletin Board Depth Check 2,กระดานข่าวบทที่ 1 จุดเช็กด้านใน 2,กระดานาวบท 1 ดเกานใน 2,Translated
+1062,51210,Bulletin_Board_Lore,5,13,ブランコだ,It's a swing.,ชิงช้าล่ะ,งาะ,Translated
+1063,51211,Bulletin_Board_Lore,21,42,おちるとあぶないから　ひとりでのっちゃだめ,I shouldn't swing by myself. I might fall.,ถ้าเล่นคนเดียวอาจตกได้ ห้ามเล่นนะ,าเนคนเยวอาจตกไ ามเนนะ,Translated
+1064,51220,Bulletin_Board_Lore,5,13,ブランコだ,It's a swing.,ชิงช้าล่ะ,งาะ,Translated
+1065,51221,Bulletin_Board_Lore,21,42,おちるとあぶないから　ひとりでのっちゃだめ,I shouldn't swing by myself. I might fall.,ถ้าเล่นคนเดียวอาจตกได้ ห้ามเล่นนะ,าเนคนเยวอาจตกไ ามเนนะ,Translated
+1066,51230,Bulletin_Board_Lore,5,13,ブランコだ,It's a swing.,ชิงช้าล่ะ,งาะ,Translated
+1067,51231,Bulletin_Board_Lore,21,42,おちるとあぶないから　ひとりでのっちゃだめ,I shouldn't swing by myself. I might fall.,ถ้าเล่นคนเดียวอาจตกได้ ห้ามเล่นนะ,าเนคนเยวอาจตกไ ามเนนะ,Translated
+1068,51310,Bulletin_Board_Lore,6,18,すべりだいだ,It's an old slide.,สไลเดอร์เก่านี่นา,สไลเดอเานา,Translated
+1069,51311,Bulletin_Board_Lore,17,29,ふるいから　のるとグラグラゆれるよ,It wobbles when I play on it.,พอขึ้นไปเล่นแล้วมันโยกเยกไปหมดเลย,พอนไปเนแวนโยกเยกไปหมดเลย,Translated
+1070,51320,Bulletin_Board_Lore,6,18,すべりだいだ,It's an old slide.,สไลเดอร์เก่านี่นา,สไลเดอเานา,Translated
+1071,51321,Bulletin_Board_Lore,17,29,ふるいから　のるとグラグラゆれるよ,It wobbles when I play on it.,พอขึ้นไปเล่นแล้วมันโยกเยกไปหมดเลย,พอนไปเนแวนโยกเยกไปหมดเลย,Translated
+1072,51330,Bulletin_Board_Lore,6,18,すべりだいだ,It's an old slide.,สไลเดอร์เก่านี่นา,สไลเดอเานา,Translated
+1073,51331,Bulletin_Board_Lore,17,29,ふるいから　のるとグラグラゆれるよ,It wobbles when I play on it.,พอขึ้นไปเล่นแล้วมันโยกเยกไปหมดเลย,พอนไปเนแวนโยกเยกไปหมดเลย,Translated
+1074,51410,Bulletin_Board_Lore,10,17,イヌようのおうちだ。,It's a dog house.,บ้านสุนัขล่ะ,านขะ,Translated
+1075,51411,Bulletin_Board_Lore,13,28,いま、なかにポロはいない。,Poro isn't inside right now.,ตอนนี้โปโระไม่ได้อยู่ข้างในเลย,ตอนโปโระไไอางในเลย,Translated
+1076,51412,Bulletin_Board_Lore,8,7,ポロ・・・・・・,Poro...,โปโระ...,โปโระ...,Translated
+1077,51420,Bulletin_Board_Lore,10,17,イヌようのおうちだ。,It's a dog house.,บ้านสุนัขล่ะ,านขะ,Translated
+1078,51421,Bulletin_Board_Lore,13,28,いま、なかにポロはいない。,Poro isn't inside right now.,ตอนนี้โปโระไม่ได้อยู่ข้างในเลย,ตอนโปโระไไอางในเลย,Translated
+1079,51422,Bulletin_Board_Lore,8,7,ポロ・・・・・・,Poro...,โปโระ...,โปโระ...,Translated
+1080,51430,Bulletin_Board_Lore,10,17,イヌようのおうちだ。,It's a dog house.,บ้านสุนัขล่ะ,านขะ,Translated
+1081,51431,Bulletin_Board_Lore,13,28,いま、なかにポロはいない。,Poro isn't inside right now.,ตอนนี้โปโระไม่ได้อยู่ข้างในเลย,ตอนโปโระไไอางในเลย,Translated
+1082,51432,Bulletin_Board_Lore,8,7,ポロ・・・・・・,Poro...,โปโระ...,โปโระ...,Translated
+1083,52010,Bulletin_Board_Lore,12,22,たんぼの、きたがわにある,A young woman has gone,แจ้งเหตุหญิงสาวหายตัวไป,แงเหหงสาวหายวไป,Translated
+1084,52011,Bulletin_Board_Lore,13,27,とうげで　わかいじょせいが,missing near the North pass,บริเวณทางผ่านฝั่งทิศเหนือ,บเวณทางานงศเหอ,Translated
+1085,52012,Bulletin_Board_Lore,14,19,ゆくえふめいになっています。,of the rice fields.,ของทุ่งนา...,ของงนา...,Translated
+1086,52013,Bulletin_Board_Lore,15,3,・・・・・・・・・・・・・・・,...,...,...,Translated
+1087,52014,Bulletin_Board_Lore,12,6,・・・・・・・・・あっ！,...Ah!,...อ๊ะ!,...ะ!,Translated
+1088,52015,Bulletin_Board_Lore,13,33,すみっこにラクガキがある！,There's a scribble on the corner!,มีรอยขีดเขียนอยู่ที่มุมป้ายด้วย!,รอยดเยนอมายวย!,Translated
+1089,52016,Bulletin_Board_Lore,19,38,がっこうのプールのそばのおじぞうさん。,@The Jizo Statue near the school pool.,@รูปปั้นจิโซใกล้สระว่ายน้ำโรงเรียน,@ปนโซใกสระายโรงเยน,Translated
+1090,52017,Bulletin_Board_Lore,20,29,そのちかくにある、せのひくい　きのしたに,There is a secret path by the,ใต้ต้นไม้ต้นเตี้ยที่อยู่ใกล้ๆ,ในไนเยอใกๆ,Translated
+1091,52018,Bulletin_Board_Lore,11,18,ぬけあながかくれてる。,short tree nearby.,มีโพรงทางลับซ่อนอยู่,โพรงทางบอนอ,Translated
+1092,52019,Bulletin_Board_Lore,21,38,とおったあとは、はっぱであなをかくすこと！,Hide the path with leaves behind you!@,พอผ่านแล้วอย่าลืมเอาใบไม้ปิดไว้ด้วย!@,พอานแวอามเอาใบไดไวย!@,Translated
+1093,52020,Bulletin_Board_Lore,12,22,たんぼの、きたがわにある,A young woman has gone,แจ้งเหตุหญิงสาวหายตัวไป,แงเหหงสาวหายวไป,Translated
+1094,52021,Bulletin_Board_Lore,13,27,とうげで　わかいじょせいが,missing near the North pass,บริเวณทางผ่านฝั่งทิศเหนือ,บเวณทางานงศเหอ,Translated
+1095,52022,Bulletin_Board_Lore,14,19,ゆくえふめいになっています。,of the rice fields.,ของทุ่งนา...,ของงนา...,Translated
+1096,52023,Bulletin_Board_Lore,15,3,・・・・・・・・・・・・・・・,...,...,...,Translated
+1097,52024,Bulletin_Board_Lore,12,6,・・・・・・・・・あっ！,...Ah!,...อ๊ะ!,...ะ!,Translated
+1098,52025,Bulletin_Board_Lore,13,33,すみっこにラクガキがある！,There's a scribble on the corner!,มีรอยขีดเขียนอยู่ที่มุมป้ายด้วย!,รอยดเยนอมายวย!,Translated
+1099,52026,Bulletin_Board_Lore,19,38,がっこうのプールのそばのおじぞうさん。,@The Jizo Statue near the school pool.,@รูปปั้นจิโซใกล้สระว่ายน้ำโรงเรียน,@ปนโซใกสระายโรงเยน,Translated
+1100,52027,Bulletin_Board_Lore,20,29,そのちかくにある、せのひくい　きのしたに,There is a secret path by the,ใต้ต้นไม้ต้นเตี้ยที่อยู่ใกล้ๆ,ในไนเยอใกๆ,Translated
+1101,52028,Bulletin_Board_Lore,11,18,ぬけあながかくれてる。,short tree nearby.,มีโพรงทางลับซ่อนอยู่,โพรงทางบอนอ,Translated
+1102,52029,Bulletin_Board_Lore,21,38,とおったあとは、はっぱであなをかくすこと！,Hide the path with leaves behind you!@,พอผ่านแล้วอย่าลืมเอาใบไม้ปิดไว้ด้วย!@,พอานแวอามเอาใบไดไวย!@,Translated
+1103,52030,Bulletin_Board_Lore,12,6,・・・・・・・・・あっ！,...Ah!,...อ๊ะ!,...ะ!,Translated
+1104,52031,Bulletin_Board_Lore,13,33,すみっこにラクガキがある！,There's a scribble on the corner!,มีรอยขีดเขียนอยู่ที่มุมป้ายด้วย!,รอยดเยนอมายวย!,Translated
+1105,52032,Bulletin_Board_Lore,19,38,がっこうのプールのそばのおじぞうさん。,@The Jizo Statue near the school pool.,@รูปปั้นจิโซใกล้สระว่ายน้ำโรงเรียน,@ปนโซใกสระายโรงเยน,Translated
+1106,52033,Bulletin_Board_Lore,20,29,そのちかくにある、せのひくい　きのしたに,There is a secret path by the,ใต้ต้นไม้ต้นเตี้ยที่อยู่ใกล้ๆ,ในไนเยอใกๆ,Translated
+1107,52034,Bulletin_Board_Lore,11,18,ぬけあながかくれてる。,short tree nearby.,มีโพรงทางลับซ่อนอยู่,โพรงทางบอนอ,Translated
+1108,52035,Bulletin_Board_Lore,21,38,とおったあとは、はっぱであなをかくすこと！,Hide the path with leaves behind you!@,พอผ่านแล้วอย่าลืมเอาใบไม้ปิดไว้ด้วย!@,พอานแวอามเอาใบไดไวย!@,Translated
+1109,52110,Bulletin_Board_Lore,18,36,プールのカギと　ニワトリごやのカギが,The keys to the pool and the keys to,กุญแจสระว่ายน้ำกับกุญแจเล้าไก่,ญแจสระายบญแจเาไ,Translated
+1110,52111,Bulletin_Board_Lore,10,29,ふんしつしています。,the chicken coop are missing.,ได้สูญหายไป นักเรียนที่เก็บไว้,ไญหายไป กเยนเบไ,Translated
+1111,52112,Bulletin_Board_Lore,13,31,カギをもっているせいとは、,The student who has them should,กรุณานำมาส่งคืนที่ห้องพักครู,กณามางนองกค,Translated
+1112,52113,Bulletin_Board_Lore,21,26,しょくいんしつまでへんきゃくしてください。,return them to the office.,โดยด่วนด้วย,โดยวนวย,Translated
+1113,52120,Bulletin_Board_Lore,18,36,プールのカギと　ニワトリごやのカギが,The keys to the pool and the keys to,กุญแจสระว่ายน้ำกับกุญแจเล้าไก่,ญแจสระายบญแจเาไ,Translated
+1114,52121,Bulletin_Board_Lore,10,29,ふんしつしています。,the chicken coop are missing.,ได้สูญหายไป นักเรียนที่เก็บไว้,ไญหายไป กเยนเบไ,Translated
+1115,52122,Bulletin_Board_Lore,13,31,カギをもっているせいとは、,The student who has them should,กรุณานำมาส่งคืนที่ห้องพักครู,กณามางนองกค,Translated
+1116,52123,Bulletin_Board_Lore,21,26,しょくいんしつまでへんきゃくしてください。,return them to the office.,โดยด่วนด้วย,โดยวนวย,Translated
+1117,52130,Bulletin_Board_Lore,13,22,むかし　がっこうのプールで,"@Long ago, a girl went",@นานมาแล้ว เคยมีเด็กผู้หญิงคนหนึ่ง,@นานมาแว เคยเกหงคนหง,Translated
+1118,52131,Bulletin_Board_Lore,15,27,ひとりの　おんなのこがきえた。,missing in the school pool.,หายตัวไปในสระว่ายน้ำของโรงเรียน,หายวไปในสระายของโรงเยน,Translated
+1119,52132,Bulletin_Board_Lore,9,33,みんなでさがしても,"Everyone looked for her, but they",ทุกคนช่วยกันออกตามหาเท่าไหร่,กคนวยนออกตามหาเาไห,Translated
+1120,52133,Bulletin_Board_Lore,17,31,かみのけ１ぽんもみつからなかった。,didn't even find a single hair.,ก็หาไม่พบแม้แต่เส้นผมสักเส้นเดียว,หาไพบแแเนผมกเนเยว,Translated
+1121,52134,Bulletin_Board_Lore,19,33,いまもまだ　おんなのこはプールにいて、,"Legend has it, she's still in the",เล่ากันว่าเธอยังติดอยู่ในสระน้ำนั้น,เานาเธองดอในสระน,Translated
+1122,52135,Bulletin_Board_Lore,18,24,だれかに　たすけをもとめてるらしい。,"pool, trying to get out.",และคอยร้องขอความช่วยเหลืออยู่เสมอ,และคอยองขอความวยเหออเสมอ,Translated
+1123,52136,Bulletin_Board_Lore,18,30,そのせいで、よなかになるとプールが、,"Because of her, the pool turns",เพราะแบบนั้น พอถึงเวลาเที่ยงคืน,เพราะแบบน พองเวลาเยงน,Translated
+1124,52137,Bulletin_Board_Lore,13,17,まっかにそまることがある。,red at midnight.@,น้ำในสระจึงกลายเป็นสีแดงฉาน...@,ในสระงกลายเนแดงฉาน...@,Translated
+1125,52210,Bulletin_Board_Lore,18,38,がっこうの　よこにある　おじぞうさん,@The Jizo Statue near the school pool.,@รูปปั้นจิโซใกล้สระว่ายน้ำโรงเรียน,@ปนโซใกสระายโรงเยน,Translated
+1126,52211,Bulletin_Board_Lore,17,29,そのそばの　せのひくい　きのしたに,There is a secret path by the,มีทางลับซ่อนอยู่ตรงใต้ต้นไม้,ทางบอนอตรงในไ,Translated
+1127,52212,Bulletin_Board_Lore,11,35,ぬけあなが　かくれてる,short tree near it. But remember to,ต้นเตี้ยๆ แถวนั้น แต่พอผ่านแล้ว,นเยๆ แถวน แพอานแว,Translated
+1128,52213,Bulletin_Board_Lore,20,38,とおったあとは　はっぱであなをかくすこと,hide the path with leaves behind you.@,อย่าลืมเอาใบไม้มาปิดบังทางไว้ด้วยล่ะ@,อามเอาใบไมาดงทางไวยะ@,Translated
+1129,52220,Bulletin_Board_Lore,18,38,がっこうの　よこにある　おじぞうさん,@The Jizo Statue near the school pool.,@รูปปั้นจิโซใกล้สระว่ายน้ำโรงเรียน,@ปนโซใกสระายโรงเยน,Translated
+1130,52221,Bulletin_Board_Lore,17,29,そのそばの　せのひくい　きのしたに,There is a secret path by the,มีทางลับซ่อนอยู่ตรงใต้ต้นไม้,ทางบอนอตรงในไ,Translated
+1131,52222,Bulletin_Board_Lore,11,35,ぬけあなが　かくれてる,short tree near it. But remember to,ต้นเตี้ยๆ แถวนั้น แต่พอผ่านแล้ว,นเยๆ แถวน แพอานแว,Translated
+1132,52223,Bulletin_Board_Lore,20,38,とおったあとは　はっぱであなをかくすこと,hide the path with leaves behind you.@,อย่าลืมเอาใบไม้มาปิดบังทางไว้ด้วยล่ะ@,อามเอาใบไมาดงทางไวยะ@,Translated
+1133,52310,Bulletin_Board_Lore,13,25,このさき・・・ニワトリごや,Up ahead... Chicken Coop.,ตรงไปข้างหน้า... เล้าไก่,ตรงไปางหา... เาไ,Translated
+1134,52311,Bulletin_Board_Lore,21,32,ひだり・・・ごみすてば　　みぎ・・・プール,Left... Dumpster. Right... Pool.,ซ้าย... จุดทิ้งขยะ  ขวา... สระว่ายน้ำ,าย... ดงขยะ  ขวา... สระาย,Translated
+1135,52320,Bulletin_Board_Lore,13,25,このさき・・・ニワトリごや,Up ahead... Chicken Coop.,ตรงไปข้างหน้า... เล้าไก่,ตรงไปางหา... เาไ,Translated
+1136,52321,Bulletin_Board_Lore,21,32,ひだり・・・ごみすてば　　みぎ・・・プール,Left... Dumpster. Right... Pool.,ซ้าย... จุดทิ้งขยะ  ขวา... สระว่ายน้ำ,าย... ดงขยะ  ขวา... สระาย,Translated
+1137,52410,Bulletin_Board_Lore,10,25,このさきごみすてば。,The Dumpster is up ahead.,ข้างหน้าคือจุดทิ้งขยะ,างหาอดงขยะ,Translated
+1139,52412,Bulletin_Board_Lore,7,21,ごみすてばには,You can find a lot of,แถวจุดทิ้งขยะมีข้าวของ,แถวดงขยะาวของ,Translated
+1140,52413,Bulletin_Board_Lore,15,18,ものがたくさんおいてあります。,stuff at the dump.,วางกองอยู่เต็มไปหมดเลย,วางกองอเมไปหมดเลย,Translated
+1141,52414,Bulletin_Board_Lore,7,18,あぶないので、,"It's dangerous, so",มันอันตรายมาก เพราะงั้น,นนตรายมาก เพราะน,Translated
+1142,52415,Bulletin_Board_Lore,19,25,ぜったいにはしらないようにしましょう。,I shouldn't run in there.,ห้ามวิ่งเล่นแถวนี้นะ,ามงเนแถวนะ,Translated
+1143,52420,Bulletin_Board_Lore,10,25,このさきごみすてば。,The Dumpster is up ahead.,ข้างหน้าคือจุดทิ้งขยะ,างหาอดงขยะ,Translated
+1145,52422,Bulletin_Board_Lore,7,21,ごみすてばには,You can find a lot of,แถวจุดทิ้งขยะมีข้าวของ,แถวดงขยะาวของ,Translated
+1146,52423,Bulletin_Board_Lore,15,18,ものがたくさんおいてあります。,stuff at the dump.,วางกองอยู่เต็มไปหมดเลย,วางกองอเมไปหมดเลย,Translated
+1147,52424,Bulletin_Board_Lore,7,18,あぶないので、,"It's dangerous, so",มันอันตรายมาก เพราะงั้น,นนตรายมาก เพราะน,Translated
+1148,52425,Bulletin_Board_Lore,19,25,ぜったいにはしらないようにしましょう。,I shouldn't run in there.,ห้ามวิ่งเล่นแถวนี้นะ,ามงเนแถวนะ,Translated
+1149,52430,Bulletin_Board_Lore,13,20,きたないもじの、らくがきが,"There's messy, small",มีลายมือขยุกขยิกตัวเล็กๆ,ลายอขกขกวเกๆ,Translated
+1150,52431,Bulletin_Board_Lore,15,26,すみっこにちいさくかいてある。,handwriting in the corner.,เขียนแอบเอาไว้ตรงมุมกระดาษ,เยนแอบเอาไตรงมกระดาษ,Translated
+1151,52432,Bulletin_Board_Lore,7,14,よんでみよう！,Let's read it!,ลองอ่านดูดีกว่า!,ลองานกา!,Translated
+1153,52434,Bulletin_Board_Lore,10,21,ニワトリごやのカギは,@I dropped the key to,@ฉันเผลอทำกุญแจเล้าไก่,@นเผลอญแจเาไ,Translated
+1154,52435,Bulletin_Board_Lore,15,33,ごみすてばに　おとしちゃった！,the Chicken Coop at the Dumpster!,หล่นหายไปที่จุดทิ้งขยะแล้ว!,หนหายไปดงขยะแว!,Translated
+1155,52436,Bulletin_Board_Lore,12,29,・・・わざとじゃ　ないよ,I didn't do it on purpose...@,...ไม่ได้ตั้งใจสักหน่อยนะ...@,...ไไงใจกหอยนะ...@,Translated
+1156,52510,Bulletin_Board_Lore,15,29,ダンボールでできた、テントだ。,A tent made out of cardboard.,เต็นท์ที่สร้างขึ้นมาจากกล่องกระดาษ,เนสางนมาจากกองกระดาษ,Translated
+1157,52511,Bulletin_Board_Lore,19,35,つぎはぎらだけで、いまにもたおれそう。,It looks like it's gonna fall over.,แปะปะจนดูเหมือนจะพังล้มลงมาแล้ว,แปะปะจนเหอนจะงมลงมาแว,Translated
+1158,52512,Bulletin_Board_Lore,14,21,だれがつくったんだろ・・・？,I wonder who made it.,ใครเป็นคนสร้างขึ้นมากันนะ...?,ใครเนคนสางนมานนะ...?,Translated
+1159,52520,Bulletin_Board_Lore,15,29,ダンボールでできた、テントだ。,A tent made out of cardboard.,เต็นท์ที่สร้างขึ้นมาจากกล่องกระดาษ,เนสางนมาจากกองกระดาษ,Translated
+1160,52521,Bulletin_Board_Lore,19,35,つぎはぎらだけで、いまにもたおれそう。,It looks like it's gonna fall over.,แปะปะจนดูเหมือนจะพังล้มลงมาแล้ว,แปะปะจนเหอนจะงมลงมาแว,Translated
+1161,52522,Bulletin_Board_Lore,14,21,だれがつくったんだろ・・・？,I wonder who made it.,ใครเป็นคนสร้างขึ้นมากันนะ...?,ใครเนคนสางนมานนะ...?,Translated
+1162,52530,Bulletin_Board_Lore,15,29,ダンボールでできた、テントだ。,A tent made out of cardboard.,เต็นท์ที่สร้างขึ้นมาจากกล่องกระดาษ,เนสางนมาจากกองกระดาษ,Translated
+1163,52531,Bulletin_Board_Lore,19,35,つぎはぎらだけで、いまにもたおれそう。,It looks like it's gonna fall over.,แปะปะจนดูเหมือนจะพังล้มลงมาแล้ว,แปะปะจนเหอนจะงมลงมาแว,Translated
+1164,52532,Bulletin_Board_Lore,14,21,だれがつくったんだろ・・・？,I wonder who made it.,ใครเป็นคนสร้างขึ้นมากันนะ...?,ใครเนคนสางนมานนะ...?,Translated
+1165,52610,Bulletin_Board_Lore,20,34,がっこうでいちばんおおきな、さくらのき。,The biggest cherry tree in school.,ต้นซากุระที่ใหญ่ที่สุดในโรงเรียน,นซาระใหดในโรงเยน,Translated
+1166,52611,Bulletin_Board_Lore,16,37,ねもとにしたいがうまってるとか、,"People say someone's buried under it,",ลือกันว่ามีศพถูกฝังอยู่ใต้ราก,อนาศพกงอใราก,Translated
+1167,52612,Bulletin_Board_Lore,14,36,くびをつったひとがいるとか、,"and someone hanged themselves on it,",บ้างก็ว่าเคยมีคนผูกคอตายที่นี่,างาเคยคนกคอตาย,Translated
+1168,52613,Bulletin_Board_Lore,17,39,きったらあかい　ちをながしたとか、,and it'll start bleeding if you cut it.,บ้างก็ว่าถ้าฟันจะมีเลือดไหลออกมา,างาานจะเอดไหลออกมา,Translated
+1169,52614,Bulletin_Board_Lore,14,17,びっくりするぐらいたくさんの,There are tons of,มีข่าวลือแปลกๆ เกี่ยวกับต้นไม้นี้,าวอแปลกๆ เยวบนไ,Translated
+1170,52615,Bulletin_Board_Lore,13,16,ウワサがささやかれている。,rumors about it.,เล่าต่อกันเต็มไปหมดเลย,เาอนเมไปหมดเลย,Translated
+1171,52620,Bulletin_Board_Lore,20,34,がっこうでいちばんおおきな、さくらのき。,The biggest cherry tree in school.,ต้นซากุระที่ใหญ่ที่สุดในโรงเรียน,นซาระใหดในโรงเยน,Translated
+1172,52621,Bulletin_Board_Lore,16,37,ねもとにしたいがうまってるとか、,"People say someone's buried under it,",ลือกันว่ามีศพถูกฝังอยู่ใต้ราก,อนาศพกงอใราก,Translated
+1173,52622,Bulletin_Board_Lore,14,36,くびをつったひとがいるとか、,"and someone hanged themselves on it,",บ้างก็ว่าเคยมีคนผูกคอตายที่นี่,างาเคยคนกคอตาย,Translated
+1174,52623,Bulletin_Board_Lore,17,39,きったらあかい　ちをながしたとか、,and it'll start bleeding if you cut it.,บ้างก็ว่าถ้าฟันจะมีเลือดไหลออกมา,างาานจะเอดไหลออกมา,Translated
+1175,52624,Bulletin_Board_Lore,14,17,びっくりするぐらいたくさんの,There are tons of,มีข่าวลือแปลกๆ เกี่ยวกับต้นไม้นี้,าวอแปลกๆ เยวบนไ,Translated
+1176,52625,Bulletin_Board_Lore,13,16,ウワサがささやかれている。,rumors about it.,เล่าต่อกันเต็มไปหมดเลย,เาอนเมไปหมดเลย,Translated
+1177,52630,Bulletin_Board_Lore,20,34,がっこうでいちばんおおきな、さくらのき。,The biggest cherry tree in school.,ต้นซากุระที่ใหญ่ที่สุดในโรงเรียน,นซาระใหดในโรงเยน,Translated
+1178,52631,Bulletin_Board_Lore,16,37,ねもとにしたいがうまってるとか、,"People say someone's buried under it,",ลือกันว่ามีศพถูกฝังอยู่ใต้ราก,อนาศพกงอใราก,Translated
+1179,52632,Bulletin_Board_Lore,14,36,くびをつったひとがいるとか、,"and someone hanged themselves on it,",บ้างก็ว่าเคยมีคนผูกคอตายที่นี่,างาเคยคนกคอตาย,Translated
+1180,52633,Bulletin_Board_Lore,17,39,きったらあかい　ちをながしたとか、,and it'll start bleeding if you cut it.,บ้างก็ว่าถ้าฟันจะมีเลือดไหลออกมา,างาานจะเอดไหลออกมา,Translated
+1181,52634,Bulletin_Board_Lore,14,17,びっくりするぐらいたくさんの,There are tons of,มีข่าวลือแปลกๆ เกี่ยวกับต้นไม้นี้,าวอแปลกๆ เยวบนไ,Translated
+1182,52635,Bulletin_Board_Lore,13,16,ウワサがささやかれている。,rumors about it.,เล่าต่อกันเต็มไปหมดเลย,เาอนเมไปหมดเลย,Translated
+1183,52710,Bulletin_Board_Lore,3,3,あれ？,Hm?,เอ๊ะ?,เะ?,Translated
+1184,52711,Bulletin_Board_Lore,17,38,ここになにかうまってるみたい・・・,There's something buried under here...,เหมือนมีอะไรฝังอยู่ตรงนี้นะ...,เหอนอะไรงอตรงนะ...,Translated
+1185,52712,Bulletin_Board_Lore,21,27,・・・・・・あっ、これ、タイムカプセルだ！,"...Ah, it's a time capsule!",...อ๊ะ นี่มันไทม์แคปซูลนี่นา!,...ะ นไทแคปลนา!,Translated
+1186,52713,Bulletin_Board_Lore,19,39,・・・これはもとどおりにしておこっと。,...I'll put this back where it belongs.,...เก็บฝังกลับไว้ที่เดิมดีกว่า,...เบงกบไเมกา,Translated
+1187,52720,Bulletin_Board_Lore,3,3,あれ？,Hm?,เอ๊ะ?,เะ?,Translated
+1188,52721,Bulletin_Board_Lore,17,38,ここになにかうまってるみたい・・・,There's something buried under here...,เหมือนมีอะไรฝังอยู่ตรงนี้นะ...,เหอนอะไรงอตรงนะ...,Translated
+1189,52722,Bulletin_Board_Lore,21,27,・・・・・・あっ、これ、タイムカプセルだ！,"...Ah, it's a time capsule!",...อ๊ะ นี่มันไทม์แคปซูลนี่นา!,...ะ นไทแคปลนา!,Translated
+1190,52723,Bulletin_Board_Lore,19,39,・・・これはもとどおりにしておこっと。,...I'll put this back where it belongs.,...เก็บฝังกลับไว้ที่เดิมดีกว่า,...เบงกบไเมกา,Translated
+1191,52730,Bulletin_Board_Lore,3,3,あれ？,Hm?,เอ๊ะ?,เะ?,Translated
+1192,52731,Bulletin_Board_Lore,17,38,ここになにかうまってるみたい・・・,There's something buried under here...,เหมือนมีอะไรฝังอยู่ตรงนี้นะ...,เหอนอะไรงอตรงนะ...,Translated
+1193,52732,Bulletin_Board_Lore,21,27,・・・・・・あっ、これ、タイムカプセルだ！,"...Ah, it's a time capsule!",...อ๊ะ นี่มันไทม์แคปซูลนี่นา!,...ะ นไทแคปลนา!,Translated
+1194,52733,Bulletin_Board_Lore,19,39,・・・これはもとどおりにしておこっと。,...I'll put this back where it belongs.,...เก็บฝังกลับไว้ที่เดิมดีกว่า,...เบงกบไเมกา,Translated
+1195,52810,Bulletin_Board_Lore,11,18,このしょうきゃくろは、,The incinerator is,เตาเผาขยะนี้เลิกใช้งานไปแล้ว,เตาเผาขยะเกใงานไปแว,Translated
+1196,52811,Bulletin_Board_Lore,13,17,いまはもうつかわれてない。,no longer in use.,ประตูช่องใส่ขยะก็ถูกคล้อง,ประองใขยะกคอง,Translated
+1197,52812,Bulletin_Board_Lore,19,18,ゴミをいれるあなにはカギがかかってて、,The door is closed,แม่กุญแจล็อกเอาไว้แน่นหนา,แญแจอกเอาไแนหนา,Translated
+1198,52813,Bulletin_Board_Lore,15,11,あけられないようになってるよ。,and locked.,เปิดออกไม่ได้เลย,เดออกไไเลย,Translated
+1199,52820,Bulletin_Board_Lore,11,18,このしょうきゃくろは、,The incinerator is,เตาเผาขยะนี้เลิกใช้งานไปแล้ว,เตาเผาขยะเกใงานไปแว,Translated
+1200,52821,Bulletin_Board_Lore,13,17,いまはもうつかわれてない。,no longer in use.,ประตูช่องใส่ขยะก็ถูกคล้อง,ประองใขยะกคอง,Translated
+1201,52822,Bulletin_Board_Lore,19,18,ゴミをいれるあなにはカギがかかってて、,The door is closed,แม่กุญแจล็อกเอาไว้แน่นหนา,แญแจอกเอาไแนหนา,Translated
+1202,52823,Bulletin_Board_Lore,15,11,あけられないようになってるよ。,and locked.,เปิดออกไม่ได้เลย,เดออกไไเลย,Translated
+1203,52830,Bulletin_Board_Lore,11,18,このしょうきゃくろは、,The incinerator is,เตาเผาขยะนี้เลิกใช้งานไปแล้ว,เตาเผาขยะเกใงานไปแว,Translated
+1204,52831,Bulletin_Board_Lore,13,17,いまはもうつかわれてない。,no longer in use.,ประตูช่องใส่ขยะก็ถูกคล้อง,ประองใขยะกคอง,Translated
+1205,52832,Bulletin_Board_Lore,19,18,ゴミをいれるあなにはカギがかかってて、,The door is closed,แม่กุญแจล็อกเอาไว้แน่นหนา,แญแจอกเอาไแนหนา,Translated
+1206,52833,Bulletin_Board_Lore,15,11,あけられないようになってるよ。,and locked.,เปิดออกไม่ได้เลย,เดออกไไเลย,Translated
+1207,53010,Bulletin_Board_Lore,18,26,ショッピングモール かいはつよていち,Shopping mall coming soon!,พื้นที่โครงการก่อสร้างห้างสรรพสินค้า!,นโครงการอสางางสรรพนา!,Translated
+1208,53011,Bulletin_Board_Lore,20,35,しょうてんがい いったいの みなさまは、,We advise residents in the downtown,ขอความร่วมมือผู้อยู่อาศัยย่านการค้า,ขอความวมอออายานการา,Translated
+1209,53012,Bulletin_Board_Lore,17,34,いそぎ たちのきを おねがいします,area to relocate for construction.,เร่งย้ายออกเพื่อดำเนินการก่อสร้างด้วย,เงายออกเอเนการอสางวย,Translated
+1210,53020,Bulletin_Board_Lore,18,26,ショッピングモール かいはつよていち,Shopping mall coming soon!,พื้นที่โครงการก่อสร้างห้างสรรพสินค้า!,นโครงการอสางางสรรพนา!,Translated
+1211,53021,Bulletin_Board_Lore,20,35,しょうてんがい いったいの みなさまは、,We advise residents in the downtown,ขอความร่วมมือผู้อยู่อาศัยย่านการค้า,ขอความวมอออายานการา,Translated
+1212,53022,Bulletin_Board_Lore,17,34,いそぎ たちのきを おねがいします,area to relocate for construction.,เร่งย้ายออกเพื่อดำเนินการก่อสร้างด้วย,เงายออกเอเนการอสางวย,Translated
+1213,53030,Bulletin_Board_Lore,18,26,ショッピングモール かいはつよていち,Shopping mall coming soon!,พื้นที่โครงการก่อสร้างห้างสรรพสินค้า!,นโครงการอสางางสรรพนา!,Translated
+1214,53031,Bulletin_Board_Lore,20,35,しょうてんがい いったいの みなさまは、,We advise residents in the downtown,ขอความร่วมมือผู้อยู่อาศัยย่านการค้า,ขอความวมอออายานการา,Translated
+1215,53032,Bulletin_Board_Lore,17,34,いそぎ たちのきを おねがいします,area to relocate for construction.,เร่งย้ายออกเพื่อดำเนินการก่อสร้างด้วย,เงายออกเอเนการอสางวย,Translated
+1216,53110,Bulletin_Board_Lore,9,28,とじたシャッターに,A note on the closed shutter,กระดาษแปะบนประตูม้วนเหล็กที่ปิดอยู่,กระดาษแปะบนประวนเหกดอ,Translated
+1217,53111,Bulletin_Board_Lore,15,27,じゅんびちゅうと、かいてある。,says they'll be right back.,เขียนเอาไว้ว่า 'กำลังเตรียมเปิดร้าน',เยนเอาไา 'งเตยมเดาน',Translated
+1218,53112,Bulletin_Board_Lore,20,24,でもこのシャッターがひらいているところを,But I've never seen this,แต่ตั้งแต่เกิดมา หนูยังไม่เคยเห็น,แงแเดมา หงไเคยเน,Translated
+1219,53113,Bulletin_Board_Lore,12,28,わたしはみたことがない。,store open in my whole life.,ร้านนี้เปิดประตูเลยสักครั้งเดียว,านเดประเลยกคงเยว,Translated
+1220,53120,Bulletin_Board_Lore,9,28,とじたシャッターに,A note on the closed shutter,กระดาษแปะบนประตูม้วนเหล็กที่ปิดอยู่,กระดาษแปะบนประวนเหกดอ,Translated
+1221,53121,Bulletin_Board_Lore,15,27,じゅんびちゅうと、かいてある。,says they'll be right back.,เขียนเอาไว้ว่า 'กำลังเตรียมเปิดร้าน',เยนเอาไา 'งเตยมเดาน',Translated
+1222,53122,Bulletin_Board_Lore,20,24,でもこのシャッターがひらいているところを,But I've never seen this,แต่ตั้งแต่เกิดมา หนูยังไม่เคยเห็น,แงแเดมา หงไเคยเน,Translated
+1223,53123,Bulletin_Board_Lore,12,28,わたしはみたことがない。,store open in my whole life.,ร้านนี้เปิดประตูเลยสักครั้งเดียว,านเดประเลยกคงเยว,Translated
+1224,53130,Bulletin_Board_Lore,9,28,とじたシャッターに,A note on the closed shutter,กระดาษแปะบนประตูม้วนเหล็กที่ปิดอยู่,กระดาษแปะบนประวนเหกดอ,Translated
+1225,53131,Bulletin_Board_Lore,15,27,じゅんびちゅうと、かいてある。,says they'll be right back.,เขียนเอาไว้ว่า 'กำลังเตรียมเปิดร้าน',เยนเอาไา 'งเตยมเดาน',Translated
+1226,53132,Bulletin_Board_Lore,20,24,でもこのシャッターがひらいているところを,But I've never seen this,แต่ตั้งแต่เกิดมา หนูยังไม่เคยเห็น,แงแเดมา หงไเคยเน,Translated
+1227,53133,Bulletin_Board_Lore,12,28,わたしはみたことがない。,store open in my whole life.,ร้านนี้เปิดประตูเลยสักครั้งเดียว,านเดประเลยกคงเยว,Translated
+1228,53210,Bulletin_Board_Lore,12,22,このさびたシャッターは、,This shutter is always,ประตูม้วนเหล็กนี้ปิดสนิท,ประวนเหกดสท,Translated
+1229,53211,Bulletin_Board_Lore,13,28,ひるにもずっとしまってる。,"closed, even during the day.",ตลอดเวลาแม้ในตอนกลางวัน,ตลอดเวลาแในตอนกลางน,Translated
+1230,53212,Bulletin_Board_Lore,11,26,あけるひとがいないと、,Did it rust because no one,สงสัยเพราะไม่มีใครมาเปิดมันเลย,สงยเพราะไใครมาเดนเลย,Translated
+1231,53213,Bulletin_Board_Lore,13,16,どんどんさびていくのかな？,opens it at all?,สนิมถึงได้ขึ้นเขรอะแบบนี้สินะ?,สมงไนเขรอะแบบนะ?,Translated
+1232,53220,Bulletin_Board_Lore,12,22,このさびたシャッターは、,This shutter is always,ประตูม้วนเหล็กนี้ปิดสนิท,ประวนเหกดสท,Translated
+1233,53221,Bulletin_Board_Lore,13,28,ひるにもずっとしまってる。,"closed, even during the day.",ตลอดเวลาแม้ในตอนกลางวัน,ตลอดเวลาแในตอนกลางน,Translated
+1234,53222,Bulletin_Board_Lore,11,26,あけるひとがいないと、,Did it rust because no one,สงสัยเพราะไม่มีใครมาเปิดมันเลย,สงยเพราะไใครมาเดนเลย,Translated
+1235,53223,Bulletin_Board_Lore,13,16,どんどんさびていくのかな？,opens it at all?,สนิมถึงได้ขึ้นเขรอะแบบนี้สินะ?,สมงไนเขรอะแบบนะ?,Translated
+1236,53230,Bulletin_Board_Lore,13,37,ひるにもずっとしまってる。,The shutter is closed during the day.,ประตูม้วนเหล็กนี้ปิดสนิท,ประวนเหกดสท,Translated
+1237,53231,Bulletin_Board_Lore,13,37,ひるにもずっとしまってる。,The shutter is closed during the day.,ตลอดเวลาแม้ในตอนกลางวัน,ตลอดเวลาแในตอนกลางน,Translated
+1238,53232,Bulletin_Board_Lore,11,26,あけるひとがいないと、,Did it rust because no one,สงสัยเพราะไม่มีใครมาเปิดมันเลย,สงยเพราะไใครมาเดนเลย,Translated
+1239,53233,Bulletin_Board_Lore,13,16,どんどんさびていくのかな？,opens it at all?,สนิมถึงได้ขึ้นเขรอะแบบนี้สินะ?,สมงไนเขรอะแบบนะ?,Translated
+1240,53310,Bulletin_Board_Lore,15,24,おもいシャッターでしまってる。,The big shutter is down.,ประตูเหล็กบานใหญ่ปิดสนิทลงแล้ว,ประเหกบานใหดสทลงแว,Translated
+1241,53311,Bulletin_Board_Lore,17,29,さすがによるは、やってないみたい。,It wouldn't be open at night.,ตอนกลางคืนคงไม่ได้เปิดร้านหรอก,ตอนกลางนคงไไเดานหรอก,Translated
+1242,53320,Bulletin_Board_Lore,15,24,おもいシャッターでしまってる。,The big shutter is down.,ประตูเหล็กบานใหญ่ปิดสนิทลงแล้ว,ประเหกบานใหดสทลงแว,Translated
+1243,53321,Bulletin_Board_Lore,17,29,さすがによるは、やってないみたい。,It wouldn't be open at night.,ตอนกลางคืนคงไม่ได้เปิดร้านหรอก,ตอนกลางนคงไไเดานหรอก,Translated
+1244,53330,Bulletin_Board_Lore,15,24,おもいシャッターでしまってる。,The big shutter is down.,ประตูเหล็กบานใหญ่ปิดสนิทลงแล้ว,ประเหกบานใหดสทลงแว,Translated
+1245,53331,Bulletin_Board_Lore,17,29,さすがによるは、やってないみたい。,It wouldn't be open at night.,ตอนกลางคืนคงไม่ได้เปิดร้านหรอก,ตอนกลางนคงไไเดานหรอก,Translated
+1246,54010,Bulletin_Board_Lore,13,22,とうげで　わかいじょせいが,A young woman has gone,ประกาศหญิงสาวหายตัวไป,ประกาศหงสาวหายวไป,Translated
+1247,54011,Bulletin_Board_Lore,14,27,ゆくえふめいになっています。,missing near the North pass,บริเวณทางผ่านฝั่งทิศเหนือของทุ่งนา,บเวณทางานงศเหอของงนา,Translated
+1248,54012,Bulletin_Board_Lore,13,19,こころあたりの　あるかたは,of the rice fields.,หากผู้ใดมีเบาะแสเพิ่มเติม,หากใดเบาะแสเมเม,Translated
+1250,54014,Bulletin_Board_Lore,12,34,いかのでんわばんごうまで,"Those with any information, please",กรุณาติดต่อกลับมาที่,กณาดอกบมา,Translated
+1251,54015,Bulletin_Board_Lore,15,25,ごれんらくを　おねがいします。,contact the number below.,หมายเลขโทรศัพท์ด้านล่างนี้,หมายเลขโทรพานาง,Translated
+1252,54020,Bulletin_Board_Lore,13,22,とうげで　わかいじょせいが,A young woman has gone,ประกาศหญิงสาวหายตัวไป,ประกาศหงสาวหายวไป,Translated
+1253,54021,Bulletin_Board_Lore,14,27,ゆくえふめいになっています。,missing near the North pass,บริเวณทางผ่านฝั่งทิศเหนือของทุ่งนา,บเวณทางานงศเหอของงนา,Translated
+1254,54022,Bulletin_Board_Lore,13,19,こころあたりの　あるかたは,of the rice fields.,หากผู้ใดมีเบาะแสเพิ่มเติม,หากใดเบาะแสเมเม,Translated
+1256,54024,Bulletin_Board_Lore,12,34,いかのでんわばんごうまで,"Those with any information, please",กรุณาติดต่อกลับมาที่,กณาดอกบมา,Translated
+1257,54025,Bulletin_Board_Lore,15,25,ごれんらくを　おねがいします。,contact the number below.,หมายเลขโทรศัพท์ด้านล่างนี้,หมายเลขโทรพานาง,Translated
+1258,54030,Bulletin_Board_Lore,12,27,ちいさなメモがはってある,There is a small note here.,มีกระดาษโน้ตใบเล็กแปะอยู่,กระดาษโตใบเกแปะอ,Translated
+1259,54031,Bulletin_Board_Lore,9,17,・・・よんでみよう,...Let's read it.,...ลองอ่านดูซิ,...ลองาน,Translated
+1260,54032,Bulletin_Board_Lore,20,38,１ねんまえにクルマにひかれたろうじんは、,@The old man who got run over by a car,@คุณปู่ที่ถูกรถชนเมื่อ 1 ปีก่อน,@ณกรถชนเอ 1 อน,Translated
+1261,54033,Bulletin_Board_Lore,15,36,じんじゃへいくとちゅうだった。,a year ago was headed to the shrine.,ตอนนั้นแกกำลังเดินมุ่งหน้าไปศาลเจ้า,ตอนนแกงเนงหาไปศาลเา,Translated
+1262,54034,Bulletin_Board_Lore,17,31,クルマは、ろうじんをおしつぶした。,The car crushed him completely.,รถยนต์พุ่งเข้าทับร่างคุณปู่เต็มแรง,รถยนงเาบางณเมแรง,Translated
+1263,54035,Bulletin_Board_Lore,21,34,ガードレールには、じこのあとがのこってる。,There are marks on the guard rail.,ตรงราวกั้นถนนยังมีร่องรอยอุบัติเหตุอยู่,ตรงราวนถนนงองรอยเหอ,Translated
+1264,54036,Bulletin_Board_Lore,13,36,いまもまだ、じこげんばには,"Rumor is, the old man is still where",ลือกันว่าจนถึงตอนนี้ คุณปู่ก็ยังคง,อนาจนงตอน ณงคง,Translated
+1265,54037,Bulletin_Board_Lore,19,35,ろうじんがたっているらしい・・・・・・,"that accident happened, waiting...@",ยืนรออยู่ตรงจุดเกิดเหตุดังกล่าว...@,นรออตรงดเดเหงกาว...@,Translated
+1266,54110,Bulletin_Board_Lore,11,7,きけん たちいりきんし,WARNING,อันตราย ห้ามเข้า,นตราย ามเา,Translated
+1267,54111,Bulletin_Board_Lore,9,12,このさき がけあり,CLIFFS AHEAD,ข้างหน้าเป็นหน้าผา,างหาเนหาผา,Translated
+1268,54120,Bulletin_Board_Lore,11,7,きけん たちいりきんし,WARNING,อันตราย ห้ามเข้า,นตราย ามเา,Translated
+1269,54121,Bulletin_Board_Lore,9,12,このさき がけあり,CLIFFS AHEAD,ข้างหน้าเป็นหน้าผา,างหาเนหาผา,Translated
+1270,54130,Bulletin_Board_Lore,13,27,・・・なんにもかかれてない,...There's nothing on here.,...ไม่มีอะไรเขียนไว้บนนี้เลย,...ไอะไรเยนไบนเลย,Translated
+1271,54210,Bulletin_Board_Lore,8,13,わかいじょせいが,A young woman,มีเหตุหญิงสาวหายตัวไป,เหหงสาวหายวไป,Translated
+1272,54211,Bulletin_Board_Lore,15,17,ゆくえふめいに なっています。,has gone missing.,คาดว่าอาจจะพลัดตกลงไป,คาดาอาจจะพดตกลงไป,Translated
+1273,54212,Bulletin_Board_Lore,10,19,がけから らっかした,It is possible that,จากบริเวณหน้าผาแห่งนี้,จากบเวณหาผาแง,Translated
+1274,54213,Bulletin_Board_Lore,12,23,かのうせいがありますが、,she fell off the cliff.,แต่เนื่องจากเสี่ยงต่อดินถล่ม,แเองจากเยงอนถม,Translated
+1275,54214,Bulletin_Board_Lore,13,23,がけくずれのおそれがあり、,The search has been put,จึงจำเป็นต้องระงับการค้นหา,งเนองระบการนหา,Translated
+1276,54215,Bulletin_Board_Lore,15,26,そうさくがなんこうしています。,on hold due to landslides.,เอาไว้ชั่วคราว,เอาไวคราว,Translated
+1277,54220,Bulletin_Board_Lore,8,13,わかいじょせいが,A young woman,มีเหตุหญิงสาวหายตัวไป,เหหงสาวหายวไป,Translated
+1278,54221,Bulletin_Board_Lore,15,17,ゆくえふめいに なっています。,has gone missing.,คาดว่าอาจจะพลัดตกลงไป,คาดาอาจจะพดตกลงไป,Translated
+1279,54222,Bulletin_Board_Lore,10,19,がけから らっかした,It is possible that,จากบริเวณหน้าผาแห่งนี้,จากบเวณหาผาแง,Translated
+1280,54223,Bulletin_Board_Lore,12,23,かのうせいがありますが、,she fell off the cliff.,แต่เนื่องจากเสี่ยงต่อดินถล่ม,แเองจากเยงอนถม,Translated
+1281,54224,Bulletin_Board_Lore,13,23,がけくずれのおそれがあり、,The search has been put,จึงจำเป็นต้องระงับการค้นหา,งเนองระบการนหา,Translated
+1282,54225,Bulletin_Board_Lore,15,26,そうさくがなんこうしています。,on hold due to landslides.,เอาไว้ชั่วคราว,เอาไวคราว,Translated
+1283,54230,Bulletin_Board_Lore,13,27,・・・なんにもかかれてない,...There's nothing on here.,...ไม่มีอะไรเขียนไว้บนนี้เลย,...ไอะไรเยนไบนเลย,Translated
+1284,54310,Bulletin_Board_Lore,16,13,わかいじょせいが　ゆくえふめいに,A young woman,จากเหตุหญิงสาวหายตัวไป,จากเหหงสาวหายวไป,Translated
+1285,54311,Bulletin_Board_Lore,9,17,なっていましたが、,has gone missing.,ขณะนี้การค้นหาได้ถูกระงับไว้,ขณะการนหาไกระบไ,Translated
+1286,54312,Bulletin_Board_Lore,19,32,そうさくがちゅうだんされています。  ,The search has been put on hold.,ชั่วคราวแล้ว,วคราวแว,Translated
+1288,54314,Bulletin_Board_Lore,14,19,じょせいは がけからおちたと,It is possible that,คาดว่าเธออาจพลัดตกหน้าผา,คาดาเธออาจพดตกหาผา,Translated
+1289,54315,Bulletin_Board_Lore,7,23,みられますが、,she fell off the cliff.,แต่พิจารณาแล้วเห็นว่า,แจารณาแวเนา,Translated
+1290,54316,Bulletin_Board_Lore,11,38,そうさくちゅうのじこが,It has been determined that continuing,การค้นหาต่อไปมีความเสี่ยงสูง,การนหาอไปความเยงง,Translated
+1291,54317,Bulletin_Board_Lore,15,34,あまりにおおく　きけんなため、,the search would be too dangerous.,และอันตรายเกินไป จึงขอ,และนตรายเนไป งขอ,Translated
+1292,54318,Bulletin_Board_Lore,15,35,そうさくをちゅうししています。,Rescue efforts have been suspended.,ยุติปฏิบัติการกู้ภัยไว้เพียงเท่านี้,ปการยไเยงเา,Translated
+1293,54320,Bulletin_Board_Lore,16,13,わかいじょせいが　ゆくえふめいに,A young woman,จากเหตุหญิงสาวหายตัวไป,จากเหหงสาวหายวไป,Translated
+1294,54321,Bulletin_Board_Lore,9,17,なっていましたが、,has gone missing.,ขณะนี้การค้นหาได้ถูกระงับไว้,ขณะการนหาไกระบไ,Translated
+1295,54322,Bulletin_Board_Lore,19,32,そうさくがちゅうだんされています。  ,The search has been put on hold.,ชั่วคราวแล้ว,วคราวแว,Translated
+1297,54324,Bulletin_Board_Lore,14,19,じょせいは がけからおちたと,It is possible that,คาดว่าเธออาจพลัดตกหน้าผา,คาดาเธออาจพดตกหาผา,Translated
+1298,54325,Bulletin_Board_Lore,7,23,みられますが、,she fell off the cliff.,แต่พิจารณาแล้วเห็นว่า,แจารณาแวเนา,Translated
+1299,54326,Bulletin_Board_Lore,11,38,そうさくちゅうのじこが,It has been determined that continuing,การค้นหาต่อไปมีความเสี่ยงสูง,การนหาอไปความเยงง,Translated
+1300,54327,Bulletin_Board_Lore,15,34,あまりにおおく　きけんなため、,the search would be too dangerous.,และอันตรายเกินไป จึงขอ,และนตรายเนไป งขอ,Translated
+1301,54328,Bulletin_Board_Lore,15,35,そうさくをちゅうししています。,Rescue efforts have been suspended.,ยุติปฏิบัติการกู้ภัยไว้เพียงเท่านี้,ปการยไเยงเา,Translated
+1302,54330,Bulletin_Board_Lore,11,18,ヒ　ト　　ゴ　ロ　　シ,M U    R  D E    R,ฆ  า  ต    ก  ร    ร  ม,ฆ  า  ต    ก  ร    ร  ม,Translated
+1303,54410,Bulletin_Board_Lore,16,39,わたしのすむまちが、みわたせる。,I see my town. But I can't see the sky.,มองเห็นเมืองของหนู แต่มองไม่เห็นฟ้าเลย,มองเนเองของห แมองไเนาเลย,Translated
+1304,54411,Bulletin_Board_Lore,21,39,つきも、ほしもみえなくて、とってもくらい。,It's too dark to see the moon or stars.,มืดจนมองไม่เห็นทั้งพระจันทร์และดวงดาว,ดจนมองไเนงพระนทและดวงดาว,Translated
+1305,54412,Bulletin_Board_Lore,20,36,とおくに、こうじょうのえんとつがみえる。,I see the factory chimney way off...,ไกลออกไปเห็นปล่องไฟโรงงานด้วย...,ไกลออกไปเนปองไฟโรงงานวย...,Translated
+1306,54420,Bulletin_Board_Lore,16,39,わたしのすむまちが、みわたせる。,I see my town. But I can't see the sky.,มองเห็นเมืองของหนู แต่มองไม่เห็นฟ้าเลย,มองเนเองของห แมองไเนาเลย,Translated
+1307,54421,Bulletin_Board_Lore,21,39,つきも、ほしもみえなくて、とってもくらい。,It's too dark to see the moon or stars.,มืดจนมองไม่เห็นทั้งพระจันทร์และดวงดาว,ดจนมองไเนงพระนทและดวงดาว,Translated
+1308,54422,Bulletin_Board_Lore,20,36,とおくに、こうじょうのえんとつがみえる。,I see the factory chimney way off...,ไกลออกไปเห็นปล่องไฟโรงงานด้วย...,ไกลออกไปเนปองไฟโรงงานวย...,Translated
+1309,54430,Bulletin_Board_Lore,16,39,わたしのすむまちが、みわたせる。,I see my town. But I can't see the sky.,มองเห็นเมืองของหนู แต่มองไม่เห็นฟ้าเลย,มองเนเองของห แมองไเนาเลย,Translated
+1310,54431,Bulletin_Board_Lore,21,39,つきも、ほしもみえなくて、とってもくらい。,It's too dark to see the moon or stars.,มืดจนมองไม่เห็นทั้งพระจันทร์และดวงดาว,ดจนมองไเนงพระนทและดวงดาว,Translated
+1311,54432,Bulletin_Board_Lore,20,36,とおくに、こうじょうのえんとつがみえる。,I see the factory chimney way off...,ไกลออกไปเห็นปล่องไฟโรงงานด้วย...,ไกลออกไปเนปองไฟโรงงานวย...,Translated
+1312,54510,Bulletin_Board_Lore,15,33,きれいないけのはずなんだけど、,"It's a pretty pond, but it's dark",ปกติสระน้ำนี้สวยมากแท้ๆ,ปกสระสวยมากแๆ,Translated
+1313,54511,Bulletin_Board_Lore,15,35,いまはまっくろでよくみえない。,now so I can't really see anything.,แต่ตอนนี้มืดสนิทจนแทบมองไม่เห็นอะไร,แตอนดสทจนแทบมองไเนอะไร,Translated
+1314,54512,Bulletin_Board_Lore,15,20,なんだか、とってもこわい・・・,It's really scary...,รู้สึกน่ากลัวยังไงชอบกล...,กากวงไงชอบกล...,Translated
+1315,54520,Bulletin_Board_Lore,15,33,きれいないけのはずなんだけど、,"It's a pretty pond, but it's dark",ปกติสระน้ำนี้สวยมากแท้ๆ,ปกสระสวยมากแๆ,Translated
+1316,54521,Bulletin_Board_Lore,15,35,いまはまっくろでよくみえない。,now so I can't really see anything.,แต่ตอนนี้มืดสนิทจนแทบมองไม่เห็นอะไร,แตอนดสทจนแทบมองไเนอะไร,Translated
+1317,54522,Bulletin_Board_Lore,15,20,なんだか、とってもこわい・・・,It's really scary...,รู้สึกน่ากลัวยังไงชอบกล...,กากวงไงชอบกล...,Translated
+1318,54530,Bulletin_Board_Lore,15,33,きれいないけのはずなんだけど、,"It's a pretty pond, but it's dark",ปกติสระน้ำนี้สวยมากแท้ๆ,ปกสระสวยมากแๆ,Translated
+1319,54531,Bulletin_Board_Lore,15,35,いまはまっくろでよくみえない。,now so I can't really see anything.,แต่ตอนนี้มืดสนิทจนแทบมองไม่เห็นอะไร,แตอนดสทจนแทบมองไเนอะไร,Translated
+1320,54532,Bulletin_Board_Lore,15,20,なんだか、とってもこわい・・・,It's really scary...,รู้สึกน่ากลัวยังไงชอบกล...,กากวงไงชอบกล...,Translated
+1321,55010,Bulletin_Board_Lore,14,32,こどもの ゆくえふめいじけん,There have been numerous reports,ขณะนี้เกิดเหตุเด็กหายตัวไป,ขณะเดเหเกหายวไป,Translated
+1322,55011,Bulletin_Board_Lore,7,20,たはつちゅう。,of missing children.,หลายรายอย่างต่อเนื่อง,หลายรายอางอเอง,Translated
+1323,55012,Bulletin_Board_Lore,17,28,ほごしゃのみなさま おこさまから、,All guardians: please do not,ขอความร่วมมือผู้ปกครองทุกท่าน,ขอความวมอปกครองกาน,Translated
+1324,55013,Bulletin_Board_Lore,16,31,めをはなさないようにしましょう。,leave your children unattended.,อย่าปล่อยให้บุตรหลานคลาดสายตา,อาปอยใตรหลานคลาดสายตา,Translated
+1325,55014,Bulletin_Board_Lore,17,24,おこさまの やかんの がいしゅつは,Please do not allow your,และโปรดหลีกเลี่ยงการปล่อยเด็ก,และโปรดหกเยงการปอยเก,Translated
+1326,55015,Bulletin_Board_Lore,19,28,ひかえるように　ちゅういしてください。,children outside after dark.,ออกนอกบ้านในเวลากลางคืน,ออกนอกานในเวลากลางน,Translated
+1327,55020,Bulletin_Board_Lore,14,32,こどもの ゆくえふめいじけん,There have been numerous reports,ขณะนี้เกิดเหตุเด็กหายตัวไป,ขณะเดเหเกหายวไป,Translated
+1328,55021,Bulletin_Board_Lore,7,20,たはつちゅう。,of missing children.,หลายรายอย่างต่อเนื่อง,หลายรายอางอเอง,Translated
+1329,55022,Bulletin_Board_Lore,17,28,ほごしゃのみなさま おこさまから、,All guardians: please do not,ขอความร่วมมือผู้ปกครองทุกท่าน,ขอความวมอปกครองกาน,Translated
+1330,55023,Bulletin_Board_Lore,16,31,めをはなさないようにしましょう。,leave your children unattended.,อย่าปล่อยให้บุตรหลานคลาดสายตา,อาปอยใตรหลานคลาดสายตา,Translated
+1331,55024,Bulletin_Board_Lore,17,24,おこさまの やかんの がいしゅつは,Please do not allow your,และโปรดหลีกเลี่ยงการปล่อยเด็ก,และโปรดหกเยงการปอยเก,Translated
+1332,55025,Bulletin_Board_Lore,19,28,ひかえるように　ちゅういしてください。,children outside after dark.,ออกนอกบ้านในเวลากลางคืน,ออกนอกานในเวลากลางน,Translated
+1333,55030,Bulletin_Board_Lore,7,19,ゆがんだもじの,There's an old note,มีกระดาษโน้ตเก่าๆ เขียนด้วย,กระดาษโตเาๆ เยนวย,Translated
+1334,55031,Bulletin_Board_Lore,15,17,ふるびたメモがはってある・・・,scribbled down...,ลายมือบิดเบี้ยวแปะเอาไว้...,ลายอดเยวแปะเอาไ...,Translated
+1335,55032,Bulletin_Board_Lore,16,34,よる ねむらない わるいこどもは,@Mr. Yomawari catches naughty kids,@เด็กดื้อคนไหนไม่ยอมเข้านอนตอนดึก,@เกอคนไหนไยอมเานอนตอนก,Translated
+1337,55034,Bulletin_Board_Lore,15,28,よまわりさん　が やってきて ,who don't sleep at night and,คุณโยมาวาริจะโผล่มาหา,ณโยมาวาจะโผมาหา,Translated
+1338,55035,Bulletin_Board_Lore,19,33,ふくろに　いれられて　さらわれちゃうよ,takes them away stuffed in a bag.,แล้วจับยัดใส่กระสอบลักพาตัวไปนะ,แวบดใกระสอบกพาวไปนะ,Translated
+1339,55036,Bulletin_Board_Lore,7,15,よまわりさんは,Mr. Yomawari is,คุณโยมาวาริจะเดินตระเวน,ณโยมาวาจะเนตระเวน,Translated
+1340,55037,Bulletin_Board_Lore,16,24,よなよな まちを あるきまわって,lurking around this town,ไปรอบเมืองในทุกๆ ค่ำคืน,ไปรอบเองในกๆ น,Translated
+1341,55038,Bulletin_Board_Lore,16,27,わるいこどもを さがして いるよ,in search of naughty kids.@,เพื่อตามหาเด็กดื้อนั่นเอง...@,เอตามหาเกอนเอง...@,Translated
+1345,58010,Bulletin_Board_Lore,14,24,めだつポスターがはってある。,There's a flashy poster.,มีโปสเตอร์สีสันสะดุดตาแปะอยู่,โปสเตอนสะดตาแปะอ,Translated
+1347,58012,Bulletin_Board_Lore,13,17,あおいペンギンがおどってる,It's a picture of,เป็นรูปวาดของนกเพนกวิน,เนปวาดของนกเพนกน,Translated
+1348,58013,Bulletin_Board_Lore,11,23,イラストがかかれてる。,a blue penguin dancing.,สีฟ้ากำลังเต้นระบำอยู่,างเนระอ,Translated
+1349,58014,Bulletin_Board_Lore,14,36,・・・なんのこうこくだろう？,I wonder what this is advertising...,...นี่มันโฆษณาอะไรกันนะ?,...นโฆษณาอะไรนนะ?,Translated
+1350,58020,Bulletin_Board_Lore,14,24,めだつポスターがはってある。,There's a flashy poster.,มีโปสเตอร์สีสันสะดุดตาแปะอยู่,โปสเตอนสะดตาแปะอ,Translated
+1352,58022,Bulletin_Board_Lore,13,17,あおいペンギンがおどってる,It's a picture of,เป็นรูปวาดของนกเพนกวิน,เนปวาดของนกเพนกน,Translated
+1353,58023,Bulletin_Board_Lore,11,23,イラストがかかれてる。,a blue penguin dancing.,สีฟ้ากำลังเต้นระบำอยู่,างเนระอ,Translated
+1354,58024,Bulletin_Board_Lore,14,36,・・・なんのこうこくだろう？,I wonder what this is advertising...,...นี่มันโฆษณาอะไรกันนะ?,...นโฆษณาอะไรนนะ?,Translated
+1355,58030,Bulletin_Board_Lore,14,24,めだつポスターがはってある。,There's a flashy poster.,มีโปสเตอร์สีสันสะดุดตาแปะอยู่,โปสเตอนสะดตาแปะอ,Translated
+1357,58032,Bulletin_Board_Lore,13,17,あおいペンギンがおどってる,It's a picture of,เป็นรูปวาดของนกเพนกวิน,เนปวาดของนกเพนกน,Translated
+1358,58033,Bulletin_Board_Lore,11,23,イラストがかかれてる。,a blue penguin dancing.,สีฟ้ากำลังเต้นระบำอยู่,างเนระอ,Translated
+1359,58110,Bulletin_Board_Lore,10,18,じどうはんばいきだ。,A vending machine.,ตู้ขายของอัตโนมัติล่ะ,ขายของตโนะ,Translated
+1360,58111,Bulletin_Board_Lore,17,28,いま、のどはかわいてないかな・・・,I'm not thirsty right now...,ตอนนี้หนูยังไม่หิวน้ำเท่าไหร่...,ตอนหงไวเาไห...,Translated
+1361,58120,Bulletin_Board_Lore,10,18,じどうはんばいきだ。,A vending machine.,ตู้ขายของอัตโนมัติล่ะ,ขายของตโนะ,Translated
+1362,58121,Bulletin_Board_Lore,17,28,いま、のどはかわいてないかな・・・,I'm not thirsty right now...,ตอนนี้หนูยังไม่หิวน้ำเท่าไหร่...,ตอนหงไวเาไห...,Translated
+1363,58130,Bulletin_Board_Lore,10,18,じどうはんばいきだ。,A vending machine.,ตู้ขายของอัตโนมัติล่ะ,ขายของตโนะ,Translated
+1364,58131,Bulletin_Board_Lore,17,28,いま、のどはかわいてないかな・・・,I'm not thirsty right now...,ตอนนี้หนูยังไม่หิวน้ำเท่าไหร่...,ตอนหงไวเาไห...,Translated
+1365,58210,Bulletin_Board_Lore,19,34,しらないおみせの、チラシがはってある。,There's an ad from a store I don't,มีใบปลิวโฆษณาของร้านที่ไม่รู้จัก,ใบปวโฆษณาของานไก,Translated
+1366,58211,Bulletin_Board_Lore,9,33,あめにぬれたのか、,know. The paper is soggy... Maybe,กระดาษเปื่อยยุ่ยไปหมด...,กระดาษเอยยไปหมด...,Translated
+1367,58212,Bulletin_Board_Lore,13,23,かみがとけちゃってる・・・,it's wet from the rain.,สงสัยคงเปียกฝนจนละลายมั้ง...,สงยคงเยกฝนจนละลายง...,Translated
+1368,58220,Bulletin_Board_Lore,19,34,しらないおみせの、チラシがはってある。,There's an ad from a store I don't,มีใบปลิวโฆษณาของร้านที่ไม่รู้จัก,ใบปวโฆษณาของานไก,Translated
+1369,58221,Bulletin_Board_Lore,9,33,あめにぬれたのか、,know. The paper is soggy... Maybe,กระดาษเปื่อยยุ่ยไปหมด...,กระดาษเอยยไปหมด...,Translated
+1370,58222,Bulletin_Board_Lore,13,23,かみがとけちゃってる・・・,it's wet from the rain.,สงสัยคงเปียกฝนจนละลายมั้ง...,สงยคงเยกฝนจนละลายง...,Translated
+1371,58230,Bulletin_Board_Lore,19,34,しらないおみせの、チラシがはってある。,There's an ad from a store I don't,มีใบปลิวโฆษณาของร้านที่ไม่รู้จัก,ใบปวโฆษณาของานไก,Translated
+1372,58231,Bulletin_Board_Lore,9,33,あめにぬれたのか、,know. The paper is soggy... Maybe,กระดาษเปื่อยยุ่ยไปหมด...,กระดาษเอยยไปหมด...,Translated
+1373,58232,Bulletin_Board_Lore,13,23,かみがとけちゃってる・・・,it's wet from the rain.,สงสัยคงเปียกฝนจนละลายมั้ง...,สงยคงเยกฝนจนละลายง...,Translated
+1374,58310,Bulletin_Board_Lore,9,21,まっかなポストだ。,A bright red postbox.,ตู้ไปรษณีย์สีแดงสด,ไปรษแดงสด,Translated
+1375,58311,Bulletin_Board_Lore,20,21,わたしはおてがみをだしたことがないから、,"I never sent mail, so",หนูไม่เคยเขียนจดหมายมาก่อน,หไเคยเยนจดหมายมาอน,Translated
+1376,58312,Bulletin_Board_Lore,15,26,ポストをつかったことがないよ。,I've never used it before.,เลยไม่เคยใช้ตู้แบบนี้มาก่อนเลย,เลยไเคยใแบบมาอนเลย,Translated
+1377,58320,Bulletin_Board_Lore,9,21,まっかなポストだ。,A bright red postbox.,ตู้ไปรษณีย์สีแดงสด,ไปรษแดงสด,Translated
+1378,58321,Bulletin_Board_Lore,20,21,わたしはおてがみをだしたことがないから、,"I never sent mail, so",หนูไม่เคยเขียนจดหมายมาก่อน,หไเคยเยนจดหมายมาอน,Translated
+1379,58322,Bulletin_Board_Lore,15,26,ポストをつかったことがないよ。,I've never used it before.,เลยไม่เคยใช้ตู้แบบนี้มาก่อนเลย,เลยไเคยใแบบมาอนเลย,Translated
+1380,58330,Bulletin_Board_Lore,9,21,まっかなポストだ。,A bright red postbox.,ตู้ไปรษณีย์สีแดงสด,ไปรษแดงสด,Translated
+1381,58331,Bulletin_Board_Lore,20,21,わたしはおてがみをだしたことがないから、,"I never sent mail, so",หนูไม่เคยเขียนจดหมายมาก่อน,หไเคยเยนจดหมายมาอน,Translated
+1382,58332,Bulletin_Board_Lore,15,26,ポストをつかったことがないよ。,I've never used it before.,เลยไม่เคยใช้ตู้แบบนี้มาก่อนเลย,เลยไเคยใแบบมาอนเลย,Translated
+1383,58410,Bulletin_Board_Lore,15,34,このさきはいけないみたい・・・,Looks like I can't go past here...,ดูเหมือนจะเดินเลยจุดนี้ไปไม่ได้นะ...,เหอนจะเนเลยดไปไไนะ...,Translated
+1384,58411,Bulletin_Board_Lore,15,34,このさきはいけないみたい・・・,Looks like I can't go past here...,ดูเหมือนจะเดินเลยจุดนี้ไปไม่ได้นะ...,เหอนจะเนเลยดไปไไนะ...,Translated
+1385,58412,Bulletin_Board_Lore,15,34,このさきはいけないみたい・・・,Looks like I can't go past here...,ดูเหมือนจะเดินเลยจุดนี้ไปไม่ได้นะ...,เหอนจะเนเลยดไปไไนะ...,Translated
+1386,60001,Event_Misc,8,14,わたしメリーさん,I'm Miss Mary.,หนูคือคุณแมรี่,หอณแม,Translated
+1387,60002,Event_Misc,11,21,あなたのうしろにいるの,I'm right behind you.,ตอนนี้อยู่ข้างหลังเธอแล้วนะ,ตอนอางหงเธอแวนะ,Translated
+1388,60003,Event_Misc,10,31,めをどっちにいれる？,Which side do I put the eye in?,จะใส่ลูกตาลงข้างไหนดี?,จะใกตาลงางไหน?,Translated
+1389,60004,Event_Misc,2,5,みぎ,Right,ขวา,ขวา,Translated
+1390,60005,Event_Misc,3,4,ひだり,Left,ซ้าย,าย,Translated
+1391,60007,Event_Misc,12,28,ここ、ほることができそう,Looks like you can dig here.,ตรงนี้เหมือนจะขุดได้นะ,ตรงเหอนจะดไนะ,Translated
+1392,60008,Event_Misc,14,27,ほるにはスコップがいる・・・,You need a shovel to dig...,ต้องใช้พลั่วในการขุด...,องใพวในการด...,Translated
+1393,60009,Event_Misc,10,33,すなばにないかなあ？,Maybe there's one at the sandbox.,แถวกระบะทรายพอจะมีสักอันไหมนะ?,แถวกระบะทรายพอจะกนไหมนะ?,Translated
+1394,60010,Event_Misc,7,38,なにかおけそう,Looks like you can put something here.,ตรงนี้เหมือนจะวางอะไรได้,ตรงเหอนจะวางอะไรไ,Translated
+1395,60011,Event_Misc,23,36,あっ！　きにかくれたフェンスにあながあいてる！,A hole in the fence behind the tree!,อ๊ะ! รั้วหลังต้นไม้มีรูโหว่อยู่ด้วย!,ะ! วหงนไโหอวย!,Translated
+1396,60012,Event_Misc,13,26,ここからなかにはいれそう！,I can go inside from here!,เข้าไปข้างในจากตรงนี้ได้แน่!,เาไปางในจากตรงไแ!,Translated
+1397,60013,Event_Misc,11,19,プールにはいるとびらだ,A door to the pool.,ประตูทางเข้าสระว่ายน้ำนี่นา,ประทางเาสระายนา,Translated
+1398,60014,Event_Misc,15,39,プールのカギをつかってあける？,Do you want to use the key to the pool?,จะใช้กุญแจสระว่ายน้ำไขประตูไหม?,จะใญแจสระายไขประไหม?,Translated
+1399,60015,Event_Misc,6,14,カギをあけた,Door unlocked.,ไขกุญแจเปิดประตูแล้ว,ไขญแจเดประแว,Translated
+1400,60016,Event_Misc,7,17,はいすいかんだ,It's a drainpipe.,ท่อระบายน้ำนี่นา,อระบายนา,Translated
+1401,60017,Event_Misc,16,26,もしかして　こっくりさんにきいた,Could the pool be what the,หรือว่าก้นน้ำที่ผีถ้วยแก้วบอกไว้,หอานวยแวบอกไ,Translated
+1402,60018,Event_Misc,17,32,みずのそこって、プールのことかな？,table-turning was talking about?,จะหมายถึงสระว่ายน้ำนี้กันนะ?,จะหมายงสระายนนะ?,Translated
+1403,60019,Event_Misc,14,36,みずをぬいてそこをみてみる？,Drain the pool and check the bottom?,ระบายน้ำออกแล้วตรวจดูก้นสระไหม?,ระบายออกแวตรวจนสระไหม?,Translated
+1404,60020,Event_Misc,7,13,はいすいこうだ,It's a drain.,ท่อน้ำทิ้งนี่นา,องนา,Translated
+1405,60021,Event_Misc,22,37,あっ！　なにかがはいすいこうにはさまってる！,Ah! There's something stuck in there!,อ๊ะ! มีอะไรติดอยู่ในท่อน้ำทิ้งด้วย!,ะ! อะไรดอในองวย!,Translated
+1406,60022,Event_Misc,6,8,とってみる？,Grab it?,หยิบออกมาดูไหม?,หบออกมาไหม?,Translated
+1407,60023,Event_Misc,16,34,ずたずたにさけたみずぎをひろった,You picked up a shredded swimsuit.,เก็บชุดว่ายน้ำขาดวิ่นขึ้นมาแล้ว,เบดายขาดนนมาแว,Translated
+1408,60024,Event_Misc,12,23,カギがかかっているみたい,Looks like it's locked.,เหมือนจะล็อกกุญแจอยู่นะ,เหอนจะอกญแจอนะ,Translated
+1409,60025,Event_Misc,7,16,カギがあいた！,The lock opened!,ปลดล็อกกุญแจแล้ว!,ปลดอกญแจแว!,Translated
+1410,60026,Event_Misc,15,21,ここからさきは　いけないみたい,I can't go past this.,เหมือนจะเดินเลยจุดนี้ไปไม่ได้นะ,เหอนจะเนเลยดไปไไนะ,Translated
+1411,60030,Event_Misc,6,19,まだ　あそぼ,Let's keep playing.,มาเล่นต่อกันเถอะ,มาเนอนเถอะ,Translated
+1412,60031,Event_Misc,4,7,ありがと,Thanks.,ขอบใจนะ,ขอบใจนะ,Translated
+1413,60032,Event_Misc,18,32,べつのおじぞうさんまで　いどうする？,Move to a different Jizo Statue?,ย้ายไปยังรูปปั้นจิโซอื่นไหม?,ายไปงปนโซนไหม?,Translated
+1414,60040,Event_Misc,15,28,ふるいちいさなじんじゃだ・・・,"It's an old, small shrine...",ศาลเจ้าเก่าหลังเล็กๆ...,ศาลเาเาหงเกๆ...,Translated
+1415,60041,Event_Misc,14,27,ていれをするひともいなくて、,No one takes care of it and,เพราะไม่มีคนคอยดูแล,เพราะไคนคอยแล,Translated
+1416,60042,Event_Misc,9,14,ぼろぼろになってる,it's run down.,เลยทรุดโทรมไปหมดเลย,เลยทดโทรมไปหมดเลย,Translated
+1417,60043,Event_Misc,8,26,をポストにいれた,was placed in the postbox.,ถูกหย่อนลงในตู้ไปรษณีย์แล้ว,กหอนลงในไปรษแว,Translated
+1418,60050,Event_Misc,17,24,あ、もっていた　くすんだめだま を,"Ah, looks like I dropped",อ๊ะ ดูเหมือนหนูจะทำ,ะ เหอนหจะ,Translated
+1419,60051,Event_Misc,15,19,おとしてきちゃったみたい・・・,the dull eyeball...,ลูกตาสีขุ่นตกหายไปซะแล้ว...,กตานตกหายไปซะแว...,Translated
+1420,60052,Event_Misc,5,4,やったあ！,Yay!,ไชโย!,ไชโย!,Translated
+1421,60053,Event_Misc,21,33,これですべてのパズルのかけらがあつまった！,Now I have all the puzzle pieces!,ตอนนี้เก็บชิ้นส่วนจิ๊กซอว์ครบแล้ว!,ตอนเบนวนกซอครบแว!,Translated
+1422,60054,Event_Misc,12,29,ラジオでおんがくをきく？,Listen to music on the radio?,เปิดฟังเพลงจากวิทยุไหม?,เดงเพลงจากทไหม?,Translated
+1423,60055,Event_Misc,14,19,これはつかえないみたい・・・,I can't use this...,อันนี้เหมือนจะใช้ไม่ได้แฮะ...,นเหอนจะใไไแฮะ...,Translated
+1424,60056,Event_Misc,12,33,パズルのかけらをさがして,I've been walking around the town,เพราะเดินวนไปทั่วทั้งเมือง,เพราะเนวนไปวงเอง,Translated
+1425,60057,Event_Misc,17,33,まちをたくさん　あるきまわったから,"looking for the puzzle pieces, so",เพื่อตามหาชิ้นส่วนจิ๊กซอว์,เอตามหานวนกซอ,Translated
+1426,60058,Event_Misc,16,26,かいてたちずが　かんせいしたよ！,I finally finished my map!,แผนที่ที่วาดไว้เลยเสร็จสมบูรณ์แล้ว!,แผนวาดไเลยเสจสมรแว!,Translated
+1427,60059,Event_Misc,18,29,このどうぐではどうにもできない・・・,This thing won't work here...,ของชิ้นนี้ใช้กับตรงนี้ไม่ได้...,ของนใบตรงไไ...,Translated
+1428,60100,Event_Misc,11,30,ひだりめ、いたまない？,Your left eye... Does it hurt?,ตาซ้าย... ยังเจ็บอยู่ไหม?,ตาาย... งเบอไหม?,Translated
+1429,60101,Event_Misc,15,33,わたしのために、ごめんね・・・,"I'm sorry, you did that for me...",ขอโทษนะ ที่ต้องทำแบบนั้นเพื่อพี่...,ขอโทษนะ องแบบนเอ...,Translated
+1430,60102,Event_Misc,16,25,・・・たすけてくれて、ありがとう,...Thanks for helping me.,...ขอบคุณนะ ที่มาช่วยพี่ไว้,...ขอบณนะ มาวยไ,Translated
+1431,60103,Event_Misc,19,29,いろいろなものをひろってくるのね・・・,You pick up a lot of stuff...,เก็บอะไรกลับมาเยอะแยะเลยนะ...,เบอะไรกบมาเยอะแยะเลยนะ...,Translated
+1432,60104,Event_Misc,17,37,ひとのものは、とっちゃだめだからね,Don't take anything that's not yours.,ของของคนอื่น ห้ามหยิบมาเด็ดขาดนะ,ของของคนน ามหบมาเดขาดนะ,Translated
+1433,60105,Event_Misc,10,23,またおそとへいくの？,You're going out again?,จะออกไปข้างนอกอีกแล้วเหรอ?,จะออกไปางนอกกแวเหรอ?,Translated
+1434,60106,Event_Misc,21,36,・・・しんぱいだから、はやくかえってきてね,Come home soon. I worry about you...,พี่เป็นห่วง รีบกลับบ้านนะ...,เนวง บกบานนะ...,Translated
+1435,60107,Event_Misc,17,31,あたらしいくつ、かおうかなあ・・・,Should I buy some new shoes...?,ซื้อรองเท้าคู่ใหม่ดีไหมนะ...?,อรองเาใหไหมนะ...?,Translated
+1436,60108,Event_Misc,9,22,このへやにいると、,I feel a presence when,เวลาอยู่ในห้องนี้ทีไร,เวลาอในองไร,Translated
+1437,60109,Event_Misc,14,17,なにかの、けはいをかんじるね,I'm in this room.,รู้สึกถึงอะไรบางอย่างอยู่ใกล้ๆ เลย,กงอะไรบางอางอใกๆ เลย,Translated
+1438,60110,Event_Misc,8,21,だれだろう・・・,I wonder who it is...,จะเป็นใครกันนะ...,จะเนใครนนะ...,Translated
+1439,60111,Event_Misc,17,23,あくいはもってなさそうだけど・・・,It doesn't seem evil...,แต่ก็ดูไม่ได้คิดร้ายอะไร...,แไไดายอะไร...,Translated
+1440,60112,Event_Misc,11,32,なにしてるのかな・・・,I wonder what it's doing here...,กำลังทำอะไรอยู่กันแน่นะ...,งอะไรอนแนะ...,Translated
+1441,60113,Event_Misc,16,26,このまち、なんであんなにたくさん,Why does this town have so,ทำไมเมืองนี้ถึงได้มี,ไมเองงไ,Translated
+1442,60114,Event_Misc,12,16,おばけがいるのかな・・・,many spirits...?,วิญญาณเยอะขนาดนี้กันนะ...?,ญญาณเยอะขนาดนนะ...?,Translated
+1443,60115,Event_Misc,20,33,たんぼでゆくえふめいだったおんなのひと、,That lady who went missing in the,ผู้หญิงที่หายตัวไปแถวทุ่งนา,หงหายวไปแถวงนา,Translated
+1444,60116,Event_Misc,18,28,やっぱりしんじゃってたんだって・・・,rice field turned up dead...,สุดท้ายก็เสียชีวิตแล้วจริงๆ ด้วย...,ดายเยตแวจงๆ วย...,Translated
+1445,60117,Event_Misc,19,32,したいがみつかって、ごかぞくのところに,I heard her corpse was found and,ได้ข่าวว่าพบร่างแล้ว,ไาวาพบางแว,Translated
+1446,60118,Event_Misc,9,24,かえされたみたい。,sent back to her family.,และส่งกลับไปให้ครอบครัวแล้วล่ะ,และงกบไปใครอบควแวะ,Translated
+1447,60119,Event_Misc,20,32,ころしたはんにんも、つかまったらしいし、,"They arrested the murderer, too.",คนร้ายที่ฆ่าก็ถูกจับตัวได้แล้วด้วย,คนายากบวไแววย,Translated
+1448,60120,Event_Misc,13,23,ちょっとあんしんだね・・・,It's kinda relieving...,ค่อยโล่งใจขึ้นมาหน่อย...,อยโงใจนมาหอย...,Translated
+1449,60121,Event_Misc,15,32,わたしをさらったやまのおばけ、,The mountain spirit that took me,วิญญาณภูเขาที่จับตัวพี่ไปน่ะ,ญญาณเขาบวไปะ,Translated
+1450,60122,Event_Misc,19,37,むかしは、まちのひとにあがめられてた、,away was supposed to be a god once...,เมื่อก่อนเคยเป็นสิ่งที่ชาวเมืองเคารพบูชา,เออนเคยเนงชาวเองเคารพชา,Translated
+1451,60123,Event_Misc,21,32,かみさまみたいな　そんざいだったらしいよ！,Everyone in the town praised it.,ราวกับเป็นเทพเจ้าเลยล่ะ!,ราวบเนเทพเาเลยะ!,Translated
+1452,60124,Event_Misc,22,29,でもなんで、わたしたちをさらうんだろう・・・,"But, why did it kidnap me...?",แต่ทำไมถึงได้มาลักพาตัวพวกเราไปนะ...?,แไมงไมากพาวพวกเราไปนะ...?,Translated
+1453,60125,Event_Misc,9,25,もう、あのおばけに,I don't have to be scared,ตอนนี้คงไม่ต้องคอยหวาดกลัว,ตอนคงไองคอยหวาดกว,Translated
+1454,60126,Event_Misc,17,26,おびえなくても　いいのよね・・・？,of that spirit anymore...?,วิญญาณตนนั้นอีกต่อไปแล้วใช่ไหม...?,ญญาณตนนกอไปแวใไหม...?,Translated
+1455,60127,Event_Misc,17,31,ふゆになるまえに、しょうてんがいが,Downtown is going to be totally,ก่อนจะถึงฤดูหนาว ย่านการค้า,อนจะงฤหนาว านการา,Translated
+1456,60128,Event_Misc,11,24,とりこわされるらしいよ,bulldozed before winter.,เห็นว่าจะถูกรื้อถอนทิ้งทั้งหมดเลยล่ะ,เนาจะกอถอนงงหมดเลยะ,Translated
+1457,60129,Event_Misc,21,32,・・・え？・・・しょうてんがいのじんじゃも,...Huh? Will the shrine downtown,...เอ๊ะ? ศาลเจ้าตรงย่านการค้า,...เะ? ศาลเาตรงานการา,Translated
+1458,60130,Event_Misc,15,18,なくなっちゃうのかって・・・？,be taken down too?,ก็จะหายไปด้วยเหมือนกันเหรอ...?,จะหายไปวยเหอนนเหรอ...?,Translated
+1459,60131,Event_Misc,17,30,うん、じんじゃもとりこわされちゃう,"Yeah, looks like the shrine is",อืม ดูเหมือนศาลเจ้าเอง,ม เหอนศาลเาเอง,Translated
+1460,60132,Event_Misc,5,29,みたいだよ,going to be taken down too...,ก็คงจะถูกรื้อถอนไปด้วยเหมือนกัน...,คงจะกอถอนไปวยเหอนน...,Translated
+1461,60133,Event_Misc,18,24,ポロがいなくなって、さみしいね・・・,It's sad without Poro...,พอไม่มีโปโระแล้ว มันเหงาจังเลยนะ...,พอไโปโระแว นเหงางเลยนะ...,Translated
+1462,60134,Event_Misc,17,23,ポロは、おこってなかったでしょう？,"Poro wasn't mad, right?",โปโระคงไม่ได้โกรธหรอก ใช่ไหม?,โปโระคงไไโกรธหรอก ใไหม?,Translated
+1463,60135,Event_Misc,14,39,てんごくでまってるだろうから,"He's probably waiting for us in heaven,",ป่านนี้คงไปรอพวกเราอยู่บนสวรรค์แล้ว,านคงไปรอพวกเราอบนสวรรแว,Translated
+1464,60136,Event_Misc,17,41,あっちへいったときにまたあそぼうね,so let's play with him when we get there.,ไว้ไปถึงที่นั่นเมื่อไหร่ ค่อยไปเล่นด้วยกันใหม่นะ,ไไปงนเอไห อยไปเนวยนใหนะ,Translated
+1465,60137,Event_Misc,15,16,きをつけて、いってきてね・・・,Take care. Go...,ระวังตัวด้วยนะ เดินทางดีๆ ล่ะ...,ระงววยนะ เนทางๆ ะ...,Translated
+1466,60200,Event_Misc,21,29,こんなにたくさん、ぶひんをあつめてきたのね,You've got so many parts now.,เก็บชิ้นส่วนมาได้ตั้งเยอะเลยนะเนี่ย,เบนวนมาไงเยอะเลยนะเย,Translated
+1467,60201,Event_Misc,18,37,しゅうりにだしたらなおりそうだけど、,"If you get it repaired, it seems like",ถ้าเอาไปส่งซ่อมก็น่าจะกลับมาใช้ได้นะ,าเอาไปงอมาจะกบมาใไนะ,Translated
+1468,60202,Event_Misc,5,38,どうする？,it could work... What do you wanna do?,จะเอายังไงดีล่ะ?,จะเอางไงะ?,Translated
+1469,60203,Event_Misc,4,8,わかった,Alright.,เข้าใจแล้ว,เาใจแว,Translated
+1470,60204,Event_Misc,20,33,じゃああした、しゅうりしてもらってくるね,"Okay, it'll be fixed by tomorrow.",งั้นพรุ่งนี้พี่เอาไปส่งซ่อมให้นะ,นพงเอาไปงอมในะ,Translated
+1471,60205,Event_Misc,10,16,なおしてもらったよ！,It's been fixed!,ซ่อมเสร็จเรียบร้อยแล้วล่ะ!,อมเสจเยบอยแวะ!,Translated
+1472,60206,Event_Misc,16,30,あれはラジオのぶひんだったのね。,Those were parts to the radio.,พวกนั้นเป็นชิ้นส่วนของวิทยุนี่เอง,พวกนเนนวนของทเอง,Translated
+1473,60207,Event_Misc,14,21,ほら、あそこにおいてあるよ。,"See, it's over there.",ดูสิ วางอยู่ตรงนั้นแน่ะ, วางอตรงนแะ,Translated
+1474,60208,Event_Misc,17,33,あつめたぶひんが、ラジオになった！,All the parts I had made a radio!,ชิ้นส่วนที่เก็บมาประกอบเป็นวิทยุแล้ว!,นวนเบมาประกอบเนทแว!,Translated
+1475,70100,Chapter_Location,5,11,よるのまち,Night Town.,เมืองยามค่ำคืน,เองยามน,Translated
+1476,70101,Chapter_Location,10,33,いなくなったポロを、,"Sis went out to go look for Poro,",พี่สาวออกไปตามหาเจ้าโปโระ,สาวออกไปตามหาเาโปโระ,Translated
+1477,70102,Chapter_Location,19,13,おねえちゃんは さがしにでかけました。,who ran away.,ที่วิ่งหนีหายออกไปข้างนอก,งหหายออกไปางนอก,Translated
+1478,70103,Chapter_Location,19,35,でも、おねえちゃんもかえってきません。,"But, Sis didn't come back either...",แต่พี่สาวก็ยังไม่กลับมาเหมือนกัน...,แสาวงไกบมาเหอนน...,Translated
+1479,70104,Chapter_Location,20,36,わたしは、ポロとおねえちゃんをさがしに、,I decided to go out there myself and,หนูเลยตัดสินใจออกไปข้างนอกด้วยตัวเอง,หเลยดนใจออกไปางนอกวยวเอง,Translated
+1480,70105,Chapter_Location,17,24,よるのまちへ いこうとおもいます。,search for Poro and Sis.,เพื่อตามหาโปโระกับพี่สาว,เอตามหาโปโระบสาว,Translated
+1481,70106,Chapter_Location,20,32,まだ、そんなにとおくへ いってないはず。,They shouldn't be that far away.,ทั้งสองคนน่าจะยังไปได้ไม่ไกลหรอก,งสองคนาจะงไปไไไกลหรอก,Translated
+1482,70200,Chapter_Location,9,11,おねえちゃんのくつ,Sis's shoe.,รองเท้าของพี่สาว,รองเาของสาว,Translated
+1483,70201,Chapter_Location,21,35,おくつをはくおねえちゃんをおもいだします。,I remember her putting this on. She,หนูจำตอนที่พี่สวมรองเท้าคู่นี้ได้,หตอนสวมรองเาไ,Translated
+1484,70202,Chapter_Location,21,30,あのひは、このおくつをはいていっちゃった。,wore this on the day she left.,วันนั้นพี่ใส่รองเท้าคู่นี้ออกไปข้างนอก,นนใรองเาออกไปางนอก,Translated
+1485,70203,Chapter_Location,20,39,いまはかたほうしかはいてないのかな・・・,Is she only wearing one shoe right now?,ตอนนี้พี่จะเหลือรองเท้าแค่ข้างเดียวหรือเปล่านะ?,ตอนจะเหอรองเาแางเยวหอเปานะ?,Translated
+1486,70204,Chapter_Location,18,34,おねえちゃん、どこにいったかぜんぜん,"I have no clue where Sis went, but",หนูไม่รู้เลยว่าพี่สาวไปอยู่ที่ไหน,หไเลยาสาวไปอไหน,Translated
+1487,70205,Chapter_Location,22,19,わからないけど、とにかくどこかさがさなきゃ。,I have to find her.,แต่ยังไงก็ต้องออกตามหาพี่ให้เจอ,แงไงองออกตามหาใเจอ,Translated
+1488,70206,Chapter_Location,19,36,たんぼのほうも、さがしてみるかな・・・,I should start at the rice fields...,ลองเริ่มหาจากแถวทุ่งนาก่อนดีไหมนะ...,ลองเมหาจากแถวงนาอนไหมนะ...,Translated
+1489,70300,Chapter_Location,6,6,ひとりぼっち,Alone.,อยู่ตัวคนเดียว,อวคนเยว,Translated
+1490,70301,Chapter_Location,19,35,おばけは、なんでわたしをおそうのかな。,Why are all the spirits scaring me?,ทำไมพวกวิญญาณต้องคอยมาหลอกหนูด้วยนะ?,ไมพวกญญาณองคอยมาหลอกหวยนะ?,Translated
+1491,70302,Chapter_Location,20,26,ただ、おねえちゃんにあいたいだけなのに。,I just want to see my Sis.,หนูแค่อยากเจอหน้าพี่สาวเท่านั้นเอง,หแอยากเจอหาสาวเานเอง,Translated
+1492,70303,Chapter_Location,22,36,おねえちゃんにあえなくてさみしいだけなのに。,I'm sad because I can't be with her.,หนูเสียใจที่ไม่ได้อยู่กับพี่สาว,หเยใจไไอบสาว,Translated
+1493,70304,Chapter_Location,19,34,・・・でも、しんでしまったおばけたちも,"...But, the spirits that have died",...แต่พวกวิญญาณที่ตายไปแล้วเอง,...แพวกญญาณตายไปแวเอง,Translated
+1494,70305,Chapter_Location,14,22,やっぱりさみしいだろうから、,"must be lonely, too...",ก็คงจะรู้สึกเหงาเหมือนกันสินะ...,คงจะกเหงาเหอนนนะ...,Translated
+1495,70306,Chapter_Location,19,35,おばけにもすこしだけ、やさしくしよう。,I should be a little nicer to them.,หนูน่าจะใจดีกับพวกมันสักหน่อยนะ,หาจะใจบพวกนกหอยนะ,Translated
+1496,70400,Chapter_Location,8,14,ポロをうめました,I buried Poro.,หนูฝังโปโระแล้ว,หงโปโระแว,Translated
+1497,70401,Chapter_Location,18,24,わたしのせいで、ポロはしんじゃった。,Poro died because of me.,โปโระต้องมาตายก็เพราะความผิดของหนู,โปโระองมาตายเพราะความดของห,Translated
+1498,70402,Chapter_Location,21,30,おねえちゃんに、ポロのことをいえなかった。,I couldn't tell Sis about him.,หนูไม่กล้าบอกเรื่องโปโระกับพี่สาวเลย,หไกาบอกเองโปโระบสาวเลย,Translated
+1499,70403,Chapter_Location,15,27,あのとき、いしをなげなかったら,"If I didn't throw the rock,",ถ้าตอนนั้นหนูไม่ได้ขว้างหินก้อนนั้นออกไป,าตอนนหไไขางนอนนออกไป,Translated
+1500,70404,Chapter_Location,19,31,あのとき、おねえちゃんにはなせてたら。,if I was able to tell my Sis...,ถ้าตอนนั้นหนูบอกความจริงกับพี่สาวได้...,าตอนนหบอกความจงบสาวไ...,Translated
+1501,70405,Chapter_Location,16,38,どうしよう・・・どうしたら・・・,What should I do? What should I do...?,ทำยังไงดี? หนูจะทำยังไงดีล่ะ...?,งไง? หจะงไงะ...?,Translated
+1502,70406,Chapter_Location,22,22,おねえちゃんは、ぶじでいてくれるよね・・・？,"Sis, will you be okay?",พี่สาว... พี่จะไม่เป็นไรใช่ไหมคะ?,สาว... จะไเนไรใไหมคะ?,Translated
+1503,70500,Chapter_Location,7,18,おばけについて,About the spirits.,เรื่องของเหล่าวิญญาณ,เองของเหาญญาณ,Translated
+1504,70501,Chapter_Location,20,37,まちでなんども　こわいおもいをしました。,I found so many scary things in town.,หนูเจอเรื่องน่ากลัวมากมายเหลือเกินในเมืองนี้,หเจอเองากวมากมายเหอเนในเอง,Translated
+1505,70502,Chapter_Location,15,31,わたしは　これからあとなんかい,How many more times will I have,ต่อไปหนูยังต้องเจอกับความหวาดกลัวแบบนี้อีก,อไปหงองเจอบความหวาดกวแบบก,Translated
+1506,70503,Chapter_Location,13,16,こわいおもいをするのかな。,to be so afraid?,อีกสักกี่ครั้งกันนะ?,กกคงนนะ?,Translated
+1507,70504,Chapter_Location,23,34,いままでの こわいよりも もっとこわいのかな。,Will it be even scarier than ever?,มันจะน่ากลัวยิ่งกว่าที่เคยเจอมาไหมนะ?,นจะากวงกาเคยเจอมาไหมนะ?,Translated
+1508,70505,Chapter_Location,19,30,でも、おねえちゃんが　しんじゃうことは,"But, I think Sis dying is more",แต่หนูคิดว่าการที่พี่สาวต้องตายไป,แหดาการสาวองตายไป,Translated
+1509,70506,Chapter_Location,16,20,なによりも、こわいとおもいます。,scary than anything.,เป็นสิ่งที่น่ากลัวยิ่งกว่าอะไรทั้งหมดเลย,เนงากวงกาอะไรงหมดเลย,Translated
+1510,70600,Chapter_Location,4,17,よまわり,The Night Walker.,โยมาวาริ,โยมาวา,Translated
+1511,70601,Chapter_Location,22,36,よるのまちをぐるぐるまわってたあのおばけに、,Sis told me she was kidnapped by the,พี่สาวเล่าให้ฟังว่าพี่เคยถูกวิญญาณ,สาวเาใงาเคยกญญาณ,Translated
+1512,70602,Chapter_Location,21,39,おねえちゃんもさらわれたことがあるみたい。,spirit that walks around town at night.,ที่ตระเวนไปทั่วเมืองยามค่ำคืนลักพาตัวไป,ตระเวนไปวเองยามนกพาวไป,Translated
+1513,70603,Chapter_Location,21,32,おねえちゃんのおまもりは、つよくにぎられて,Sis held her charm so tight that,พี่สาวกำเครื่องรางของพี่ไว้แน่นมาก,สาวเคองรางของไแนมาก,Translated
+1514,70604,Chapter_Location,16,18,すっかりクタクタになっています。,it's all worn out.,จนสภาพมันเก่าเยินไปหมดเลย,จนสภาพนเาเนไปหมดเลย,Translated
+1515,70605,Chapter_Location,19,31,でも、たしかにぎゅっとにぎりしめると、,"But, if I hold it tight enough,",แต่ถ้าหนูกำมันเอาไว้แน่นพอ,แาหนเอาไแนพอ,Translated
+1516,70606,Chapter_Location,20,26,なにか、あったかいきもちになれるのです。,it makes my feelings warm.,ความรู้สึกในใจหนูก็จะอบอุ่นขึ้นมา,ความกในใจหจะอบนนมา,Translated
+1517,70700,Chapter_Location,5,12,よるがくる,Night Alone.,ค่ำคืนอันเดียวดาย,นนเยวดาย,Translated
+1518,70701,Chapter_Location,13,28,まちによるがやってきます。,The night is coming to town.,ราตรีกาลกำลังคืบคลานเข้ามาในเมือง,ราตกาลงบคลานเามาในเอง,Translated
+1519,70702,Chapter_Location,13,36,おねえちゃんがいなくても、,"It will come even if Sis isn't here,",มันยังคงมาเยือนแม้ไม่มีพี่สาวอยู่ตรงนี้,นงคงมาเอนแไสาวอตรง,Translated
+1520,70703,Chapter_Location,9,19,ポロがいなくても、,"or Poro, or even if",แม้ไม่มีโปโระ หรือแม้กระทั่ง,แไโปโระ หอแกระง,Translated
+1521,70704,Chapter_Location,14,13,たとえ、わたしがいなくても。,I'm not here.,ไม่มีหนูอยู่ตรงนี้อีกต่อไป,ไหอตรงกอไป,Translated
+1522,70705,Chapter_Location,12,36,よるがきて、あさがきて、,"The night will come, and the morning",ค่ำคืนมาเยือน แล้วรุ่งเช้าก็ตามมา,นมาเอน แวงเาตามมา,Translated
+1523,70706,Chapter_Location,9,34,またよるがきます。,"will follow, then the night again.",จากนั้นค่ำคืนก็จะกลับมาเยือนอีกครั้ง,จากนนจะกบมาเอนกคง,Translated
+1531,80001,Location_Code,2,2,LH,LH,LH,LH,Translated_NonThai
+1532,80002,Location_Code,4,4,LEAD,LEAD,LEAD,LEAD,Translated_NonThai
+1533,90001,Objective,11,9,おねえちゃんをさがそう,Find Sis.,ตามหาพี่สาว,ตามหาสาว,Translated
+1534,90002,Objective,11,13,おうちへかえってみよう,Go back home.,กลับไปที่บ้าน,กบไปาน,Translated
+1535,90003,Objective,14,18,おねえちゃんとポロをさがそう,Find Sis and Poro.,ตามหาพี่สาวและโปโระ,ตามหาสาวและโปโระ,Translated
+1536,90004,Objective,14,37,がっこうのぬけみちをさがそう,Look for a secret path to the school.,มองหาทางลับไปยังโรงเรียน,มองหาทางบไปงโรงเยน,Translated
+1537,90005,Objective,9,12,ポロをおいかけよう,Follow Poro.,ตามโปโระไป,ตามโปโระไป,Translated
+1538,90006,Objective,25,40,じんめんけんからおねえちゃんのおくつをとりかえそう,Get Sis's shoe from the human-faced dog.,ชิงรองเท้าพี่สาวคืนจากหมาหน้าคน,งรองเาสาวนจากหมาหาคน,Translated
+1539,90007,Objective,14,23,たんぼのほうをさがしてみよう,Search the rice fields.,สำรวจบริเวณทุ่งนา,รวจบเวณงนา,Translated
+1540,90008,Objective,9,12,ポロをおいかけよう,Follow Poro.,ตามโปโระไป,ตามโปโระไป,Translated
+1541,90009,Objective,15,16,しょうてんがいをさがしてみよう,Search downtown.,สำรวจย่านการค้า,รวจานการา,Translated
+1542,90010,Objective,8,19,でぐちをさがそう,Search for an exit.,มองหาทางออก,มองหาทางออก,Translated
+1543,90011,Objective,10,33,しおをもとにもどそう,Place the salt back where it was.,นำเกลือกลับไปวางไว้ที่เดิม,เกอกบไปวางไเม,Translated
+1544,90012,Objective,16,29,おばけむかでにほうこくしにいこう,Talk to the centipede spirit.,ไปรายงานวิญญาณตะขาบ,ไปรายงานญญาณตะขาบ,Translated
+1545,90013,Objective,14,32,そとへでるほうほうをさがそう,Search for a way to get outside.,มองหาวิธีออกไปข้างนอก,มองหาออกไปางนอก,Translated
+1546,90014,Objective,15,21,トンネルのむこうへいってみよう,Go toward the tunnel.,มุ่งหน้าไปทางอุโมงค์,งหาไปทางโมง,Translated
+1547,90015,Objective,11,9,おねえちゃんをさがそう,Find Sis.,ตามหาพี่สาว,ตามหาสาว,Translated
+1548,90016,Objective,10,16,まちをたんさくしよう,Search the town.,สำรวจเมือง,รวจเอง,Translated
+1549,90017,Objective,14,9,おねえちゃんをたすけなきゃ！,Help Sis!,ต้องช่วยพี่สาวให้ได้!,องวยสาวใไ!,Translated
+1550,1000001,Story_Dialogue,16,27,・・・ポロ、や、やっぱりもどろう,"...Poro, l-let's go back...",...โปโระ กลับกันเถอะ...,...โปโระ กบนเถอะ...,Translated
+1551,1000002,Story_Dialogue,6,18,いくよ、ポロ,"We're going, Poro.",ไปกันเถอะ โปโระ,ไปนเถอะ โปโระ,Translated
+1552,1010001,Story_Dialogue,10,36,方向キーで移動します,Use the directional buttons to move.,ใช้ปุ่มทิศทางเพื่อเดิน,ใมศทางเอเน,Translated
+1553,1020001,Story_Dialogue,13,24,こっちにいくのはやめとこう,Let's not go that way...,อย่าเดินไปทางนี้เลยดีกว่า...,อาเนไปทางเลยกา...,Translated
+1554,1030001,Story_Dialogue,15,19,$5をおしながら移動で走ります,Hold the $5 to run.,กด $5 ค้างไว้ขณะเดินเพื่อวิ่ง,กด $5 างไขณะเนเอง,Translated
+1555,1040001,Story_Dialogue,18,22,$6をおしながら移動で平行移動します,Hold the $6 to tiptoe.,กด $6 ค้างไว้ขณะเดินเพื่อย่อง,กด $6 างไขณะเนเออง,Translated
+1556,1050001,Story_Dialogue,17,37,視界内にアクション可能な物があると,"If she sees an interactable object, a",เมื่อเห็นสิ่งที่โต้ตอบได้ในสายตา,เอเนงโตอบไในสายตา,Translated
+1557,1050002,Story_Dialogue,11,33,頭上に？が表示されます,? will appear on top of her head.,จะมีเครื่องหมาย ? ขึ้นบนหัว,จะเคองหมาย ? นบนว,Translated
+1558,1060001,Story_Dialogue,12,33,アクション対象に近づくと,"When you get close to the object,",เมื่อเดินเข้าไปใกล้สิ่งนั้น,เอเนเาไปใกงน,Translated
+1559,1060002,Story_Dialogue,9,26,？は！に変わります,the ? will turn into an !.,เครื่องหมาย ? จะเปลี่ยนเป็น !,เคองหมาย ? จะเปยนเน !,Translated
+1560,1060003,Story_Dialogue,11,14,！が表示されている間は,Press $2 while,ให้กด $2 ระหว่างที่,ใกด $2 ระหาง,Translated
+1561,1060004,Story_Dialogue,13,33,$2でアクションを行えます,! is shown to perform the action.,เครื่องหมาย ! แสดงอยู่เพื่อโต้ตอบ,เคองหมาย ! แสดงอเอโตอบ,Translated
+1562,1070001,Story_Dialogue,9,14,こいしをひろった！,"Hey, a pebble!",เก็บก้อนกรวดได้แล้ว!,เบอนกรวดไแว!,Translated
+1563,1070002,Story_Dialogue,12,32,アクションする対象により,The action will change depending,ผลลัพธ์ของการโต้ตอบจะต่างกัน,ผลพของการโตอบจะางน,Translated
+1564,1070003,Story_Dialogue,11,26,起きる効果は変わります,on what you interact with.,ไปตามสิ่งที่คุณสำรวจ,ไปตามงณรวจ,Translated
+1565,1070004,Story_Dialogue,17,34,色々な物にアクションしてみましょう,You can interact with many things.,ลองสำรวจสิ่งต่างๆ รอบตัวดูนะ,ลองรวจงางๆ รอบวนะ,Translated
+1566,1070005,Story_Dialogue,16,27,$4で使うアイテムを選択できます,Press $4 to select an item.,กด $4 เพื่อเลือกไอเทมที่จะใช้,กด $4 เอเอกไอเทมจะใ,Translated
+1567,1070006,Story_Dialogue,21,31,$2、$4、$3、$1いずれかを押して決定,"Confirm with $2, $4, $3, or $1.","กด $2, $4, $3 หรือ $1 เพื่อยืนยัน","กด $2, $4, $3 หอ $1 เอนน",Translated
+1568,1070007,Story_Dialogue,13,25,$3でアイテムを使用します,Press $3 to use the item.,กด $3 เพื่อใช้งานไอเทม,กด $3 เอใงานไอเทม,Translated
+1569,1080001,Story_Dialogue,9,16,ポロはどうしたの？,Where's Poro...?,โปโระเป็นอะไรไปเหรอ?,โปโระเนอะไรไปเหรอ?,Translated
+1570,1080002,Story_Dialogue,11,19,にげちゃったの・・・？,Did Poro run away!?,โปโระวิ่งหนีไปแล้วเหรอ!?,โปโระงหไปแวเหรอ!?,Translated
+1571,1080003,Story_Dialogue,10,21,わたし、さがしてくる,I'll go look for him!,เดี๋ยวพี่ไปตามหาเองนะ,เยวไปตามหาเองนะ,Translated
+1572,1080004,Story_Dialogue,8,10,おうちでまってて,Stay here.,รออยู่ที่บ้านนะ,รออานนะ,Translated
+1573,1080005,Story_Dialogue,18,19,かならずつれてかえってくるから・・・,I'll be right back.,พี่จะพากลับมาให้ได้แน่นอน...,จะพากบมาใไแนอน...,Translated
+1574,1080006,Story_Dialogue,5,21,やくそくよ,Okay? It's a promise.,สัญญานะ,ญญานะ,Translated
+1575,1080007,Story_Dialogue,6,18,だいじょうぶ,"I'll be just fine,",ไม่เป็นไรหรอก,ไเนไรหรอก,Translated
+1576,1080008,Story_Dialogue,17,24,わたしひとりでも みつけられるから,I'll find him on my own.,พี่ไปคนเดียวก็หาเจออยู่แล้ว,ไปคนเยวหาเจออแว,Translated
+1577,1080009,Story_Dialogue,16,27,おねえちゃん・・・おそいな・・・,Sis... It's getting late...,พี่สาว... ช้าจังเลย...,สาว... างเลย...,Translated
+1578,1080010,Story_Dialogue,7,26,さがしにいこう,I'm gonna go look for her!,ออกไปตามหาพี่ดีกว่า!,ออกไปตามหากา!,Translated
+1579,1080011,Story_Dialogue,13,20,おかえり・・・・・・あれ？,Welcome back... Huh?,กลับมาแล้วเหรอ... เอ๊ะ?,กบมาแวเหรอ... เะ?,Translated
+1580,1110001,Story_Dialogue,2,3,！！,!!!,!!,!!,Translated
+1581,1110002,Story_Dialogue,19,43,びっくりした！わたしをさがしにきたの？,You scared me! Did you come looking for me?,ตกใจหมด! ออกมาตามหาพี่เหรอ?,ตกใจหมด! ออกมาตามหาเหรอ?,Translated
+1582,1110003,Story_Dialogue,9,3,・・・・・・・・・,...,.........,.........,Translated
+1583,1110004,Story_Dialogue,9,13,・・・こっちにきて,...Come here.,...มานี่สิ,...มา,Translated
+1584,1110005,Story_Dialogue,12,21,このくさむらにかくれてて,"Hide in these bushes,",หลบอยู่ในพุ่มไม้นี้นะ,หลบอในมไนะ,Translated
+1585,1110006,Story_Dialogue,6,20,めをつぶって,"close your eyes, and",หลับตาไว้ แล้ว,หบตาไ แว,Translated
+1586,1110007,Story_Dialogue,7,18,なにがあっても,do *not* open them,ไม่ว่าจะเกิดอะไรขึ้น,ไาจะเดอะไรน,Translated
+1587,1110008,Story_Dialogue,8,23,めをあけちゃダメ,no matter what happens.,ห้ามลืมตาเด็ดขาด,ามมตาเดขาด,Translated
+1588,1110009,Story_Dialogue,8,19,なにがあってもよ,Do *NOT* open them!,ไม่ว่าจะเกิดอะไรขึ้นก็ตามนะ,ไาจะเดอะไรนตามนะ,Translated
+1589,1110010,Story_Dialogue,5,18,わかった？,Do you understand?,เข้าใจไหม?,เาใจไหม?,Translated
+1590,1110011,Story_Dialogue,10,7,・・・おねえちゃん？,...Sis?,...พี่สาว?,...สาว?,Translated
+1592,1110013,Story_Dialogue,10,9,$2をおしてください,Press $2.,กด $2,กด $2,Translated
+1593,1110014,Story_Dialogue,10,7,・・・おねえちゃん？,...Sis?,...พี่สาว?,...สาว?,Translated
+1594,1110015,Story_Dialogue,12,28,わたしをさがしにきたの？,Did you come looking for me?,ออกมาตามหาพี่เหรอ?,ออกมาตามหาเหรอ?,Translated
+1595,1120001,Story_Dialogue,13,19,おねえちゃんの・・・かな？,Is this...Sis's...?,ของ...พี่สาว...หรือเปล่านะ?,ของ...สาว...หอเปานะ?,Translated
+1596,1120002,Story_Dialogue,13,28,ライトをつけてみよう・・・,Let me turn the lights on...,ลองเปิดไฟดูดีกว่า...,ลองเดไฟกา...,Translated
+1597,1120003,Story_Dialogue,14,19,かいちゅうでんとうをひろった,Found a flashlight.,เก็บไฟฉายขึ้นมาแล้ว,เบไฟฉายนมาแว,Translated
+1598,1160001,Story_Dialogue,10,21,おじぞうさんだ・・・,It's a Jizo Statue...,รูปปั้นจิโซ...,ปนโซ...,Translated
+1599,1160002,Story_Dialogue,14,39,地蔵に10円玉をそなえると、,"If you offer a coin to the Jizo Statue,",หากถวายเหรียญ 10 เยนให้รูปปั้นจิโซ,หากถวายเหยญ 10 เยนใปนโซ,Translated
+1600,1160003,Story_Dialogue,23,33,なにかおそなえできるものがおちてないかな・・・,Is there anything I can offer...?,พอจะมีอะไรถวายได้ตกอยู่แถวนี้ไหมนะ...,พอจะอะไรถวายไตกอแถวไหมนะ...,Translated
+1601,1160004,Story_Dialogue,10,18,中間セーブができます,you can quicksave.,จะสามารถเซฟด่วนได้,จะสามารถเซฟวนไ,Translated
+1602,1170001,Story_Dialogue,14,38,おじぞうさんにおまいりしよう,I'll give the Jizo Statue an offering.,ไปไหว้รูปปั้นจิโซกันเถอะ,ไปไหปนโซนเถอะ,Translated
+1603,1180001,Story_Dialogue,7,4,おねえちゃん？,Sis?,พี่สาว?,สาว?,Translated
+1604,1180002,Story_Dialogue,6,6,おねえちゃん,Sis...,พี่สาว...,สาว...,Translated
+1605,1180003,Story_Dialogue,13,17,おねえちゃんがいない・・・,Sis isn't here...,พี่สาวไม่อยู่แล้ว...,สาวไอแว...,Translated
+1606,1190001,Story_Dialogue,11,19,小石をひろってください,Pick up the pebble.,กรุณาเก็บก้อนกรวด,กณาเบอนกรวด,Translated
+1607,1905001,Story_Dialogue,23,24,おねえちゃん、さきにおうちにかえったのかなあ？,Did Sis go home already?,พี่สาวกลับบ้านไปก่อนแล้วหรือเปล่านะ?,สาวกบานไปอนแวหอเปานะ?,Translated
+1608,1905002,Story_Dialogue,11,14,おうちにかえってみよう,Let's go home.,ลองกลับไปดูที่บ้านกันเถอะ,ลองกบไปานนเถอะ,Translated
+1609,1905003,Story_Dialogue,15,21,$7で地図を見ることができます,Open the map with $7.,กด $7 เพื่อเปิดดูแผนที่,กด $7 เอเดแผน,Translated
+1610,2010001,Story_Dialogue,3,3,あっ！,Ah!,อ๊ะ!,ะ!,Translated
+1611,2010002,Story_Dialogue,7,9,・・・ポロ！？,...Poro!?,...โปโระ!?,...โปโระ!?,Translated
+1612,2010003,Story_Dialogue,10,20,ここはあかない・・・,This doesn't open...,ตรงนี้เปิดไม่ออก...,ตรงเดไออก...,Translated
+1613,2010004,Story_Dialogue,14,16,どこかべつにはいれるところは,Can I get inside,จะมีทางอื่นให้เข้าไป,จะทางนใเาไป,Translated
+1614,2010005,Story_Dialogue,6,15,ないかなあ？,somewhere else?,ข้างในได้บ้างไหมนะ?,างในไางไหมนะ?,Translated
+1615,2010006,Story_Dialogue,12,27,まわりをさがしてみよっと,I should look around a bit.,ลองเดินหาแถวๆ นี้ดูดีกว่า,ลองเนหาแถวๆ กา,Translated
+1616,2030001,Story_Dialogue,13,18,おねえちゃんのくつだ・・・,It's Sis's shoe...,รองเท้าของพี่สาวนี่นา...,รองเาของสาวนา...,Translated
+1617,2030002,Story_Dialogue,10,19,でもどうしてこんなと,But why is it here?,แต่ทำไมถึงมาอยู่ที่นี่ได้ล่ะ?,แไมงมาอไะ?,Translated
+1618,2030003,Story_Dialogue,11,20,・・・ポロじゃなかった,...That wasn't Poro.,...นั่นไม่ใช่โปโระ,...นไใโปโระ,Translated
+1619,2030004,Story_Dialogue,2,3,あっ,Ah!,อ๊ะ!,ะ!,Translated
+1620,2030005,Story_Dialogue,10,14,おねえちゃんのくつを,I forgot about,หนูลืมหยิบ,หมหบ,Translated
+1621,2030006,Story_Dialogue,9,11,わすれてきちゃった,Sis's shoe!,รองเท้าของพี่สาวมา!,รองเาของสาวมา!,Translated
+1622,2030007,Story_Dialogue,7,20,とりにもどろう,I have to go get it!,ต้องกลับไปเอามาให้ได้!,องกบไปเอามาใไ!,Translated
+1625,2070001,Story_Dialogue,15,39,なにかで、きをそらせないかな？,Maybe I can distract it with something.,พอจะมีอะไรเบี่ยงเบนความสนใจมันได้ไหมนะ?,พอจะอะไรเยงเบนความสนใจนไไหมนะ?,Translated
+1626,2080001,Story_Dialogue,14,34,おくものがよくなかったみたい,It didn't like what I put there...,ดูเหมือนมันจะไม่ชอบสิ่งที่หนูวางไว้...,เหอนนจะไชอบงหวางไ...,Translated
+1627,2080002,Story_Dialogue,12,24,なにをおけばいいかなあ？,What should I put there?,ควรจะวางอะไรลงไปดีนะ?,ควรจะวางอะไรลงไปนะ?,Translated
+1628,2090001,Story_Dialogue,11,21,ぬれたほねをとられた！,It took the wet bone!,มันเอากระดูกเปียกน้ำไปแล้ว!,นเอากระกเยกไปแว!,Translated
+1629,2090002,Story_Dialogue,12,12,いっちゃったみたい・・・,It's gone...,ดูเหมือนจะไปแล้วล่ะ...,เหอนจะไปแวะ...,Translated
+1654,2120001,Story_Dialogue,15,25,カギがかかっているみたい・・・,Looks like it's locked...,เหมือนจะล็อกกุญแจอยู่นะ...,เหอนจะอกญแจอนะ...,Translated
+1655,2120002,Story_Dialogue,7,16,カギをあけた！,The lock opened!,ไขกุญแจเปิดแล้ว!,ไขญแจเดแว!,Translated
+1656,2120003,Story_Dialogue,11,14,これじゃあけられないよ,It won't open.,แค่นี้เปิดไม่ออกหรอก,แเดไออกหรอก,Translated
+1657,2130001,Story_Dialogue,15,18,おねえちゃんの　おくつだ・・・,It's Sis's shoe...,รองเท้าของพี่สาวนี่นา...,รองเาของสาวนา...,Translated
+1658,2903001,Story_Dialogue,11,22,部屋にある机を調べると,"To SAVE your progress,",หากสำรวจโต๊ะในห้อง,หากรวจโะในอง,Translated
+1659,2903002,Story_Dialogue,16,26,これまでの進行をセーブできます。,you must save at the DESK.,จะสามารถเซฟความคืบหน้าได้,จะสามารถเซฟความบหาไ,Translated
+1660,3020001,Story_Dialogue,8,16,にげなきゃ・・・,I have to run...,ต้องรีบหนีแล้ว...,องบหแว...,Translated
+1661,3021001,Story_Dialogue,11,27,どこかででんわが・・・,Is that a phone ringing...?,เสียงโทรศัพท์ดังมาจากที่ไหนสักแห่ง...?,เยงโทรพงมาจากไหนกแง...?,Translated
+1662,3030001,Story_Dialogue,11,15,た、たべないで・・・！,D-Don't eat me!,อย่ากินหนูเลยนะ...!,อานหเลยนะ...!,Translated
+1663,3030002,Story_Dialogue,14,27,また、でんわがなってる・・・,A phone is ringing again...,เสียงโทรศัพท์ดังขึ้นมาอีกแล้ว...,เยงโทรพงนมากแว...,Translated
+1664,3030003,Story_Dialogue,13,23,・・・こ、こわかった・・・,...Th-That was scary...,...น่ากลัวชะมัดเลย...,...ากวชะดเลย...,Translated
+1665,3030004,Story_Dialogue,17,22,・・・あれ？わたし、いつのまにかに,...Huh? When did I get,...เอ๊ะ? หนูถือเกลือ,...เะ? หอเกอ,Translated
+1666,3030005,Story_Dialogue,8,16,しおを　もってる,salt in my hand?,อยู่ในมือตั้งแต่เมื่อไหร่เนี่ย?,อในองแเอไหเย?,Translated
+1667,3030006,Story_Dialogue,16,37,もとのばしょへ　もどしてこいって,Maybe it means I'm supposed to put it,หรือมันจะบอกให้หนูเอาเกลือ,หอนจะบอกใหเอาเกอ,Translated
+1668,3030007,Story_Dialogue,9,37,いわれてるのかな？,back where it was in the first place.,กลับไปวางไว้ที่เดิมกันนะ?,กบไปวางไเมนนะ?,Translated
+1669,3040001,Story_Dialogue,15,38,ぜんぶのしおを　もとにもどした,I put all the salt in the right spots.,เอาเกลือทั้งหมดกลับไปวางที่เดิมแล้ว,เอาเกองหมดกบไปวางเมแว,Translated
+1670,3040002,Story_Dialogue,11,21,さっきのおばけむかでに,I should go tell that,รีบไปบอกเจ้า,บไปบอกเา,Translated
+1671,3040003,Story_Dialogue,9,24,ほうこくしにいこう,to the centipede spirit.,ผีตะขาบตัวเมื่อกี้ดีกว่า,ตะขาบวเอกา,Translated
+1672,3090001,Story_Dialogue,16,34,おばけむかで、いないみたい・・・,The centipede spirit isn't here...,ผีตะขาบไม่อยู่ตรงนี้แล้ว...,ตะขาบไอตรงแว...,Translated
+1673,3090002,Story_Dialogue,17,30,わるいおばけじゃなかったんだ・・・,It wasn't such a bad spirit...,ที่แท้ก็ไม่ได้เป็นวิญญาณร้ายหรอกเหรอ...,แไไเนญญาณายหรอกเหรอ...,Translated
+1674,4010001,Story_Dialogue,9,8,・・・・・・ポロ？,...Poro?,......โปโระ?,......โปโระ?,Translated
+1675,4010002,Story_Dialogue,13,21,イヌのなきごえがきこえる！,I hear a dog barking!,ได้ยินเสียงสุนัขเห่าด้วย!,ไนเยงขเาวย!,Translated
+1676,4010003,Story_Dialogue,9,17,ポロかもしれない！,It might be Poro!,อาจจะเป็นโปโระก็ได้!,อาจจะเนโปโระไ!,Translated
+1677,4110001,Story_Dialogue,10,21,ポロのくびわだ・・・,It's Poro's collar...,ปลอกคอของโปโระนี่นา...,ปลอกคอของโปโระนา...,Translated
+1678,4110002,Story_Dialogue,10,18,ごめんね、ポロ・・・,"I'm sorry, Poro...",ขอโทษนะ โปโระ...,ขอโทษนะ โปโระ...,Translated
+1679,4130001,Story_Dialogue,10,13,・・・・・・ポロだ！,...It's Poro!,......โปโระ!,......โปโระ!,Translated
+1680,4131001,Story_Dialogue,6,14,ポロ　おきて,"Poro, wake up!",โปโระ ตื่นสิ,โปโระ น,Translated
+1681,4132001,Story_Dialogue,7,17,おきて、おきて,"Wake up, wake up!",ตื่นสิ ตื่นเร็วเข้า,น นเวเา,Translated
+1682,4133001,Story_Dialogue,9,13,・・・・・・おきて,...Wake up...,......ตื่นสิ,......น,Translated
+1683,4134001,Story_Dialogue,11,22,ポロ、おうちにかえろう,"Poro, let's go home...",โปโระ กลับบ้านกันเถอะ,โปโระ กบานนเถอะ,Translated
+1684,4135001,Story_Dialogue,10,23,ポロ、おきてよ・・・,"Poro, please wake up...",โปโระ ตื่นขึ้นมาเถอะนะ...,โปโระ นนมาเถอะนะ...,Translated
+1685,4136001,Story_Dialogue,11,7,ポロ・・・・・・・・・,Poro...,โปโระ.........,โปโระ.........,Translated
+1686,4137001,Story_Dialogue,12,3,・・・・・・・・・・・・,...,............,............,Translated
+1687,5010001,Story_Dialogue,14,14,・・・・・・ここはどこだろう,...Where am I?,......ที่นี่ที่ไหนกันนะ,......ไหนนนะ,Translated
+1688,5010002,Story_Dialogue,16,27,・・・・・・でぐちをさがさなきゃ,...I have to find the exit.,......ต้องรีบหาทางออกแล้ว,......องบหาทางออกแว,Translated
+1689,5010003,Story_Dialogue,11,17,・・・・・・ひらかない,...It won't open.,......เปิดไม่ออกเลย,......เดไออกเลย,Translated
+1690,5030001,Story_Dialogue,12,23,おおきなコンテナだ・・・,It's a big container...,ตู้คอนเทนเนอร์ใบใหญ่...,คอนเทนเนอใบให...,Translated
+1691,5030002,Story_Dialogue,15,27,なかにはいってかくれられるかも,Maybe I can hide inside it.,อาจจะเข้าไปแอบข้างในได้ก็ได้นะ,อาจจะเาไปแอบางในไไนะ,Translated
+1692,5120001,Story_Dialogue,14,36,カギがかかっててあけられない,"There's a lock, I can't get it open.",มันล็อกกุญแจอยู่ เปิดไม่ออกเลย,นอกญแจอ เดไออกเลย,Translated
+1693,5121001,Story_Dialogue,14,25,さびたちいさいカギをつかった,Used the Rusty Small Key.,ใช้กุญแจเล็กขึ้นสนิมแล้ว,ใญแจเกนสมแว,Translated
+1694,5150001,Story_Dialogue,15,31,やまのほうにいたおばけだ・・・,The spirit from the mountain...,วิญญาณที่อยู่ตรงภูเขานี่นา...,ญญาณอตรงเขานา...,Translated
+1695,5150002,Story_Dialogue,9,10,これは・・・・・・,This is...,นี่มัน......,น......,Translated
+1696,5150003,Story_Dialogue,14,14,おねえちゃんのおまもり・・・,Sis's charm...,เครื่องรางของพี่สาว...,เคองรางของสาว...,Translated
+1697,5150004,Story_Dialogue,12,9,・・・・・・おねえちゃん,...Sis...,......พี่สาว,......สาว,Translated
+1698,6030001,Story_Dialogue,11,36,むこうぎしになにかある,"There's something on the other side,",ฝั่งตรงข้ามมีอะไรอยู่ด้วย,งตรงามอะไรอวย,Translated
+1699,6030002,Story_Dialogue,18,27,でもはしがこわれててわたれない・・・,but the bridge is broken...,แต่สะพานพังจนข้ามไปไม่ได้เลย...,แสะพานงจนามไปไไเลย...,Translated
+1700,6030003,Story_Dialogue,18,36,なにかかわりになるものはないかなあ？,Can I get over there with something?,พอจะมีอะไรใช้แทนได้ไหมนะ?,พอจะอะไรใแทนไไหมนะ?,Translated
+1701,6090001,Story_Dialogue,12,25,くろずんだメモをひろった,Picked up the Black Note.,เก็บโน้ตกระดาษดำขึ้นมาแล้ว,เบโตกระดาษนมาแว,Translated
+1702,6090002,Story_Dialogue,9,20,メモをよんでみよう,Let's read the note.,ลองอ่านดูหน่อยซิ,ลองานหอย,Translated
+1703,6090003,Story_Dialogue,19,36,ころさレる　たすケテ　たすケテタスケテ,"It's gonna kill me, help me, help!!!",มันจะฆ่าฉัน ช่ว ยด้วย ช่วยดวย!!!,นจะาน ว ยวย วยดวย!!!,Translated
+1704,6090004,Story_Dialogue,28,37,タスケテタスケテタスケテタスケテタスケテタスケテタスケテ,"Help, help, help, help, help, help!!!",ช่วยด้วย ช่วยด้วย ช่วยด้วย ช่วยด้วย!!!,วยวย วยวย วยวย วยวย!!!,Translated
+1705,6090005,Story_Dialogue,23,26,・・・・・・ナゼわたしガシナナキャイケナイノ？,...Why do *I* have to die?,......ทำไมฉันต้องมาตายด้วยล่ะ?,......ไมนองมาตายวยะ?,Translated
+1706,6090006,Story_Dialogue,12,22,タスケテタスケテタスケテ,HELP ME HELP ME PLEASE,ช่วยด้วย ช่วยด้วย ได้โปรด,วยวย วยวย ไโปรด,Translated
+1707,6100001,Story_Dialogue,15,23,かいちゅうでんとうのちょうしが,There's something wrong,ดูเหมือนไฟฉายจะ,เหอนไฟฉายจะ,Translated
+1708,6100002,Story_Dialogue,10,22,わるいみたいだ・・・,with the flashlight...,ทำงานผิดปกติยังไงชอบกล...,งานดปกงไงชอบกล...,Translated
+1709,6101001,Story_Dialogue,15,17,かいちゅうでんとうのちょうしが,The flashlight is,ไฟฉายดูเหมือนจะ,ไฟฉายเหอนจะ,Translated
+1710,6101002,Story_Dialogue,8,19,もどったみたいだ,back to normal now.,กลับมาใช้งานได้ปกติแล้ว,กบมาใงานไปกแว,Translated
+1711,6130001,Story_Dialogue,7,4,・・・・・・？,...?,......?,......?,Translated
+1712,6130002,Story_Dialogue,12,10,・・・このひとは・・・？,This is...,...คนคนนี้คือ...?,...คนคนอ...?,Translated
+1713,6131001,Story_Dialogue,13,22,ちぎれたネックレスをおいた,Put the Necklace down.,วางสร้อยคอขาดลงแล้ว,วางสอยคอขาดลงแว,Translated
+1714,7010001,Story_Dialogue,9,16,きりがふかい・・・,It's so foggy...,หมอกลงหนาจัดเลย...,หมอกลงหนาดเลย...,Translated
+1715,7010002,Story_Dialogue,13,36,さきへすすむのはやめとこう,I shouldn't go in there right now...,อย่าเพิ่งเดินเข้าไปต่อตอนนี้เลยดีกว่า...,อาเงเนเาไปอตอนเลยกา...,Translated
+1716,7011001,Story_Dialogue,6,18,ほこらがある,A little shrine...,มีศาลเจ้าเล็กๆ อยู่ตรงนี้,ศาลเาเกๆ อตรง,Translated
+1717,7011002,Story_Dialogue,3,4,あれ？,Huh?,เอ๊ะ?,เะ?,Translated
+1718,7011003,Story_Dialogue,23,23,おねえちゃんのおまもりが　かすかにひかってる！,Sis's charm is glowing!,เครื่องรางของพี่สาวกำลังส่องแสงรำไร!,เคองรางของสาวงองแสงไร!,Translated
+1719,7011004,Story_Dialogue,17,28,ふるびたおまもりを　かざしてみる？,Maybe I should lift it up...,ลองชูเครื่องรางเก่าขึ้นดูไหม?,ลองเคองรางเานไหม?,Translated
+1720,7020001,Story_Dialogue,9,16,きりがふかい・・・,It's so foggy...,หมอกลงหนาจัดเลย...,หมอกลงหนาดเลย...,Translated
+1721,7020002,Story_Dialogue,13,36,さきへすすむのはやめとこう,I shouldn't go in there right now...,อย่าเพิ่งเดินเข้าไปต่อตอนนี้เลยดีกว่า...,อาเงเนเาไปอตอนเลยกา...,Translated
+1722,7030001,Story_Dialogue,19,24,このさきに　おねえちゃんが・・・・・・,Sis is just past here...,ข้างหน้านี้พี่สาวกำลังรออยู่......,างหาสาวงรออ......,Translated
+1723,7070001,Story_Dialogue,7,4,おねえちゃん！,Sis!,พี่สาว!,สาว!,Translated
+1724,7080001,Story_Dialogue,7,4,おねえちゃん？,Sis?,พี่สาว?,สาว?,Translated
+1725,7080002,Story_Dialogue,12,9,・・・・・・おねえちゃん,...Sis...,......พี่สาว,......สาว,Translated
+1726,7080003,Story_Dialogue,5,10,しなないで,"Don't die,",อย่าตายนะ,อาตายนะ,Translated
+1727,7080004,Story_Dialogue,9,4,おねえちゃん・・・,Sis.,พี่สาว...,สาว...,Translated
+1728,7080005,Story_Dialogue,10,3,・・・・・・・・・・,...,..........,..........,Translated
+1729,7080006,Story_Dialogue,8,9,・・・・・・うぅ,...Hm...?,......อือ,......อ,Translated
+1730,7080007,Story_Dialogue,8,6,おねえちゃん！！,Sis!!!,พี่สาว!!,สาว!!,Translated
+1731,7080008,Story_Dialogue,7,14,だいじょうぶ？,Are you okay!?,ไม่เป็นไรใช่ไหม?,ไเนไรใไหม?,Translated
+1732,7080009,Story_Dialogue,12,23,わたし、さがしにきたの！,I came to look for you!,หนูมาตามหาพี่แล้วนะ!,หมาตามหาแวนะ!,Translated
+1733,7080010,Story_Dialogue,14,16,おうちにかえろう・・・・・・,Let's go home...,กลับบ้านกันเถอะ......,กบานนเถอะ......,Translated
+1734,7080011,Story_Dialogue,11,9,・・・おねえちゃ・・・,...Sis...,...พี่สาว...,...สาว...,Translated
+1735,7080012,Story_Dialogue,8,18,こわかった・・・,I was so scared...,หนูกลัวมากเลย...,หกวมากเลย...,Translated
+1736,7080013,Story_Dialogue,21,26,・・・さみしかったよう、おねえちゃん・・・,"...I was so lonely, Sis...",...หนูเหงามากเลยนะ พี่สาว...,...หเหงามากเลยนะ สาว...,Translated
+1737,7080014,Story_Dialogue,11,36,・・・いっしょにかえろ,"...Let's go home together, please...",...กลับบ้านด้วยกันเถอะนะ,...กบานวยนเถอะนะ,Translated
+1738,7080015,Story_Dialogue,6,7,あれ・・・？,Huh...?,เอ๊ะ...?,เะ...?,Translated
+1739,7080016,Story_Dialogue,4,5,う・・・,Uh...,อึก...,ก...,Translated
+1740,7080017,Story_Dialogue,12,31,なんだろう、なんかヘンだ,What is this? It feels weird...,อะไรเนี่ย รู้สึกแปลกๆ ยังไงไม่รู้,อะไรเย กแปลกๆ งไงไ,Translated
+1741,7080018,Story_Dialogue,11,5,うっ・・・・・・・・・,Uh...,อึก.........,ก.........,Translated
+1742,7080019,Story_Dialogue,8,16,・・・まっくらだ,...It's so dark.,...มืดสนิทไปหมดเลย,...ดสทไปหมดเลย,Translated
+1743,7080020,Story_Dialogue,10,17,まよなかみたい・・・,...Like midnight.,เหมือนตอนเที่ยงคืนเลย...,เหอนตอนเยงนเลย...,Translated
+1744,7080021,Story_Dialogue,18,39,ライト・・・ライトをつけなきゃ・・・,Light... I have to turn the light on...,ไฟฉาย... ต้องรีบเปิดไฟฉาย...,ไฟฉาย... องบเดไฟฉาย...,Translated
+1745,7080022,Story_Dialogue,14,34,くらくてなにもみえない・・・,"It's dark, I can't see anything...",มืดจนมองไม่เห็นอะไรเลย...,ดจนมองไเนอะไรเลย...,Translated
+1746,7080023,Story_Dialogue,6,3,・・・・・・,...,......,......,Translated
+1747,7080024,Story_Dialogue,3,3,・・・,...,...,...,Translated
