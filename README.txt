@@ -20,7 +20,7 @@ Yomawari: Night Alone - Thai Translation Mod (v1.0)
    - กด "แพตช์และดาวน์โหลด yomawari-steam.exe" แล้วนำไปวางทับในโฟลเดอร์เกม
 
    วิธีที่ 2 (ออฟไลน์ด้วยโปรแกรมมาตรฐาน):
-   - ดาวน์โหลดโปรแกรม Floating IPS (Flips): https://github.com/Alcaro/Flips
+   - ดาวน์โหลดโปรแกรม Floating IPS (Flips): https://github.com/Sir-Walrus/Flips
    - กด "Apply Patch" -> เลือกไฟล์ patch\yomawari-steam.bps
    - เลือกไฟล์ yomawari-steam.exe ต้นฉบับของเกม -> บันทึกทับไฟล์เดิม
 
@@ -48,7 +48,7 @@ Installation Instructions:
    - Click patch and download the updated yomawari-steam.exe, then place it in your game folder.
 
    Option B (Offline Patcher):
-   - Use Floating IPS (Flips): https://github.com/Alcaro/Flips
+   - Use Floating IPS (Flips): https://github.com/Sir-Walrus/Flips
    - Apply "patch/yomawari-steam.bps" to your original "yomawari-steam.exe".
 
 3. Launch the game through Steam.
