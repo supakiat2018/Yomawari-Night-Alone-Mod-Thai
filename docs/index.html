@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yomawari: Night Alone — Thai Mod Web Patcher</title>
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --card: #131826;
+      --card-border: #252e47;
+      --text: #e6ebf5;
+      --muted: #98a4bd;
+      --accent: #f59e0b;
+      --accent-hover: #fbbf24;
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --ok-border: rgba(16, 185, 129, 0.45);
+      --ok-text: #6ee7b7;
+      --warn-bg: rgba(239, 68, 68, 0.14);
+      --warn-border: rgba(239, 68, 68, 0.45);
+      --warn-text: #fca5a5;
+      --info-bg: rgba(59, 130, 246, 0.14);
+      --info-border: rgba(59, 130, 246, 0.45);
+      --info-text: #93c5fd;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: radial-gradient(circle at top, #182038 0%, var(--bg) 60%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 48px;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #111;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .dropzone {
+      border: 2px dashed #344163;
+      border-radius: 12px;
+      padding: 24px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .dropzone:hover,
+    .dropzone.dragover {
+      border-color: var(--accent);
+      background: rgba(245, 158, 11, 0.06);
+    }
+
+    .dropzone strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .dropzone span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    .path-hint {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 12.5px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    code {
+      font-family: Consolas, monospace;
+      color: #fde68a;
+    }
+
+    .status {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      display: none;
+    }
+
+    .status.show {
+      display: block;
+    }
+
+    .status.ok {
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-text);
+    }
+
+    .status.warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    .status.info {
+      background: var(--info-bg);
+      border: 1px solid var(--info-border);
+      color: var(--info-text);
+    }
+
+    .hash-line {
+      margin-top: 6px;
+      font-family: Consolas, monospace;
+      font-size: 11.5px;
+      opacity: 0.9;
+      word-break: break-all;
+    }
+
+    .actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 12px 20px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, opacity 0.15s;
+    }
+
+    button.primary {
+      background: var(--accent);
+      color: #111827;
+    }
+
+    button.primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .secondary-row {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .secondary-row label {
+      cursor: pointer;
+      text-decoration: underline;
+      color: #cbd5e1;
+    }
+
+    ol, ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 20px;
+    }
+
+    .footer a {
+      color: #fbbf24;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Client-side 100% &bull; ปลอดภัย ไม่อัปโหลดไฟล์ออกนอกเครื่อง</div>
+      <h1>Yomawari: Night Alone — Web Patcher</h1>
+      <p class="subtitle">ตัวแพตช์ไฟล์ <code>yomawari-steam.exe</code> สำหรับม็อดภาษาไทย (Thai Font &amp; Kerning Patch)</p>
+    </header>
+
+    <section class="card">
+      <h2><span class="step-num">1</span> เลือกไฟล์ <code>yomawari-steam.exe</code> ต้นฉบับจากเครื่องของคุณ</h2>
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="เลือกไฟล์ yomawari-steam.exe">
+        <strong>คลิกที่นี่ หรือ ลากไฟล์ <code>yomawari-steam.exe</code> มาวาง</strong>
+        <span>การแพตช์ทั้งหมดทำงานบนเบราว์เซอร์ของคุณเอง ไม่มีการส่งไฟล์ไปเซิร์ฟเวอร์</span>
+      </div>
+      <input id="exeInput" type="file" accept=".exe" />
+
+      <div class="path-hint">
+        ตำแหน่งไฟล์ใน Steam ปกติ: <code>Steam\steamapps\common\Yomawari Night Alone\yomawari-steam.exe</code><br />
+        <strong>แนะนำ:</strong> ก๊อปปี้สำรองไฟล์ <code>yomawari-steam.exe</code> เดิมเก็บไว้ก่อนนำไฟล์ที่แพตช์แล้วไปวางทับ
+      </div>
+
+      <div id="patchLoadStatus" class="status info show">กำลังโหลดไฟล์แพตช์ <code>yomawari-steam.bps</code>...</div>
+      <div id="exeStatus" class="status"></div>
+
+      <div class="actions">
+        <button id="patchBtn" class="primary" disabled>แพตช์และดาวน์โหลด yomawari-steam.exe</button>
+      </div>
+
+      <div class="secondary-row">
+        หากเปิดหน้าเว็บแบบออฟไลน์ (<code>file://</code>) หรือต้องการใช้ไฟล์ <code>.bps</code> เอง:
+        <label for="bpsInput">เลือกไฟล์ .bps ด้วยตนเอง</label>
+        <input id="bpsInput" type="file" accept=".bps" />
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="step-num">2</span> วิธีติดตั้งม็อดภาษาไทยให้ครบสมบูรณ์</h2>
+      <ol>
+        <li>ดาวน์โหลดแพ็กเกจม็อดภาษาไทยแล้วแตกไฟล์ จะได้โฟลเดอร์ <code>data</code></li>
+        <li>นำโฟลเดอร์ <code>data</code> ไปวางทับในโฟลเดอร์เกม <code>Yomawari Night Alone</code></li>
+        <li>นำไฟล์ <code>yomawari-steam.exe</code> ที่แพตช์จากหน้าเว็บนี้ไปวางทับไฟล์เดิมในโฟลเดอร์เกม (ควรสำรองไฟล์เดิมไว้ก่อน)</li>
+        <li>เปิดเกมผ่าน Steam ได้เลย</li>
+      </ol>
+      <p class="secondary-row" style="margin-top: 12px;">
+        <strong>Offline alternative (Flips):</strong> You can also apply <code>patch/yomawari-steam.bps</code> offline using
+        <a href="https://github.com/Alcaro/Flips" target="_blank" rel="noopener noreferrer" style="color:#fbbf24;">Floating IPS (Flips)</a>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <a href="https://github.com/supakiat2018/Yomawari-Night-Alone-Mod-Thai" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      &bull;
+      <a href="https://www.nexusmods.com/yomawarinightalone/mods/3" target="_blank" rel="noopener noreferrer">Nexus Mods Page</a>
+    </footer>
+  </main>
+
+  <script src="./bps-patcher.js"></script>
+  <script>
+    (function () {
+      const ORIG_SHA256 = "065937BC4B324C5C650655A919900A4B362247C3DC06630C8A50B4042E5F3969";
+      const PATCHED_SHA256 = "F0C12F05602417F03AA405C5E8980D7949245578568F25A14A1884C5CBC38923";
+
+      const dropzone = document.getElementById("dropzone");
+      const exeInput = document.getElementById("exeInput");
+      const bpsInput = document.getElementById("bpsInput");
+      const patchLoadStatus = document.getElementById("patchLoadStatus");
+      const exeStatus = document.getElementById("exeStatus");
+      const patchBtn = document.getElementById("patchBtn");
+
+      let patchBytes = null;
+      let sourceBytes = null;
+      let sourceValid = false;
+
+      function setStatus(el, type, html) {
+        el.className = "status show " + type;
+        el.innerHTML = html;
+      }
+
+      function updatePatchButton() {
+        patchBtn.disabled = !(patchBytes && sourceBytes && sourceValid);
+      }
+
+      async function loadDefaultPatch() {
+        try {
+          const resp = await fetch("./yomawari-steam.bps", { cache: "no-store" });
+          if (!resp.ok) {
+            throw new Error("HTTP " + resp.status);
+          }
+          const buf = await resp.arrayBuffer();
+          patchBytes = new Uint8Array(buf);
+          setStatus(
+            patchLoadStatus,
+            "ok",
+            `โหลดไฟล์แพตช์ <code>yomawari-steam.bps</code> พร้อมใช้งานแล้ว (${patchBytes.length.toLocaleString()} bytes)`
+          );
+        } catch (err) {
+          setStatus(
+            patchLoadStatus,
+            "warn",
+            `ไม่สามารถโหลด <code>./yomawari-steam.bps</code> อัตโนมัติได้ (${err.message}) — กด "เลือกไฟล์ .bps ด้วยตนเอง" ด้านล่างเพื่อเลือกไฟล์จากเครื่อง`
+          );
+        }
+        updatePatchButton();
+      }
+
+      async function handleExeFile(file) {
+        if (!file) return;
+        sourceValid = false;
+        sourceBytes = null;
+        updatePatchButton();
+
+        setStatus(exeStatus, "info", `กำลังตรวจสอบไฟล์ <code>${file.name}</code>...`);
+
+        try {
+          const buf = await file.arrayBuffer();
+          const bytes = new Uint8Array(buf);
+          const hash = await window.BpsPatcher.sha256Hex(bytes);
+          const crc = window.BpsPatcher.formatHex32(window.BpsPatcher.crc32(bytes));
+
+          if (hash === ORIG_SHA256) {
+            sourceBytes = bytes;
+            sourceValid = true;
+            setStatus(
+              exeStatus,
+              "ok",
+              `<strong>ไฟล์ต้นฉบับ Steam ถูกต้อง พร้อมแพตช์!</strong> (${bytes.length.toLocaleString()} bytes)` +
+                `<div class="hash-line">SHA-256: ${hash} | CRC32: ${crc}</div>`
+            );
+          } else if (hash === PATCHED_SHA256) {
+            setStatus(
+              exeStatus,
+              "info",
+              `<strong>ไฟล์นี้ถูกแพตช์ภาษาไทยเรียบร้อยอยู่แล้ว</strong> ไม่จำเป็นต้องแพตช์ซ้ำ` +
+                `<div class="hash-line">SHA-256: ${hash} | CRC32: ${crc}</div>`
+            );
+          } else {
+            setStatus(
+              exeStatus,
+              "warn",
+              `<strong>ไฟล์ไม่ตรงกับ yomawari-steam.exe ต้นฉบับของ Steam</strong><br />` +
+                `หากเคยลงม็อดอื่นหรือไฟล์ไม่ตรงรุ่น ให้กด <em>Verify integrity of game files</em> ใน Steam เพื่อคืนค่าไฟล์เดิมก่อน` +
+                `<div class="hash-line">ไฟล์ที่เลือก SHA-256: ${hash} (${bytes.length.toLocaleString()} bytes)</div>`
+            );
+          }
+        } catch (err) {
+          setStatus(exeStatus, "warn", `อ่านไฟล์ไม่สำเร็จ: ${err.message}`);
+        }
+        updatePatchButton();
+      }
+
+      dropzone.addEventListener("click", () => exeInput.click());
+      dropzone.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          exeInput.click();
+        }
+      });
+
+      dropzone.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        dropzone.classList.add("dragover");
+      });
+      dropzone.addEventListener("dragleave", () => {
+        dropzone.classList.remove("dragover");
+      });
+      dropzone.addEventListener("drop", (e) => {
+        e.preventDefault();
+        dropzone.classList.remove("dragover");
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+          handleExeFile(e.dataTransfer.files[0]);
+        }
+      });
+
+      exeInput.addEventListener("change", (e) => {
+        if (e.target.files && e.target.files[0]) {
+          handleExeFile(e.target.files[0]);
+        }
+      });
+
+      bpsInput.addEventListener("change", async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const buf = await file.arrayBuffer();
+        patchBytes = new Uint8Array(buf);
+        setStatus(
+          patchLoadStatus,
+          "ok",
+          `โหลดไฟล์แพตช์ <code>${file.name}</code> สำเร็จ (${patchBytes.length.toLocaleString()} bytes)`
+        );
+        updatePatchButton();
+      });
+
+      patchBtn.addEventListener("click", async () => {
+        if (!patchBytes || !sourceBytes || !sourceValid) return;
+        try {
+          const patched = window.BpsPatcher.applyBps(sourceBytes, patchBytes);
+          const outHash = await window.BpsPatcher.sha256Hex(patched);
+          if (outHash !== PATCHED_SHA256) {
+            throw new Error("SHA-256 หลังแพตช์ไม่ตรงกับที่คาดไว้: " + outHash);
+          }
+
+          const blob = new Blob([patched], { type: "application/octet-stream" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "yomawari-steam.exe";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+          setStatus(
+            exeStatus,
+            "ok",
+            `<strong>แพตช์สำเร็จและกำลังดาวน์โหลดไฟล์ <code>yomawari-steam.exe</code> ตัวใหม่!</strong>` +
+              `<div class="hash-line">Output SHA-256: ${outHash} (Verified)</div>`
+          );
+        } catch (err) {
+          setStatus(exeStatus, "warn", `เกิดข้อผิดพลาดขณะแพตช์: ${err.message}`);
+        }
+      });
+
+      loadDefaultPatch();
+    })();
+  </script>
+</body>
+</html>

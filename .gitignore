@@ -1,0 +1,13 @@
+# Mandatory pre-edit backup folders
+bak*/
+
+# Do not commit copyrighted game executable or packaged release archives
+yomawari-steam.exe
+*.exe
+*.zip
+*.rar
+*.7z
+
+# Build / release output and local game data binaries
+dist/
+data/
